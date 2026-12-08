@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Student fee override</title>
+  <link rel="stylesheet" href="_shell.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand"><img src="../../../public/edux-logo.png" alt="EduX" /></div>
+      <div class="nav-label">Fees</div>
+      <nav class="nav">
+        <a href="#"><span class="dot">H</span> Fee heads</a>
+        <a href="#"><span class="dot">S</span> Section fees</a>
+        <a class="active" href="#"><span class="dot">F</span> Student fees</a>
+        <a href="#"><span class="dot">P</span> Payments</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <div class="top">
+        <div class="crumbs">Student fees / <b>Edit</b></div>
+        <div class="school">Sri Lakshmi High School · 2026–27</div>
+      </div>
+      <h1>Edit student fee</h1>
+      <p class="lede">Priya Sharma · Roll 14 · Grade 7 A</p>
+      <div class="banner">
+        Transportation was auto-updated to ₹ 24,000 when her pickup moved to Far villages. You can change this amount — it will not rewrite the chart.
+      </div>
+      <div class="card" style="padding:18px;max-width:720px">
+        <label>Fee heads</label>
+        <div class="head-row">
+          <div>
+            <div class="area">Tuition</div>
+            <div class="sub">Section default</div>
+          </div>
+          <input class="money-box" value="₹ 45,000" />
+        </div>
+        <div class="head-row highlight">
+          <div>
+            <div class="area">Transportation</div>
+            <div class="sub">From Far villages × AC Bus · selected because she opted into school transport</div>
+          </div>
+          <input class="money-box" value="₹ 20,000" />
+        </div>
+        <div class="head-row">
+          <div>
+            <div class="area">Books</div>
+            <div class="sub">Section default</div>
+          </div>
+          <input class="money-box" value="₹ 4,500" />
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:16px">
+          <div>
+            <div class="sub">Annual actual</div>
+            <div style="font-size:20px;font-weight:700">₹ 69,500</div>
+          </div>
+          <div>
+            <div class="sub">Paid</div>
+            <div style="font-size:16px;font-weight:600">₹ 8,000</div>
+          </div>
+          <div>
+            <div class="sub">Balance</div>
+            <div style="font-size:16px;font-weight:600;color:var(--primary)">₹ 61,500</div>
+          </div>
+          <button class="btn btn-primary">Save student fee</button>
+        </div>
+        <p class="note">Here accounts reduced transport from the chart’s ₹ 24,000 to ₹ 20,000 for the remaining months. Next assignment change will offer the chart amount again; they can keep or replace this override.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

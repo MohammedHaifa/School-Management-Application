@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>EduX — Demo Pitch Script</title>
+<style>
+  :root {
+    --bg: #F2ECE0;
+    --dark: #11213A;
+    --ink: #1B2A3A;
+    --ink-soft: #35475B;
+    --muted: #6B7786;
+    --accent: #B85C3A;
+    --accent-soft: #E8C4B0;
+    --rule: #C9BFAA;
+    --card: #FAF6EC;
+    --card-dim: #EDE5D4;
+    --cream: #FAF6EC;
+    --white: #FFFBF4;
+    --green: #2F7D5B;
+    --amber: #B8860B;
+    --red: #B8432F;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    font-size: 16px;
+  }
+
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px 120px; }
+
+  /* ─── Header / Hero ─── */
+  header.hero {
+    background: linear-gradient(135deg, var(--dark) 0%, #1B3553 55%, #294a66 100%);
+    color: var(--cream);
+    padding: 64px 24px 56px;
+    position: relative;
+    overflow: hidden;
+  }
+  header.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(600px 300px at 85% -10%, rgba(184,92,58,.45), transparent 60%),
+      radial-gradient(500px 260px at 10% 110%, rgba(232,196,176,.18), transparent 60%);
+    pointer-events: none;
+  }
+  .hero-inner { max-width: 1080px; margin: 0 auto; position: relative; z-index: 1; }
+  .brand {
+    display: flex; align-items: center; gap: 12px;
+    font-size: 15px; letter-spacing: .28em; text-transform: uppercase;
+    color: var(--accent-soft); font-weight: 700; margin-bottom: 22px;
+  }
+  .brand .dot {
+    width: 11px; height: 11px; border-radius: 50%;
+    background: var(--accent); box-shadow: 0 0 0 5px rgba(184,92,58,.25);
+  }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(34px, 5vw, 54px);
+    line-height: 1.08;
+    margin: 0 0 16px;
+    font-weight: 500;
+    letter-spacing: -.01em;
+  }
+  h1 .accent { color: var(--accent-soft); font-style: italic; }
+  .sub {
+    font-size: 19px; color: #d9e0e8; max-width: 720px; margin: 0 0 28px;
+  }
+  .pills { display: flex; flex-wrap: wrap; gap: 10px; }
+  .pill {
+    font-size: 13px; padding: 7px 14px; border-radius: 999px;
+    border: 1px solid rgba(255,251,244,.28); color: var(--cream);
+    background: rgba(255,251,244,.06); backdrop-filter: blur(4px);
+  }
+
+  /* ─── Sticky nav ─── */
+  nav.toc {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(250,246,236,.92); backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--rule);
+  }
+  .toc-inner {
+    max-width: 1080px; margin: 0 auto; padding: 10px 24px;
+    display: flex; gap: 6px; flex-wrap: wrap; align-items: center;
+  }
+  .toc a {
+    font-size: 13px; color: var(--ink-soft); text-decoration: none;
+    padding: 6px 11px; border-radius: 8px; white-space: nowrap;
+    border: 1px solid transparent; transition: all .15s ease;
+  }
+  .toc a:hover { background: var(--accent-soft); color: var(--ink); }
+  .toc .tag { font-weight: 700; color: var(--accent); letter-spacing: .08em; text-transform: uppercase; font-size: 12px; margin-right: 6px; }
+
+  /* ─── Sections ─── */
+  section { margin-top: 56px; }
+  .kicker {
+    font-size: 12px; letter-spacing: .22em; text-transform: uppercase;
+    color: var(--accent); font-weight: 700; margin: 0 0 8px;
+  }
+  h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(26px, 3.4vw, 36px);
+    line-height: 1.15; margin: 0 0 12px; font-weight: 500;
+  }
+  .lead { color: var(--ink-soft); font-size: 17px; max-width: 820px; margin: 0 0 24px; }
+
+  .card {
+    background: var(--card); border: 1px solid var(--rule);
+    border-radius: 14px; padding: 24px; margin-bottom: 18px;
+    box-shadow: 0 1px 2px rgba(27,42,58,.04);
+  }
+  .card h3 { margin: 0 0 10px; font-size: 19px; color: var(--dark); }
+  .card h4 { margin: 0 0 6px; font-size: 15px; color: var(--ink-soft); text-transform: uppercase; letter-spacing: .06em; }
+
+  .grid { display: grid; gap: 16px; }
+  .grid.c2 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+  .grid.c3 { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+
+  /* ─── One-liner callout ─── */
+  .oneliner {
+    background: var(--dark); color: var(--cream);
+    border-radius: 16px; padding: 32px 28px; margin: 8px 0 18px;
+    border-left: 5px solid var(--accent);
+  }
+  .oneliner .label { font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--accent-soft); font-weight: 700; }
+  .oneliner p { font-size: clamp(19px, 2.6vw, 26px); font-family: Georgia, serif; line-height: 1.35; margin: 10px 0 0; }
+
+  /* ─── Data snapshot ─── */
+  .stat { text-align: center; padding: 18px 12px; }
+  .stat .num { font-size: 34px; font-weight: 800; color: var(--dark); font-variant-numeric: tabular-nums; }
+  .stat .cap { font-size: 13px; color: var(--muted); margin-top: 4px; }
+
+  /* ─── Tables ─── */
+  table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+  th, td { text-align: left; padding: 11px 12px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); background: var(--card-dim); }
+  tr:last-child td { border-bottom: none; }
+  .say { color: var(--green); font-weight: 600; }
+  .show { color: var(--dark); font-weight: 600; }
+  .wow { color: var(--accent); font-weight: 600; }
+
+  blockquote {
+    margin: 18px 0; padding: 14px 18px;
+    border-left: 4px solid var(--accent-soft);
+    background: var(--card-dim); border-radius: 0 10px 10px 0;
+    font-style: italic; color: var(--ink-soft);
+  }
+
+  ul.tick, ol.tick { padding-left: 20px; }
+  ul.tick li, ol.tick li { margin: 7px 0; }
+  ul.tick li::marker { color: var(--accent); }
+
+  .tagchip { display: inline-block; font-size: 12px; padding: 3px 9px; border-radius: 6px; background: var(--accent-soft); color: var(--ink); margin-right: 6px; }
+
+  .kb {
+    display: inline-block; background: var(--cream); border: 1px solid var(--rule);
+    border-bottom-width: 2px; border-radius: 6px; padding: 1px 8px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; color: var(--dark);
+  }
+
+  footer { margin-top: 70px; text-align: center; color: var(--muted); font-size: 13px; border-top: 1px solid var(--rule); padding-top: 24px; }
+
+  @media print {
+    nav.toc { display: none; }
+    body { background: #fff; }
+    .card, .oneliner { box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="brand"><span class="dot"></span> EduX · Product Demo</div>
+    <h1>One platform. <span class="accent">Every desk</span> in the school.</h1>
+    <p class="sub">A live-demo talk track for the founder — the exact story to tell, the screens to show, and the "wow moments" to hit, in order.</p>
+    <div class="pills">
+      <span class="pill">Multi-tenant SaaS</span>
+      <span class="pill">Administrator · Principal · Teacher · Accountant · Parent</span>
+      <span class="pill">AI assistant (ZAI)</span>
+      <span class="pill">Automated communication</span>
+      <span class="pill">Fees, exams, timetable, transport & more</span>
+    </div>
+  </div>
+</header>
+
+<nav class="toc">
+  <div class="toc-inner">
+    <span class="tag">Jump</span>
+    <a href="#positioning">Positioning</a>
+    <a href="#setup">Setup & data</a>
+    <a href="#flow">Demo flow</a>
+    <a href="#talktrack">Talk track</a>
+    <a href="#wow">Wow moments</a>
+    <a href="#qa">Q&A</a>
+    <a href="#checklist">Checklist</a>
+    <a href="#close">Close</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <!-- ───────────────────────── POSITIONING ───────────────────────── -->
+  <section id="positioning">
+    <p class="kicker">1 · Positioning</p>
+    <h2>What you're really selling</h2>
+    <p class="lead">Don't pitch features — pitch the outcome. EduX removes the operational chaos from running a school so the principal, staff, and parents all work from one source of truth.</p>
+
+    <div class="oneliner">
+      <span class="label">The one-liner</span>
+      <p>"EduX is the operating system for a school — it unifies academics, students, staff, fees, transport, and parent communication into one clean, multi-tenant platform, with an AI assistant that answers operational questions in plain English."</p>
+    </div>
+
+    <div class="grid c3">
+      <div class="card">
+        <h3>For school owners / admins</h3>
+        <p>One login to run <em>multiple schools</em>. See every school's pulse from a single tenant screen, with role-based control over who can do what.</p>
+      </div>
+      <div class="card">
+        <h3>For principals & staff</h3>
+        <p>A purpose-built dashboard per role — principal KPIs, teacher's day, and a generic workspace — so nobody drowns in menus.</p>
+      </div>
+      <div class="card">
+        <h3>For parents</h3>
+        <p>A mobile-first portal that shows attendance, results, fees, and school announcements per child — turning anxious parents into confident partners.</p>
+      </div>
+    </div>
+
+    <blockquote>Story anchor: "A school is not one customer — it's five different customers. A system only works if the principal, the teacher, the accountant, <em>and</em> the parent all find value in it. EduX was designed from day one around that reality."</blockquote>
+  </section>
+
+  <!-- ───────────────────────── SETUP ───────────────────────── -->
+  <section id="setup">
+    <p class="kicker">2 · Before you start</p>
+    <h2>Demo environment & live data</h2>
+    <p class="lead">Use real, restored data — it makes the demo believable and gives you concrete numbers to call out.</p>
+
+    <div class="grid c2">
+      <div class="card">
+        <h3>Environment</h3>
+        <ul class="tick">
+          <li>App: <span class="kb">pnpm dev</span> → <span class="kb">http://localhost:3000</span></li>
+          <li>Tenant resolution: create a school with domain <span class="kb">localhost:3000</span> and open it directly.</li>
+          <li>Company host and tenant host share the same app — showcase the dual nature here.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>The live data snapshot</h3>
+        <div class="grid c3">
+          <div class="stat"><div class="num">3</div><div class="cap">tenants (schools)</div></div>
+          <div class="stat"><div class="num">101</div><div class="cap">students</div></div>
+          <div class="stat"><div class="num">24</div><div class="cap">teachers</div></div>
+        </div>
+        <div class="grid c3">
+          <div class="stat"><div class="num">30</div><div class="cap">roles</div></div>
+          <div class="stat"><div class="num">6</div><div class="cap">users</div></div>
+          <div class="stat"><div class="num">2</div><div class="cap">academic years</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Three demo-ready personalities</h3>
+      <table>
+        <tr><th>Persona</th><th>Where they land</th><th>What to prove</th></tr>
+        <tr><td><strong>Company admin</strong></td><td><span class="kb">/tenants</span>, <span class="kb">/dashboard</span></td><td>Multi-school control, provisioning, role & permissions model.</td></tr>
+        <tr><td><strong>Principal / Head Master</strong></td><td><span class="kb">/dashboard</span> (Principal variant)</td><td>School pulse KPIs, alerts, quick actions.</td></tr>
+        <tr><td><strong>Teacher</strong></td><td><span class="kb">/dashboard</span> (Teacher variant)</td><td>My sections, today's timetable, my attendance.</td></tr>
+        <tr><td><strong>Accountant</strong></td><td><span class="kb">/dashboard</span> (Generic, finance-first)</td><td>Fees, payments, ledger, insights.</td></tr>
+        <tr><td><strong>Parent</strong></td><td><span class="kb">/parent-portal</span></td><td>Attendance, results, fees, announcements — per child.</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── FLOW ───────────────────────── -->
+  <section id="flow">
+    <p class="kicker">3 · The demo flow</p>
+    <h2>A five-act story (~20 min)</h2>
+    <p class="lead">Follow this narrative arc. Each act ends on a takeaway, so even if you're cut short, you've told a complete story.</p>
+
+    <div class="card">
+      <h3>Act 0 — The hook (60 sec)</h3>
+      <p>Open on the <strong>principal dashboard</strong> first — not a login screen, not a form. Show the KPIs: active students, staff present, fees collected this month, pending leave. You now have 60 seconds of credibility before a single click.</p>
+      <blockquote>"This is the first thing a principal sees every morning. In one glance: who's in, what's pending, and what needs their attention."</blockquote>
+    </div>
+
+    <div class="card">
+      <h3>Act 1 — The company view (2 min)</h3>
+      <ul class="tick">
+        <li>Log in as <strong>company admin</strong> → land on <span class="kb">/tenants</span>.</li>
+        <li>Show that one platform hosts <strong>multiple schools</strong>, each with its own domain and staff.</li>
+        <li>Open a school and demonstrate domain-based routing — the right school loads from the right address.</li>
+        <li>Introduce <strong>roles & permissions</strong> as the "backend superpower."</li>
+      </ul>
+      <p><strong>Takeaway:</strong> "This is built for scale — a group or network of schools, not a single school."</p>
+    </div>
+
+    <div class="card">
+      <h3>Act 2 — Academic setup (3 min)</h3>
+      <ul class="tick">
+        <li>Show the hierarchy: <strong>Courses → Grades → Sections</strong>, then <strong>Subjects → Section-Subjects</strong>.</li>
+        <li>Point out <strong>Academic Years</strong> being activated, and students auto-enrolled into the active year.</li>
+        <li>Show a <strong>student profile</strong> — parent links, documents, enrollment, transfer certificate.</li>
+        <li>Show <strong>teacher capabilities → teacher assignments</strong> (who can teach what, assigned to which section-subject).</li>
+      </ul>
+      <p><strong>Takeaway:</strong> "Everything is wired together — nothing is a disconnected spreadsheet."</p>
+    </div>
+
+    <div class="card">
+      <h3>Act 3 — The magic: timetable, attendance, exams (5 min)</h3>
+      <ul class="tick">
+        <li><strong>Timetable:</strong> build a period structure, then a grid — and show <strong>conflict detection</strong> (teacher double-booking, room clash, availability) fire live.</li>
+        <li><strong>Attendance:</strong> open a session, bulk-mark a section, and show the summary roll-up.</li>
+        <li><strong>Exams:</strong> create an exam → schedule → papers → open the <strong>marks entry grid</strong> → publish <strong>results</strong> with a topic-wise breakup.</li>
+      </ul>
+      <p><strong>Takeaway:</strong> "The hard, messy operations are automated and error-proofed."</p>
+    </div>
+
+    <div class="card">
+      <h3>Act 4 — Money: fees, store, payroll (5 min)</h3>
+      <ul class="tick">
+        <li><strong>Fees:</strong> fee heads → section fees → terms → per-student allocation → record a payment → receipt.</li>
+        <li>Open <strong>Fee Insights</strong> for a visual collection dashboard.</li>
+        <li><strong>Store:</strong> products → kits → student order → distribution and dues.</li>
+        <li><strong>Payroll:</strong> salary components → compensation → run a payroll batch.</li>
+      </ul>
+      <p><strong>Takeaway:</strong> "Finance is one connected ledger, not five separate tools."</p>
+    </div>
+
+    <div class="card">
+      <h3>Act 5 — The emotional close: parent + AI (4 min)</h3>
+      <ul class="tick">
+        <li>Switch to the <strong>Parent Portal</strong> (mobile-first): attendance heatmap, animated results radar, fee wallet with due countdown, announcements feed.</li>
+        <li>Trigger an automated notification: approve a leave → show the <strong>WhatsApp/email/SMS</strong> pipeline (Communication → Channels + Automation Rules).</li>
+        <li>Open <strong>ZAI</strong> (the AI assistant) and ask a real question: <em>"How many students are present today in Section A?"</em> or <em>"Show pending fees for Rahul."</em></li>
+      </ul>
+      <p><strong>Takeaway:</strong> "Every stakeholder — including the parent — is served, and the school can <em>answer itself</em>."</p>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── TALK TRACK ───────────────────────── -->
+  <section id="talktrack">
+    <p class="kicker">4 · Talk track</p>
+    <h2>Say / Show / Wow</h2>
+    <p class="lead">Use these verbatim cues while you navigate. <span class="say">SAY</span> is what you speak, <span class="show">SHOW</span> is what you click, <span class="wow">WOW</span> is the beat to land.</p>
+
+    <div class="card">
+      <h3>Phase A — First impression</h3>
+      <table>
+        <tr><th>Say</th><th>Show</th><th>Wow</th></tr>
+        <tr>
+          <td class="say">"Every morning, a principal doesn't want to hunt for information. EduX brings it to them."</td>
+          <td class="show">Principal dashboard KPIs and alert list.</td>
+          <td class="wow">Live numbers — no static placeholder screens.</td>
+        </tr>
+        <tr>
+          <td class="say">"One platform, many schools. This is the group view."</td>
+          <td class="show">Company → Tenants list with per-school domains.</td>
+          <td class="wow">Each school is a separate, isolated tenant.</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <h3>Phase B — Academic spine</h3>
+      <table>
+        <tr><th>Say</th><th>Show</th><th>Wow</th></tr>
+        <tr>
+          <td class="say">"Schools think in courses, grades, sections, subjects — so the data model does too."</td>
+          <td class="show">Courses → Grades → Sections → Subjects hierarchy.</td>
+          <td class="wow">Section-Subject mapping drives timetable & assignments.</td>
+        </tr>
+        <tr>
+          <td class="say">"Admissions happen once; the rest flows from it."</td>
+          <td class="show">Student profile with auto-enrollment into the active year.</td>
+          <td class="wow">Parent linked, documents attached, TC tracked.</td>
+        </tr>
+        <tr>
+          <td class="say">"We don't just store teachers — we know what they can teach and when."</td>
+          <td class="show">Teacher capabilities → assignments → availability.</td>
+          <td class="wow">Scheduling later respects all three.</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <h3>Phase C — Timetable & attendance</h3>
+      <table>
+        <tr><th>Say</th><th>Show</th><th>Wow</th></tr>
+        <tr>
+          <td class="say">"Watch what happens when I try to double-book a teacher."</td>
+          <td class="show">Timetable grid → conflicting entry.</td>
+          <td class="wow">Conflict is caught immediately, not next week.</td>
+        </tr>
+        <tr>
+          <td class="say">"A whole section's attendance in seconds."</td>
+          <td class="show">Attendance session → bulk mark entry.</td>
+          <td class="wow">Rolls straight into a summary report.</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <h3>Phase D — Exams & results</h3>
+      <table>
+        <tr><th>Say</th><th>Show</th><th>Wow</th></tr>
+        <tr>
+          <td class="say">"Marks entry shouldn't be a spreadsheet marathon."</td>
+          <td class="show">Exam paper → grid marks entry.</td>
+          <td class="wow">Grid view + topic-wise chapter breakup.</td>
+        </tr>
+        <tr>
+          <td class="say">"Publish once, and the report is everywhere it should be."</td>
+          <td class="show">Results → publish → parent results view.</td>
+          <td class="wow">Radar chart + term-over-term trend for parents.</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <h3>Phase E — Finance</h3>
+      <table>
+        <tr><th>Say</th><th>Show</th><th>Wow</th></tr>
+        <tr>
+          <td class="say">"Define once at the fee head, allocate per section, then per student."</td>
+          <td class="show">Fee heads → section fees → terms → student fees.</td>
+          <td class="wow">One payment → instant receipt + ledger entry.</td>
+        </tr>
+        <tr>
+          <td class="say">"The owner wants a dashboard, not a report request."</td>
+          <td class="show">Fee Insights collections view.</td>
+          <td class="wow">Visual, at-a-glance collection health.</td>
+        </tr>
+        <tr>
+          <td class="say">"Payroll is a batch you run, not a chore you suffer."</td>
+          <td class="show">Payroll components → batch → process.</td>
+          <td class="wow">Bulk update + approval workflow.</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <h3>Phase F — Parent & AI (the closer)</h3>
+      <table>
+        <tr><th>Say</th><th>Show</th><th>Wow</th></tr>
+        <tr>
+          <td class="say">"Parents shouldn't have to call the school to know what's happening."</td>
+          <td class="show">Parent portal: heatmap, fees wallet, results.</td>
+          <td class="wow">Per-child, mobile-first, emotionally designed.</td>
+        </tr>
+        <tr>
+          <td class="say">"The school communicates automatically, on its own rules."</td>
+          <td class="show">Approve a leave → communication pipeline fires.</td>
+          <td class="wow">WhatsApp/SMS/email/in-app from one event.</td>
+        </tr>
+        <tr>
+          <td class="say">"Ask the school anything."</td>
+          <td class="show">ZAI: "How many students are present today?"</td>
+          <td class="wow">Permission-checked, tenant-scoped AI answer — no SQL.</td>
+        </tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── WOW MOMENTS ───────────────────────── -->
+  <section id="wow">
+    <p class="kicker">5 · Differentiators</p>
+    <h2>The five "wow moments"</h2>
+    <p class="lead">These are the beats that separate EduX from a generic school app. Land them deliberately.</p>
+
+    <div class="grid c2">
+      <div class="card">
+        <h3>1 · True multi-tenant, role-native</h3>
+        <p>Company ↔ tenant separation, domain resolution, and a deep <strong>RBAC</strong> model (30 roles in live data). One instance serves many schools, each isolated.</p>
+      </div>
+      <div class="card">
+        <h3>2 · Purpose-built dashboards</h3>
+        <p><strong>Principal</strong> (KPIs + alerts), <strong>Teacher</strong> (my day + my sections), <strong>Generic</strong> (finance-first for accountants), and a <strong>Parent</strong> portal. No one-size-fits-all menu dump.</p>
+      </div>
+      <div class="card">
+        <h3>3 · Conflict-proof scheduling</h3>
+        <p>Timetable entries validate teacher double-booking, room clashes, and teacher availability at creation time — not after the chaos.</p>
+      </div>
+      <div class="card">
+        <h3>4 · Automated communication</h3>
+        <p>Domain events (leave approval, absent mark, fee overdue) drive templated messages across <strong>WhatsApp, SMS, email, push, and in-app</strong>, governed by automation rules and channel configuration.</p>
+      </div>
+      <div class="card">
+        <h3>5 · ZAI — the AI that respects permissions</h3>
+        <p>A natural-language assistant backed by a <strong>fixed, allow-listed tool catalog</strong>. It resolves entities to your tenant, enforces RBAC and scope in code, and never invents SQL. Demo it with questions like:</p>
+        <ul class="tick">
+          <li>"List students in Section A"</li>
+          <li>"Attendance percentage for Rahul this month"</li>
+          <li>"Fee payments above ₹5,000 this month"</li>
+          <li>"Pending leave requests"</li>
+          <li>"Topic-wise marks for ADM-1024"</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>6 · Parent as first-class citizen</h3>
+        <p>Attendance heatmap, animated results radar, wallet-style fee view with due countdown, and an announcements feed — designed mobile-first with real micro-interactions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── Q&A ───────────────────────── -->
+  <section id="qa">
+    <p class="kicker">6 · Objections & answers</p>
+    <h2>Q&A prep</h2>
+    <p class="lead">Prepared responses to the questions a technical founder is most likely to get.</p>
+
+    <div class="card">
+      <table>
+        <tr><th>Question</th><th>Your answer</th></tr>
+        <tr><td>"Is this a single-school tool or a platform?"</td><td>"A platform. Multi-tenant from the ground up — one deployment runs a whole network of schools, each on its own domain with its own staff, roles, and data."</td></tr>
+        <tr><td>"How does the AI keep student data safe?"</td><td>"ZAI is tool-first, not query-first. The model picks from a fixed, allow-listed catalog; our code injects tenant and permission scope on every call. It physically cannot run arbitrary queries."</td></tr>
+        <tr><td>"What platforms can you notify on?"</td><td>"WhatsApp, SMS, email, push, and in-app — all driven by per-tenant automation rules and channel configuration. Dry-run mode ships safely by default."</td></tr>
+        <tr><td>"How do you handle multi-role staff?"</td><td>"A principal who also teaches gets the principal dashboard plus a 'My classes' strip. Dual staff/parent users get a toggle. The resolver picks the right workspace automatically."</td></tr>
+        <tr><td>"What about migrations / deploying updates?"</td><td>"Prisma migrations with a clean CI flow — `prisma migrate deploy` on the tenant, with a documented skip path for the company project. Schema changes ship as reviewed migrations."</td></tr>
+        <tr><td>"Can a parent pay fees in the app?"</td><td>"Parents see the fee wallet, due dates, and history. Payment recording is operator-driven today, keeping the ledger consistent — the parent experience is the highest-leverage next step."</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <h3>If you only have 5 minutes</h3>
+      <ul class="tick">
+        <li>Principal dashboard → 1 glance of value.</li>
+        <li>Timetable conflict detection → proof of craft.</li>
+        <li>Parent portal → proof of product-market empathy.</li>
+        <li>ZAI question → proof of differentiation.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── CHECKLIST ───────────────────────── -->
+  <section id="checklist">
+    <p class="kicker">7 · Pre-demo checklist</p>
+    <h2>Run this before every demo</h2>
+
+    <div class="grid c2">
+      <div class="card">
+        <h4>Environment</h4>
+        <ul class="tick">
+          <li>Dev server running, no errors in terminal.</li>
+          <li>Database restored and seeded (3 tenants / 101 students / 24 teachers).</li>
+          <li>Login credentials for company admin, principal, teacher, and parent open in a password manager or notes.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Browser</h4>
+        <ul class="tick">
+          <li>Fresh incognito window (no cached state).</li>
+          <li>Two windows ready: desktop admin view + mobile-sized parent view (device toolbar).</li>
+          <li>ZAI tab pre-warmed.</li>
+          <li>Zoom to 90–100% so tables fit.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card">
+      <h4>The ZAI fallback questions (have them typed, in order)</h4>
+      <ul class="tick">
+        <li>"How many students are present today?"</li>
+        <li>"List students in Section A"</li>
+        <li>"Pending fees for Rahul" / "Fee payments above ₹5,000 this month"</li>
+        <li>"Topic-wise marks for [Admission no]"</li>
+        <li>"Pending leave requests"</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── CLOSE ───────────────────────── -->
+  <section id="close">
+    <p class="kicker">8 · Close</p>
+    <h2>End on the vision</h2>
+    <div class="oneliner">
+      <span class="label">Closing line</span>
+      <p>"We didn't build another school app. We built the platform a school runs on — and we made it so the principal, the teacher, the accountant, and the parent all love it."</p>
+    </div>
+    <p class="lead">Then stop talking. Ask one question: <em>"Which school should we pilot it with first?"</em></p>
+  </section>
+
+  <footer>EduX — School Management Application · Demo pitch script · Prepared for the founder</footer>
+</div>
+
+</body>
+</html>

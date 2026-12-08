@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EduX · Company Billing (mock)</title>
+  <style>
+    :root {
+      --bg: #f4f6fa;
+      --fg: #16182a;
+      --muted: #667085;
+      --card: #fff;
+      --border: #e6e8ef;
+      --primary: #4f46e5;
+      --primary-soft: #eef2ff;
+      --success: #059669;
+      --success-soft: #ecfdf5;
+      --warn: #d97706;
+      --warn-soft: #fffbeb;
+      --danger: #dc2626;
+      --danger-soft: #fef2f2;
+      --sidebar: #fff;
+      --radius: 12px;
+      --shadow: 0 1px 2px rgb(16 24 40 / 6%), 0 1px 3px rgb(16 24 40 / 6%);
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; font-family: Inter, ui-sans-serif, system-ui, -apple-system, sans-serif; color: var(--fg); background: var(--bg); }
+    button, input, select { font: inherit; }
+    a { color: inherit; }
+    .app { display: grid; grid-template-columns: 232px 1fr; min-height: 100%; }
+    .sidebar { background: var(--sidebar); border-right: 1px solid var(--border); padding: 18px 12px; }
+    .brand { display: flex; align-items: center; gap: 10px; padding: 4px 10px 18px; font-weight: 700; letter-spacing: -0.02em; }
+    .mark { width: 28px; height: 28px; border-radius: 8px; background: linear-gradient(135deg, #4f46e5, #7c3aed); color: #fff; display: grid; place-items: center; font-size: 14px; font-weight: 800; }
+    .nav-label { font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); padding: 8px 10px 6px; }
+    .nav-item { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 10px; font-size: 14px; color: #475467; cursor: pointer; border: 0; background: none; width: 100%; text-align: left; }
+    .nav-item.active { background: var(--primary); color: #fff; box-shadow: var(--shadow); }
+    .nav-item:hover:not(.active) { background: #f4f5ff; }
+    .main { padding: 22px 28px 48px; }
+    .crumbs { font-size: 13px; color: var(--muted); margin-bottom: 8px; }
+    .crumbs b { color: var(--fg); font-weight: 600; }
+    .page-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 18px; }
+    h1 { font-size: 26px; margin: 0 0 4px; letter-spacing: -0.03em; }
+    .sub { margin: 0; color: var(--muted); font-size: 14px; }
+    .btn { border: 1px solid var(--border); background: #fff; border-radius: 10px; padding: 8px 12px; font-size: 13px; font-weight: 600; cursor: pointer; }
+    .btn.primary { background: var(--primary); border-color: var(--primary); color: #fff; }
+    .btn.ghost { background: transparent; }
+    .btn:hover { filter: brightness(0.98); }
+    .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 16px; }
+    .kpis-5 { grid-template-columns: repeat(5, 1fr); }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); }
+    .kpi { padding: 14px 16px; }
+    .kpi .label { font-size: 12px; color: var(--muted); }
+    .kpi .value { font-size: 22px; font-weight: 700; letter-spacing: -0.03em; margin-top: 4px; }
+    .kpi .hint { font-size: 12px; color: var(--muted); margin-top: 4px; }
+    .toolbar { display: flex; gap: 8px; margin-bottom: 12px; }
+    .search { flex: 1; border: 1px solid var(--border); border-radius: 10px; padding: 8px 12px; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); padding: 10px 14px; border-bottom: 1px solid var(--border); }
+    td { padding: 12px 14px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+    tr:last-child td { border-bottom: 0; }
+    tr.clickable { cursor: pointer; }
+    tr.clickable:hover td { background: #f8f9ff; }
+    .school { display: flex; align-items: center; gap: 10px; font-weight: 600; }
+    .avatar { width: 32px; height: 32px; border-radius: 8px; background: var(--primary-soft); color: var(--primary); display: grid; place-items: center; font-size: 12px; font-weight: 700; }
+    .muted { color: var(--muted); font-weight: 400; font-size: 12px; }
+    .badge { display: inline-flex; align-items: center; border-radius: 999px; padding: 2px 8px; font-size: 11px; font-weight: 600; text-transform: capitalize; }
+    .badge.growth { background: var(--success-soft); color: var(--success); }
+    .badge.starter { background: #eff6ff; color: #2563eb; }
+    .badge.enterprise { background: #fffbeb; color: #b45309; }
+    .badge.free { background: #f4f4f5; color: #52525b; }
+    .badge.paid { background: var(--success-soft); color: var(--success); }
+    .badge.unpaid { background: var(--danger-soft); color: var(--danger); }
+    .badge.partial { background: var(--warn-soft); color: var(--warn); }
+    .meter { width: 120px; height: 6px; background: #eef0f6; border-radius: 99px; overflow: hidden; }
+    .meter > span { display: block; height: 100%; background: var(--primary); }
+    .meter.warn > span { background: var(--warn); }
+    .meter.hot > span { background: var(--danger); }
+    .meter-wrap { display: flex; flex-direction: column; gap: 4px; }
+    .screen { display: none; }
+    .screen.on { display: block; }
+    .grid-2 { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 14px; }
+    .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+    .split { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .section-title { font-size: 13px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); margin: 18px 0 10px; }
+    .install { display: grid; grid-template-columns: 90px 1fr 110px 90px; gap: 8px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 13px; }
+    .install:last-child { border-bottom: 0; }
+    .pad { padding: 16px 18px; }
+    .card h2 { font-size: 15px; margin: 0 0 12px; }
+    .field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
+    .field label { font-size: 12px; font-weight: 600; color: #344054; }
+    .field input, .field select { border: 1px solid var(--border); border-radius: 10px; padding: 8px 10px; background: #fff; }
+    .row { display: flex; justify-content: space-between; gap: 12px; font-size: 13px; padding: 6px 0; }
+    .row.total { border-top: 1px solid var(--border); margin-top: 6px; padding-top: 10px; font-weight: 700; font-size: 15px; }
+    .notice { font-size: 12px; color: var(--muted); background: #f8fafc; border: 1px dashed var(--border); border-radius: 10px; padding: 10px 12px; }
+    .pay { display: flex; justify-content: space-between; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 13px; }
+    .pay:last-child { border-bottom: 0; }
+    .back { border: 0; background: none; color: var(--primary); font-weight: 600; cursor: pointer; padding: 0; margin-bottom: 8px; }
+    @media (max-width: 980px) {
+      .app { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+      .kpis, .kpis-5, .grid-2, .grid-3, .split { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand"><div class="mark">E</div> EduX Company</div>
+      <div class="nav-label">Overview</div>
+      <button class="nav-item">Dashboard</button>
+      <div class="nav-label">Management</div>
+      <button class="nav-item">Tenants</button>
+      <button class="nav-item active">Billing</button>
+      <button class="nav-item">Company Users</button>
+      <button class="nav-item">Curriculum</button>
+    </aside>
+
+    <main class="main">
+      <!-- LIST -->
+      <section id="list" class="screen on">
+        <p class="crumbs">Management / <b>Billing</b></p>
+        <div class="page-head">
+          <div>
+            <h1>Billing</h1>
+            <p class="sub">Annual school subscriptions plus SMS / WhatsApp usage for this month</p>
+          </div>
+          <div>
+            <button class="btn">Export CSV</button>
+            <button class="btn primary">Record payment</button>
+          </div>
+        </div>
+
+        <div class="kpis kpis-5">
+          <div class="card kpi">
+            <div class="label">Active subscriptions</div>
+            <div class="value">12</div>
+            <div class="hint">₹28.6L contracted this year</div>
+          </div>
+          <div class="card kpi">
+            <div class="label">Subscription collected</div>
+            <div class="value">₹16.2L</div>
+            <div class="hint">₹12.4L still due</div>
+          </div>
+          <div class="card kpi">
+            <div class="label">Overdue installments</div>
+            <div class="value">3</div>
+            <div class="hint">Sunrise, Green Valley, Lakeview</div>
+          </div>
+          <div class="card kpi">
+            <div class="label">SMS this month</div>
+            <div class="value">18,420</div>
+            <div class="hint">of 36,000 included</div>
+          </div>
+          <div class="card kpi">
+            <div class="label">WhatsApp this month</div>
+            <div class="value">9,104</div>
+            <div class="hint">of 24,000 included</div>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <input class="search" placeholder="Search schools…" />
+          <select class="btn"><option>All statuses</option><option>Unpaid</option><option>Paid</option></select>
+          <select class="btn"><option>September 2026</option><option>August 2026</option></select>
+        </div>
+
+        <div class="card">
+          <table>
+            <thead>
+              <tr>
+                <th>School</th>
+                <th>Annual subscription</th>
+                <th>Period</th>
+                <th>Paid / due</th>
+                <th>SMS</th>
+                <th>WhatsApp</th>
+                <th>Sub. status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="clickable" onclick="showSchool()">
+                <td>
+                  <div class="school"><span class="avatar">SP</span>
+                    <div>Sunrise Public School<div class="muted">Hyderabad</div></div>
+                  </div>
+                </td>
+                <td><b>₹3,00,000</b><div class="muted">/ year · Growth</div></td>
+                <td>1 Apr 2026 – 31 Mar 2027<div class="muted">7 months left</div></td>
+                <td>₹1,50,000 paid<div class="muted">₹1,50,000 due 1 Oct</div></td>
+                <td>
+                  <div class="meter-wrap">
+                    <div class="meter warn"><span style="width:92%"></span></div>
+                    <span class="muted">4,610 / 5,000</span>
+                  </div>
+                </td>
+                <td>
+                  <div class="meter-wrap">
+                    <div class="meter"><span style="width:41%"></span></div>
+                    <span class="muted">2,040 / 5,000</span>
+                  </div>
+                </td>
+                <td><span class="badge partial">partial</span></td>
+              </tr>
+              <tr class="clickable" onclick="showSchool()">
+                <td>
+                  <div class="school"><span class="avatar">GV</span>
+                    <div>Green Valley Academy<div class="muted">Bengaluru</div></div>
+                  </div>
+                </td>
+                <td><b>₹1,80,000</b><div class="muted">/ year · Starter</div></td>
+                <td>1 Jun 2026 – 31 May 2027<div class="muted">9 months left</div></td>
+                <td>₹0 paid<div class="muted">₹1,80,000 overdue</div></td>
+                <td>
+                  <div class="meter-wrap">
+                    <div class="meter hot"><span style="width:100%"></span></div>
+                    <span class="muted">500 / 500 · blocked</span>
+                  </div>
+                </td>
+                <td>
+                  <div class="meter-wrap">
+                    <div class="meter"><span style="width:66%"></span></div>
+                    <span class="muted">330 / 500</span>
+                  </div>
+                </td>
+                <td><span class="badge unpaid">overdue</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="school"><span class="avatar">NH</span>
+                    <div>North Hill International<div class="muted">Pune</div></div>
+                  </div>
+                </td>
+                <td><b>₹6,00,000</b><div class="muted">/ year · Enterprise</div></td>
+                <td>1 Jan 2026 – 31 Dec 2026<div class="muted">4 months left</div></td>
+                <td>₹6,00,000 paid<div class="muted">Settled for this year</div></td>
+                <td>
+                  <div class="meter-wrap">
+                    <div class="meter"><span style="width:18%"></span></div>
+                    <span class="muted">1,820 / 10,000</span>
+                  </div>
+                </td>
+                <td>
+                  <div class="meter-wrap">
+                    <div class="meter"><span style="width:22%"></span></div>
+                    <span class="muted">2,210 / 10,000</span>
+                  </div>
+                </td>
+                <td><span class="badge paid">paid</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="school"><span class="avatar">LS</span>
+                    <div>Little Stars High School<div class="muted">Chennai</div></div>
+                  </div>
+                </td>
+                <td><b>₹0</b><div class="muted">Pilot · Free</div></td>
+                <td>1 Aug 2026 – 31 Oct 2026<div class="muted">Trial</div></td>
+                <td>₹0<div class="muted">No invoice</div></td>
+                <td>
+                  <div class="meter-wrap">
+                    <div class="meter"><span style="width:40%"></span></div>
+                    <span class="muted">40 / 100</span>
+                  </div>
+                </td>
+                <td>
+                  <div class="meter-wrap">
+                    <div class="meter"><span style="width:10%"></span></div>
+                    <span class="muted">10 / 100</span>
+                  </div>
+                </td>
+                <td><span class="badge paid">n/a</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="muted" style="margin-top:10px">Mock only — click Sunrise or Green Valley. The first columns are the annual licence; SMS/WhatsApp are usage against that contract.</p>
+      </section>
+
+      <!-- DETAIL -->
+      <section id="detail" class="screen">
+        <button class="back" onclick="showList()">← All billing</button>
+        <p class="crumbs">Billing / <b>Sunrise Public School</b></p>
+        <div class="page-head">
+          <div>
+            <h1>Sunrise Public School</h1>
+            <p class="sub">Hyderabad · Annual subscription 1 Apr 2026 – 31 Mar 2027</p>
+          </div>
+          <div>
+            <button class="btn">Save</button>
+            <button class="btn primary">Record payment</button>
+          </div>
+        </div>
+
+        <p class="section-title">1. Annual subscription</p>
+        <div class="grid-3" style="margin-bottom:14px">
+          <div class="card kpi">
+            <div class="label">Contract value</div>
+            <div class="value">₹3,00,000</div>
+            <div class="hint">per year · Growth</div>
+          </div>
+          <div class="card kpi">
+            <div class="label">Received</div>
+            <div class="value">₹1,50,000</div>
+            <div class="hint">50% · last paid 1 Apr 2026</div>
+          </div>
+          <div class="card kpi">
+            <div class="label">Outstanding</div>
+            <div class="value" style="color:#dc2626">₹1,50,000</div>
+            <div class="hint">Installment 2 due 1 Oct 2026</div>
+          </div>
+        </div>
+
+        <div class="grid-2" style="margin-bottom:8px">
+          <div class="card pad">
+            <h2>Subscription contract</h2>
+            <div class="split">
+              <div class="field">
+                <label>Plan</label>
+                <select><option>Growth</option><option>Starter</option><option>Enterprise</option><option>Custom</option></select>
+              </div>
+              <div class="field">
+                <label>Annual amount (₹)</label>
+                <input value="300000" />
+              </div>
+              <div class="field">
+                <label>Starts</label>
+                <input value="2026-04-01" type="date" />
+              </div>
+              <div class="field">
+                <label>Ends</label>
+                <input value="2027-03-31" type="date" />
+              </div>
+              <div class="field">
+                <label>How they pay</label>
+                <select><option>2 installments (Apr + Oct)</option><option>Full amount up front</option><option>4 quarterly</option><option>Monthly</option></select>
+              </div>
+              <div class="field">
+                <label>Status</label>
+                <select><option>Partial — installment due</option><option>Paid in full</option><option>Overdue</option><option>Trial</option></select>
+              </div>
+            </div>
+            <p class="notice">This is the school’s EduX licence for the year — not the SMS/WhatsApp meter. Change the amount if you negotiated ₹3L instead of a list price.</p>
+          </div>
+
+          <div class="card pad">
+            <h2>Installments &amp; payments</h2>
+            <div class="install">
+              <span class="muted">#1 · Apr</span>
+              <div>₹1,50,000<div class="muted">UPI · 1 Apr 2026 · Ref TXN-88421</div></div>
+              <span>₹1,50,000</span>
+              <span class="badge paid">paid</span>
+            </div>
+            <div class="install">
+              <span class="muted">#2 · Oct</span>
+              <div>₹1,50,000<div class="muted">Due 1 Oct 2026</div></div>
+              <span>₹0</span>
+              <span class="badge unpaid">due</span>
+            </div>
+            <div class="row total"><span>Year to date</span><span>₹1,50,000 / ₹3,00,000</span></div>
+            <div style="margin-top:12px;display:flex;gap:8px">
+              <button class="btn primary">Record payment</button>
+              <button class="btn">Download receipt</button>
+            </div>
+          </div>
+        </div>
+
+        <p class="section-title">2. SMS &amp; WhatsApp (included in this subscription)</p>
+        <div class="grid-3" style="margin-bottom:14px">
+          <div class="card kpi">
+            <div class="label">SMS this month</div>
+            <div class="value">4,610 <span class="muted" style="font-size:14px;font-weight:500">/ 5,000</span></div>
+            <div class="hint">390 left · hard stop at cap</div>
+          </div>
+          <div class="card kpi">
+            <div class="label">WhatsApp this month</div>
+            <div class="value">2,040 <span class="muted" style="font-size:14px;font-weight:500">/ 5,000</span></div>
+            <div class="hint">2,960 left</div>
+          </div>
+          <div class="card kpi">
+            <div class="label">Messaging overage</div>
+            <div class="value">₹0</div>
+            <div class="hint">Blocked at cap · no extra invoice</div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card pad">
+            <h2>Messaging limits</h2>
+            <p class="notice" style="margin-bottom:12px">These counts come with the ₹3,00,000 annual plan. Raise them here if the school buys more volume; it does not change the annual licence unless you also edit the contract above.</p>
+            <div class="field">
+              <label>When monthly cap is hit</label>
+              <select><option>Block sending</option><option>Allow and bill overage</option></select>
+            </div>
+            <div class="split">
+              <div class="field">
+                <label>SMS included / month</label>
+                <input value="5000" />
+              </div>
+              <div class="field">
+                <label>WhatsApp included / month</label>
+                <input value="5000" />
+              </div>
+              <div class="field">
+                <label>SMS overage ₹ / message</label>
+                <input value="0.25" disabled />
+              </div>
+              <div class="field">
+                <label>WhatsApp overage ₹ / send</label>
+                <input value="0.40" disabled />
+              </div>
+            </div>
+          </div>
+          <div class="card pad">
+            <h2>Optional extra invoice (only if overage is allowed)</h2>
+            <div class="row"><span>Sep 2026 SMS overage</span><span>₹0</span></div>
+            <div class="row"><span>Sep 2026 WhatsApp overage</span><span>₹0</span></div>
+            <div class="row total"><span>Messaging due</span><span>₹0</span></div>
+            <p class="notice" style="margin-top:12px">Sunrise is on <b>block</b>, so messaging never creates a second bill. The money you collect is the annual ₹3L (in two installments).</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script>
+    function showSchool() {
+      document.getElementById("list").classList.remove("on");
+      document.getElementById("detail").classList.add("on");
+      window.scrollTo(0, 0);
+    }
+    function showList() {
+      document.getElementById("detail").classList.remove("on");
+      document.getElementById("list").classList.add("on");
+      window.scrollTo(0, 0);
+    }
+  </script>
+</body>
+</html>

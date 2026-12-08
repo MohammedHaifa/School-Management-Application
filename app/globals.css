@@ -1,0 +1,634 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Premium SaaS color palette - Blue/Indigo theme */
+  /* Three-tier background system:
+   * Tier 1 (Canvas): --background - soft slate gray
+   * Tier 2 (Shell):  --sidebar, header - pure white with shadows
+   * Tier 3 (Content): --card, --popover - pure white with elevation
+   */
+  --background: oklch(0.975 0.006 255);
+  --foreground: oklch(0.15 0.02 260);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.15 0.02 260);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.15 0.02 260);
+  --primary: oklch(0.55 0.2 260);
+  --primary-foreground: oklch(0.99 0 0);
+  --secondary: oklch(0.96 0.01 260);
+  --secondary-foreground: oklch(0.25 0.02 260);
+  --muted: oklch(0.96 0.005 260);
+  --muted-foreground: oklch(0.47 0.025 260);
+  --accent: oklch(0.95 0.02 260);
+  --accent-foreground: oklch(0.25 0.02 260);
+  --destructive: oklch(0.55 0.22 25);
+  --destructive-foreground: oklch(0.99 0 0);
+  --border: oklch(0.92 0.01 260);
+  --input: oklch(0.92 0.01 260);
+  --ring: oklch(0.55 0.2 260);
+  --radius: 0.75rem;
+
+  /* Chart colors */
+  --chart-1: oklch(0.55 0.2 260);
+  --chart-2: oklch(0.65 0.18 180);
+  --chart-3: oklch(0.7 0.15 140);
+  --chart-4: oklch(0.75 0.16 80);
+  --chart-5: oklch(0.6 0.2 320);
+
+  /* Sidebar - pure white with subtle separation */
+  --sidebar: oklch(1 0 0);
+  --sidebar-foreground: oklch(0.15 0.02 260);
+  --sidebar-primary: oklch(0.55 0.2 260);
+  --sidebar-primary-foreground: oklch(0.99 0 0);
+  --sidebar-accent: oklch(0.95 0.02 260);
+  --sidebar-accent-foreground: oklch(0.25 0.02 260);
+  --sidebar-border: oklch(0.9 0.01 260);
+  --sidebar-ring: oklch(0.55 0.2 260);
+
+  /* Custom gradient colors */
+  --gradient-start: oklch(0.55 0.2 260);
+  --gradient-mid: oklch(0.5 0.22 280);
+  --gradient-end: oklch(0.45 0.18 300);
+
+  /* Success/Warning/Info */
+  --success: oklch(0.65 0.18 145);
+  --success-foreground: oklch(0.99 0 0);
+  --warning: oklch(0.75 0.18 80);
+  --warning-foreground: oklch(0.2 0.05 80);
+  --info: oklch(0.6 0.18 230);
+  --info-foreground: oklch(0.99 0 0);
+}
+
+.dark {
+  --background: oklch(0.17 0.025 258);
+  --foreground: oklch(0.94 0.008 255);
+  --card: oklch(0.205 0.026 258);
+  --card-foreground: oklch(0.95 0.008 255);
+  --popover: oklch(0.215 0.028 258);
+  --popover-foreground: oklch(0.95 0.008 255);
+  --primary: oklch(0.63 0.2 258);
+  --primary-foreground: oklch(0.99 0.003 255);
+  --secondary: oklch(0.25 0.025 258);
+  --secondary-foreground: oklch(0.93 0.008 255);
+  --muted: oklch(0.245 0.022 258);
+  --muted-foreground: oklch(0.72 0.025 255);
+  --accent: oklch(0.28 0.04 258);
+  --accent-foreground: oklch(0.97 0.006 255);
+  --destructive: oklch(0.58 0.2 25);
+  --destructive-foreground: oklch(0.99 0 0);
+  --border: oklch(0.31 0.028 258);
+  --input: oklch(0.3 0.026 258);
+  --ring: oklch(0.66 0.19 258);
+
+  /* Chart colors - dark mode */
+  --chart-1: oklch(0.65 0.2 260);
+  --chart-2: oklch(0.7 0.16 180);
+  --chart-3: oklch(0.75 0.14 140);
+  --chart-4: oklch(0.8 0.14 80);
+  --chart-5: oklch(0.65 0.18 320);
+
+  /* Sidebar - dark mode */
+  --sidebar: oklch(0.18 0.028 258);
+  --sidebar-foreground: oklch(0.94 0.008 255);
+  --sidebar-primary: oklch(0.63 0.2 258);
+  --sidebar-primary-foreground: oklch(0.99 0.003 255);
+  --sidebar-accent: oklch(0.255 0.035 258);
+  --sidebar-accent-foreground: oklch(0.97 0.006 255);
+  --sidebar-border: oklch(0.3 0.028 258);
+  --sidebar-ring: oklch(0.66 0.19 258);
+
+  /* Gradient colors - dark mode */
+  --gradient-start: oklch(0.5 0.2 260);
+  --gradient-mid: oklch(0.45 0.22 280);
+  --gradient-end: oklch(0.4 0.18 300);
+
+  /* Success/Warning/Info - dark mode */
+  --success: oklch(0.6 0.16 145);
+  --success-foreground: oklch(0.1 0.02 145);
+  --warning: oklch(0.7 0.16 80);
+  --warning-foreground: oklch(0.15 0.05 80);
+  --info: oklch(0.55 0.16 230);
+  --info-foreground: oklch(0.1 0.02 230);
+}
+
+@theme inline {
+  --font-sans: "Geist", "Geist Fallback", system-ui, sans-serif;
+  --font-mono: "Geist Mono", "Geist Mono Fallback", monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html[lang="ar"],
+  html[lang="ar"] body {
+    font-family: var(--font-arabic), var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  }
+}
+
+/* Custom scrollbar */
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: var(--border) transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: var(--border);
+    border-radius: 3px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb:hover {
+    background-color: var(--muted-foreground);
+  }
+
+  /* Gradient utilities */
+  .gradient-primary {
+    background: linear-gradient(135deg, var(--gradient-start), var(--gradient-mid), var(--gradient-end));
+  }
+
+  .gradient-text {
+    background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Frosted glass — readable text, shared by weather + landing cards */
+  .glass,
+  .glass-panel,
+  .glass-glossy {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background:
+      linear-gradient(160deg, oklch(1 0 0 / 0.22), transparent 55%),
+      oklch(from var(--card) l c h / 0.86) !important;
+    backdrop-filter: blur(20px) saturate(1.3);
+    -webkit-backdrop-filter: blur(20px) saturate(1.3);
+    border-color: oklch(1 0 0 / 0.55);
+    box-shadow:
+      0 12px 36px -18px oklch(0.22 0.04 255 / 0.22),
+      inset 0 1px 0 oklch(1 0 0 / 0.72);
+    color: var(--card-foreground);
+  }
+
+  .glass-panel::before,
+  .glass-glossy::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background: linear-gradient(125deg, oklch(1 0 0 / 0.22) 0%, transparent 42%);
+  }
+
+  .glass-panel > *,
+  .glass-glossy > * {
+    position: relative;
+    z-index: 1;
+  }
+
+  .dark .glass,
+  .dark .glass-panel,
+  .dark .glass-glossy {
+    background:
+      linear-gradient(160deg, oklch(1 0 0 / 0.06), transparent 50%),
+      oklch(from var(--card) l c h / 0.82) !important;
+    border-color: oklch(1 0 0 / 0.12);
+    box-shadow:
+      0 12px 36px -16px oklch(0.08 0.03 255 / 0.45),
+      inset 0 1px 0 oklch(1 0 0 / 0.1);
+  }
+
+  /* Weather command-center hero (tenant landing) */
+  .weather-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    margin: -1.5rem -1.5rem 0.5rem;
+    padding: 1.5rem 1.5rem 4.5rem;
+    min-height: 18rem;
+  }
+
+  .weather-hero__art {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center 42%;
+    z-index: 0;
+  }
+
+  .weather-hero__tint,
+  .weather-hero__fade {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  .weather-hero__tint {
+    z-index: 1;
+  }
+
+  .weather-hero__fade {
+    z-index: 2;
+    background: linear-gradient(
+      to bottom,
+      transparent 42%,
+      oklch(from var(--background) l c h / 0.55) 72%,
+      var(--background) 100%
+    );
+  }
+
+  .weather-hero__title {
+    color: oklch(0.22 0.03 255);
+  }
+
+  .weather-hero__sub {
+    color: oklch(0.32 0.03 255 / 0.78);
+  }
+
+  .weather-hero--morning .weather-hero__tint {
+    background: linear-gradient(
+      180deg,
+      oklch(0.9 0.06 85 / 0.18),
+      transparent 55%
+    );
+  }
+
+  .weather-hero--afternoon .weather-hero__tint {
+    background: linear-gradient(
+      180deg,
+      oklch(0.88 0.04 230 / 0.08),
+      transparent 50%
+    );
+  }
+
+  .weather-hero--evening .weather-hero__tint {
+    background: linear-gradient(
+      180deg,
+      oklch(0.72 0.12 50 / 0.22),
+      oklch(0.78 0.08 40 / 0.1) 48%,
+      transparent 70%
+    );
+  }
+
+  .weather-hero--night .weather-hero__art {
+    filter: saturate(0.65) brightness(0.42);
+  }
+
+  .weather-hero--night .weather-hero__tint {
+    background: linear-gradient(
+      180deg,
+      oklch(0.22 0.07 260 / 0.55),
+      oklch(0.2 0.05 260 / 0.35) 60%,
+      transparent 85%
+    );
+  }
+
+  .weather-hero--cloudy .weather-hero__art {
+    filter: saturate(0.75) brightness(0.9);
+  }
+
+  .weather-hero--rain .weather-hero__art,
+  .weather-hero--storm .weather-hero__art {
+    filter: saturate(0.55) brightness(0.72);
+  }
+
+  .weather-hero--rain .weather-hero__tint::after,
+  .weather-hero--storm .weather-hero__tint::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.35;
+    background-image: repeating-linear-gradient(
+      185deg,
+      transparent 0,
+      transparent 10px,
+      oklch(0.95 0.01 240 / 0.22) 10px,
+      oklch(0.95 0.01 240 / 0.22) 11px
+    );
+    animation: weather-rain 1.1s linear infinite;
+  }
+
+  @keyframes weather-rain {
+    from {
+      transform: translateY(-12px);
+    }
+    to {
+      transform: translateY(12px);
+    }
+  }
+
+  .weather-hero--fog .weather-hero__art {
+    filter: saturate(0.45) brightness(0.95) contrast(0.9);
+  }
+
+  .weather-hero--ink-light .weather-hero__title {
+    color: oklch(0.98 0.01 255);
+  }
+
+  .weather-hero--ink-light .weather-hero__sub {
+    color: oklch(0.94 0.01 255 / 0.8);
+  }
+
+  /* Ambient background glow */
+  .bg-ambient-glow {
+    background-image:
+      radial-gradient(ellipse 72% 45% at 100% 0%, oklch(0.82 0.1 225 / 0.22), transparent 72%),
+      radial-gradient(ellipse 55% 38% at 0% 100%, oklch(0.86 0.07 175 / 0.16), transparent 74%);
+  }
+
+  .dark .bg-ambient-glow {
+    background-image:
+      radial-gradient(ellipse 76% 48% at 100% 0%, oklch(0.38 0.11 245 / 0.2), transparent 72%),
+      radial-gradient(ellipse 58% 40% at 0% 100%, oklch(0.34 0.08 205 / 0.14), transparent 74%);
+  }
+}
+
+@media print {
+  @page {
+    margin: 10mm;
+  }
+
+  html,
+  body {
+    background: white !important;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Collapse the live UI so it does not occupy the printed page. */
+  body * {
+    visibility: hidden !important;
+    height: 0 !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overflow: hidden !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  /* Keep the chain of ancestors so the document can render, but un-center dialogs. */
+  body:has(.print-document),
+  body *:has(.print-document) {
+    visibility: visible !important;
+    height: auto !important;
+    overflow: visible !important;
+    position: static !important;
+    transform: none !important;
+    translate: none !important;
+    inset: auto !important;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    background: transparent !important;
+  }
+
+  .print-offscreen {
+    position: static !important;
+    left: auto !important;
+    width: 100% !important;
+    pointer-events: none !important;
+  }
+
+  .print-document,
+  .print-document * {
+    visibility: visible !important;
+    height: auto !important;
+    overflow: visible !important;
+    margin: revert !important;
+    padding: revert !important;
+    border: revert !important;
+    box-shadow: none !important;
+  }
+
+  .print-document {
+    position: static !important;
+    inset: auto !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    background: white !important;
+    color: black !important;
+    border: none !important;
+    border-radius: 0 !important;
+  }
+
+  .print-hidden,
+  [data-slot="dialog-overlay"],
+  [data-slot="dialog-close"],
+  [data-slot="sidebar"],
+  [data-sidebar] {
+    display: none !important;
+    visibility: hidden !important;
+    height: 0 !important;
+  }
+}
+
+/* Date picker: keep the popup aligned and avoid the 1900 year-select default. */
+.edzul-datepicker-popper {
+  z-index: 80;
+}
+.edzul-datepicker.react-datepicker {
+  font-family: inherit;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+.edzul-datepicker .react-datepicker__month-container {
+  float: none;
+}
+.edzul-datepicker .react-datepicker__header {
+  background: var(--muted);
+  border-bottom: 1px solid var(--border);
+  padding-top: 0.6rem;
+}
+.edzul-datepicker .react-datepicker__current-month,
+.edzul-datepicker .react-datepicker-time__header,
+.edzul-datepicker .react-datepicker-year-header {
+  display: none;
+}
+.edzul-datepicker .react-datepicker__day--in-range,
+.edzul-datepicker .react-datepicker__day--in-selecting-range {
+  background: color-mix(in srgb, var(--primary) 22%, transparent);
+  color: var(--foreground);
+}
+.edzul-datepicker .react-datepicker__day--selected,
+.edzul-datepicker .react-datepicker__day--keyboard-selected,
+.edzul-datepicker .react-datepicker__day--range-start,
+.edzul-datepicker .react-datepicker__day--range-end,
+.edzul-datepicker .react-datepicker__day--selecting-range-start,
+.edzul-datepicker .react-datepicker__day--selecting-range-end {
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+
+
+/* School insights: restrained cyan edges and navy panels from the dashboard reference. */
+.insight-surface {
+  border: 1px solid color-mix(in srgb, var(--primary) 16%, var(--border));
+  background: linear-gradient(130deg, var(--card), color-mix(in srgb, var(--card) 96%, #06b6d4));
+  box-shadow: 0 2px 12px rgb(15 23 42 / 3%);
+}
+.dark .insight-surface {
+  border-color: #0d354b;
+  background: linear-gradient(125deg, #082433 0%, #071c2c 65%, #081e30 100%);
+  box-shadow: inset 0 1px 0 rgb(56 189 248 / 3%), 0 6px 22px rgb(0 0 0 / 9%);
+}
+.dark .insight-surface .text-muted-foreground { color: #9eb8cf; }
+
+/* App loader: branded gradient ring spinner (light + dark via --gradient-* vars) */
+.app-loader-ring {
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg,
+    var(--gradient-start) 80deg,
+    var(--gradient-mid) 170deg,
+    var(--gradient-end) 260deg,
+    transparent 320deg
+  );
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 6px), #000 calc(100% - 5px));
+  mask: radial-gradient(farthest-side, transparent calc(100% - 6px), #000 calc(100% - 5px));
+  animation: app-loader-spin 0.9s linear infinite;
+}
+
+@keyframes app-loader-spin {
+  to { transform: rotate(360deg); }
+}
+
+.app-loader-breathe {
+  animation: app-loader-breathe 2.2s ease-in-out infinite;
+}
+
+@keyframes app-loader-breathe {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+}
+
+.app-loader-dots span {
+  animation: app-loader-dot 1.4s ease-in-out infinite;
+}
+
+.app-loader-dots span:nth-child(2) { animation-delay: 0.2s; }
+.app-loader-dots span:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes app-loader-dot {
+  0%, 80%, 100% { opacity: 0.2; transform: translateY(0); }
+  40% { opacity: 1; transform: translateY(-3px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app-loader-ring,
+  .app-loader-breathe,
+  .app-loader-dots span {
+    animation: none;
+  }
+}
+
+/* Global route loading indicator: slim top progress bar */
+.global-route-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  width: 100%;
+  height: 3px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  background: linear-gradient(90deg, var(--gradient-start), var(--gradient-mid), var(--gradient-end));
+}
+
+.global-route-progress--active {
+  opacity: 1;
+}
+
+.global-route-progress--active::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 40%;
+  background: linear-gradient(90deg, transparent, oklch(1 0 0 / 0.9), transparent);
+  animation: global-route-progress-sheen 1.1s ease-in-out infinite;
+}
+
+@keyframes global-route-progress-sheen {
+  0% { inset-inline-start: -40%; }
+  100% { inset-inline-start: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .global-route-progress--active::after {
+    animation: none;
+  }
+}

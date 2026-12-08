@@ -1,0 +1,1489 @@
+grade,section,day,period,start_time,end_time,subject,teacher,room,class_teacher,course
+L.K.G,A,Monday,P1,08:30,09:15,Maths,Abdul Khader.S,LKG-A,yes,SCERT
+L.K.G,A,Monday,P2,09:15,10:00,English,Nagendra.T,LKG-A,,SCERT
+L.K.G,A,Monday,Break,10:00,10:15,Break,,,,SCERT
+L.K.G,A,Monday,P3,10:15,11:00,Telugu,Sunitha.A,LKG-A,,SCERT
+L.K.G,A,Monday,P4,11:00,11:45,EVS,Sarveshwara.B,LKG-A,,SCERT
+L.K.G,A,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+L.K.G,A,Monday,P5,12:30,13:15,Maths,Abdul Khader.S,LKG-A,yes,SCERT
+L.K.G,A,Monday,P6,13:15,14:00,English,Nagendra.T,LKG-A,,SCERT
+L.K.G,A,Tuesday,P1,08:30,09:15,Maths,Abdul Khader.S,LKG-A,yes,SCERT
+L.K.G,A,Tuesday,P2,09:15,10:00,Telugu,Sunitha.A,LKG-A,,SCERT
+L.K.G,A,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+L.K.G,A,Tuesday,P3,10:15,11:00,EVS,Sarveshwara.B,LKG-A,,SCERT
+L.K.G,A,Tuesday,P4,11:00,11:45,English,Nagendra.T,LKG-A,,SCERT
+L.K.G,A,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+L.K.G,A,Tuesday,P5,12:30,13:15,Maths,Abdul Khader.S,LKG-A,yes,SCERT
+L.K.G,A,Tuesday,P6,13:15,14:00,Telugu,Sunitha.A,LKG-A,,SCERT
+L.K.G,A,Wednesday,P1,08:30,09:15,Maths,Abdul Khader.S,LKG-A,yes,SCERT
+L.K.G,A,Wednesday,P2,09:15,10:00,EVS,Sarveshwara.B,LKG-A,,SCERT
+L.K.G,A,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+L.K.G,A,Wednesday,P3,10:15,11:00,English,Nagendra.T,LKG-A,,SCERT
+L.K.G,A,Wednesday,P4,11:00,11:45,Telugu,Sunitha.A,LKG-A,,SCERT
+L.K.G,A,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+L.K.G,A,Wednesday,P5,12:30,13:15,Maths,Abdul Khader.S,LKG-A,yes,SCERT
+L.K.G,A,Wednesday,P6,13:15,14:00,EVS,Sarveshwara.B,LKG-A,,SCERT
+L.K.G,A,Thursday,P1,08:30,09:15,Maths,Abdul Khader.S,LKG-A,yes,SCERT
+L.K.G,A,Thursday,P2,09:15,10:00,English,Nagendra.T,LKG-A,,SCERT
+L.K.G,A,Thursday,Break,10:00,10:15,Break,,,,SCERT
+L.K.G,A,Thursday,P3,10:15,11:00,Telugu,Sunitha.A,LKG-A,,SCERT
+L.K.G,A,Thursday,P4,11:00,11:45,EVS,Sarveshwara.B,LKG-A,,SCERT
+L.K.G,A,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+L.K.G,A,Thursday,P5,12:30,13:15,Maths,Abdul Khader.S,LKG-A,yes,SCERT
+L.K.G,A,Thursday,P6,13:15,14:00,English,Nagendra.T,LKG-A,,SCERT
+L.K.G,A,Friday,P1,08:30,09:15,Maths,Abdul Khader.S,LKG-A,yes,SCERT
+L.K.G,A,Friday,P2,09:15,10:00,Telugu,Sunitha.A,LKG-A,,SCERT
+L.K.G,A,Friday,Break,10:00,10:15,Break,,,,SCERT
+L.K.G,A,Friday,P3,10:15,11:00,EVS,Sarveshwara.B,LKG-A,,SCERT
+L.K.G,A,Friday,P4,11:00,11:45,English,Nagendra.T,LKG-A,,SCERT
+L.K.G,A,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+L.K.G,A,Friday,P5,12:30,13:15,Maths,Abdul Khader.S,LKG-A,yes,SCERT
+L.K.G,A,Friday,P6,13:15,14:00,Telugu,Sunitha.A,LKG-A,,SCERT
+L.K.G,A,Saturday,P1,08:30,09:15,Maths,Abdul Khader.S,LKG-A,yes,SCERT
+L.K.G,A,Saturday,P2,09:15,10:00,EVS,Sarveshwara.B,LKG-A,,SCERT
+L.K.G,A,Saturday,Break,10:00,10:15,Break,,,,SCERT
+L.K.G,A,Saturday,P3,10:15,11:00,English,Nagendra.T,LKG-A,,SCERT
+L.K.G,A,Saturday,P4,11:00,11:45,Telugu,Sunitha.A,LKG-A,,SCERT
+L.K.G,A,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+L.K.G,A,Saturday,P5,12:30,13:15,Maths,Abdul Khader.S,LKG-A,yes,SCERT
+L.K.G,A,Saturday,P6,13:15,14:00,EVS,Sarveshwara.B,LKG-A,,SCERT
+L.K.G,B,Monday,P1,08:30,09:15,Maths,Anjaneyulu.K,LKG-B,yes,SCERT
+L.K.G,B,Monday,P2,09:15,10:00,English,Nageswari.S,LKG-B,,SCERT
+L.K.G,B,Monday,Break,10:00,10:15,Break,,,,SCERT
+L.K.G,B,Monday,P3,10:15,11:00,Telugu,Sunitha.C,LKG-B,,SCERT
+L.K.G,B,Monday,P4,11:00,11:45,EVS,Satyakalavathi.C.N,LKG-B,,SCERT
+L.K.G,B,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+L.K.G,B,Monday,P5,12:30,13:15,Maths,Anjaneyulu.K,LKG-B,yes,SCERT
+L.K.G,B,Monday,P6,13:15,14:00,English,Nageswari.S,LKG-B,,SCERT
+L.K.G,B,Tuesday,P1,08:30,09:15,Maths,Anjaneyulu.K,LKG-B,yes,SCERT
+L.K.G,B,Tuesday,P2,09:15,10:00,Telugu,Sunitha.C,LKG-B,,SCERT
+L.K.G,B,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+L.K.G,B,Tuesday,P3,10:15,11:00,EVS,Satyakalavathi.C.N,LKG-B,,SCERT
+L.K.G,B,Tuesday,P4,11:00,11:45,English,Nageswari.S,LKG-B,,SCERT
+L.K.G,B,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+L.K.G,B,Tuesday,P5,12:30,13:15,Maths,Anjaneyulu.K,LKG-B,yes,SCERT
+L.K.G,B,Tuesday,P6,13:15,14:00,Telugu,Sunitha.C,LKG-B,,SCERT
+L.K.G,B,Wednesday,P1,08:30,09:15,Maths,Anjaneyulu.K,LKG-B,yes,SCERT
+L.K.G,B,Wednesday,P2,09:15,10:00,EVS,Satyakalavathi.C.N,LKG-B,,SCERT
+L.K.G,B,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+L.K.G,B,Wednesday,P3,10:15,11:00,English,Nageswari.S,LKG-B,,SCERT
+L.K.G,B,Wednesday,P4,11:00,11:45,Telugu,Sunitha.C,LKG-B,,SCERT
+L.K.G,B,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+L.K.G,B,Wednesday,P5,12:30,13:15,Maths,Anjaneyulu.K,LKG-B,yes,SCERT
+L.K.G,B,Wednesday,P6,13:15,14:00,EVS,Satyakalavathi.C.N,LKG-B,,SCERT
+L.K.G,B,Thursday,P1,08:30,09:15,Maths,Anjaneyulu.K,LKG-B,yes,SCERT
+L.K.G,B,Thursday,P2,09:15,10:00,English,Nageswari.S,LKG-B,,SCERT
+L.K.G,B,Thursday,Break,10:00,10:15,Break,,,,SCERT
+L.K.G,B,Thursday,P3,10:15,11:00,Telugu,Sunitha.C,LKG-B,,SCERT
+L.K.G,B,Thursday,P4,11:00,11:45,EVS,Satyakalavathi.C.N,LKG-B,,SCERT
+L.K.G,B,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+L.K.G,B,Thursday,P5,12:30,13:15,Maths,Anjaneyulu.K,LKG-B,yes,SCERT
+L.K.G,B,Thursday,P6,13:15,14:00,English,Nageswari.S,LKG-B,,SCERT
+L.K.G,B,Friday,P1,08:30,09:15,Maths,Anjaneyulu.K,LKG-B,yes,SCERT
+L.K.G,B,Friday,P2,09:15,10:00,Telugu,Sunitha.C,LKG-B,,SCERT
+L.K.G,B,Friday,Break,10:00,10:15,Break,,,,SCERT
+L.K.G,B,Friday,P3,10:15,11:00,EVS,Satyakalavathi.C.N,LKG-B,,SCERT
+L.K.G,B,Friday,P4,11:00,11:45,English,Nageswari.S,LKG-B,,SCERT
+L.K.G,B,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+L.K.G,B,Friday,P5,12:30,13:15,Maths,Anjaneyulu.K,LKG-B,yes,SCERT
+L.K.G,B,Friday,P6,13:15,14:00,Telugu,Sunitha.C,LKG-B,,SCERT
+L.K.G,B,Saturday,P1,08:30,09:15,Maths,Anjaneyulu.K,LKG-B,yes,SCERT
+L.K.G,B,Saturday,P2,09:15,10:00,EVS,Satyakalavathi.C.N,LKG-B,,SCERT
+L.K.G,B,Saturday,Break,10:00,10:15,Break,,,,SCERT
+L.K.G,B,Saturday,P3,10:15,11:00,English,Nageswari.S,LKG-B,,SCERT
+L.K.G,B,Saturday,P4,11:00,11:45,Telugu,Sunitha.C,LKG-B,,SCERT
+L.K.G,B,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+L.K.G,B,Saturday,P5,12:30,13:15,Maths,Anjaneyulu.K,LKG-B,yes,SCERT
+L.K.G,B,Saturday,P6,13:15,14:00,EVS,Satyakalavathi.C.N,LKG-B,,SCERT
+U.K.G,A,Monday,P1,08:30,09:15,Maths,Aruna.B,UKG-A,yes,SCERT
+U.K.G,A,Monday,P2,09:15,10:00,English,Nandini Reddy.T,UKG-A,,SCERT
+U.K.G,A,Monday,Break,10:00,10:15,Break,,,,SCERT
+U.K.G,A,Monday,P3,10:15,11:00,Telugu,Sunithamma.P,UKG-A,,SCERT
+U.K.G,A,Monday,P4,11:00,11:45,EVS,Shaheena.D,UKG-A,,SCERT
+U.K.G,A,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+U.K.G,A,Monday,P5,12:30,13:15,Maths,Aruna.B,UKG-A,yes,SCERT
+U.K.G,A,Monday,P6,13:15,14:00,English,Nandini Reddy.T,UKG-A,,SCERT
+U.K.G,A,Tuesday,P1,08:30,09:15,Maths,Aruna.B,UKG-A,yes,SCERT
+U.K.G,A,Tuesday,P2,09:15,10:00,Telugu,Sunithamma.P,UKG-A,,SCERT
+U.K.G,A,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+U.K.G,A,Tuesday,P3,10:15,11:00,EVS,Shaheena.D,UKG-A,,SCERT
+U.K.G,A,Tuesday,P4,11:00,11:45,English,Nandini Reddy.T,UKG-A,,SCERT
+U.K.G,A,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+U.K.G,A,Tuesday,P5,12:30,13:15,Maths,Aruna.B,UKG-A,yes,SCERT
+U.K.G,A,Tuesday,P6,13:15,14:00,Telugu,Sunithamma.P,UKG-A,,SCERT
+U.K.G,A,Wednesday,P1,08:30,09:15,Maths,Aruna.B,UKG-A,yes,SCERT
+U.K.G,A,Wednesday,P2,09:15,10:00,EVS,Shaheena.D,UKG-A,,SCERT
+U.K.G,A,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+U.K.G,A,Wednesday,P3,10:15,11:00,English,Nandini Reddy.T,UKG-A,,SCERT
+U.K.G,A,Wednesday,P4,11:00,11:45,Telugu,Sunithamma.P,UKG-A,,SCERT
+U.K.G,A,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+U.K.G,A,Wednesday,P5,12:30,13:15,Maths,Aruna.B,UKG-A,yes,SCERT
+U.K.G,A,Wednesday,P6,13:15,14:00,EVS,Shaheena.D,UKG-A,,SCERT
+U.K.G,A,Thursday,P1,08:30,09:15,Maths,Aruna.B,UKG-A,yes,SCERT
+U.K.G,A,Thursday,P2,09:15,10:00,English,Nandini Reddy.T,UKG-A,,SCERT
+U.K.G,A,Thursday,Break,10:00,10:15,Break,,,,SCERT
+U.K.G,A,Thursday,P3,10:15,11:00,Telugu,Sunithamma.P,UKG-A,,SCERT
+U.K.G,A,Thursday,P4,11:00,11:45,EVS,Shaheena.D,UKG-A,,SCERT
+U.K.G,A,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+U.K.G,A,Thursday,P5,12:30,13:15,Maths,Aruna.B,UKG-A,yes,SCERT
+U.K.G,A,Thursday,P6,13:15,14:00,English,Nandini Reddy.T,UKG-A,,SCERT
+U.K.G,A,Friday,P1,08:30,09:15,Maths,Aruna.B,UKG-A,yes,SCERT
+U.K.G,A,Friday,P2,09:15,10:00,Telugu,Sunithamma.P,UKG-A,,SCERT
+U.K.G,A,Friday,Break,10:00,10:15,Break,,,,SCERT
+U.K.G,A,Friday,P3,10:15,11:00,EVS,Shaheena.D,UKG-A,,SCERT
+U.K.G,A,Friday,P4,11:00,11:45,English,Nandini Reddy.T,UKG-A,,SCERT
+U.K.G,A,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+U.K.G,A,Friday,P5,12:30,13:15,Maths,Aruna.B,UKG-A,yes,SCERT
+U.K.G,A,Friday,P6,13:15,14:00,Telugu,Sunithamma.P,UKG-A,,SCERT
+U.K.G,A,Saturday,P1,08:30,09:15,Maths,Aruna.B,UKG-A,yes,SCERT
+U.K.G,A,Saturday,P2,09:15,10:00,EVS,Shaheena.D,UKG-A,,SCERT
+U.K.G,A,Saturday,Break,10:00,10:15,Break,,,,SCERT
+U.K.G,A,Saturday,P3,10:15,11:00,English,Nandini Reddy.T,UKG-A,,SCERT
+U.K.G,A,Saturday,P4,11:00,11:45,Telugu,Sunithamma.P,UKG-A,,SCERT
+U.K.G,A,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+U.K.G,A,Saturday,P5,12:30,13:15,Maths,Aruna.B,UKG-A,yes,SCERT
+U.K.G,A,Saturday,P6,13:15,14:00,EVS,Shaheena.D,UKG-A,,SCERT
+U.K.G,B,Monday,P1,08:30,09:15,Maths,Aruna.P,UKG-B,yes,SCERT
+U.K.G,B,Monday,P2,09:15,10:00,English,Nirmala.D,UKG-B,,SCERT
+U.K.G,B,Monday,Break,10:00,10:15,Break,,,,SCERT
+U.K.G,B,Monday,P3,10:15,11:00,Telugu,Triveni.B,UKG-B,,SCERT
+U.K.G,B,Monday,P4,11:00,11:45,EVS,Shalini.K,UKG-B,,SCERT
+U.K.G,B,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+U.K.G,B,Monday,P5,12:30,13:15,Maths,Aruna.P,UKG-B,yes,SCERT
+U.K.G,B,Monday,P6,13:15,14:00,English,Nirmala.D,UKG-B,,SCERT
+U.K.G,B,Tuesday,P1,08:30,09:15,Maths,Aruna.P,UKG-B,yes,SCERT
+U.K.G,B,Tuesday,P2,09:15,10:00,Telugu,Triveni.B,UKG-B,,SCERT
+U.K.G,B,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+U.K.G,B,Tuesday,P3,10:15,11:00,EVS,Shalini.K,UKG-B,,SCERT
+U.K.G,B,Tuesday,P4,11:00,11:45,English,Nirmala.D,UKG-B,,SCERT
+U.K.G,B,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+U.K.G,B,Tuesday,P5,12:30,13:15,Maths,Aruna.P,UKG-B,yes,SCERT
+U.K.G,B,Tuesday,P6,13:15,14:00,Telugu,Triveni.B,UKG-B,,SCERT
+U.K.G,B,Wednesday,P1,08:30,09:15,Maths,Aruna.P,UKG-B,yes,SCERT
+U.K.G,B,Wednesday,P2,09:15,10:00,EVS,Shalini.K,UKG-B,,SCERT
+U.K.G,B,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+U.K.G,B,Wednesday,P3,10:15,11:00,English,Nirmala.D,UKG-B,,SCERT
+U.K.G,B,Wednesday,P4,11:00,11:45,Telugu,Triveni.B,UKG-B,,SCERT
+U.K.G,B,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+U.K.G,B,Wednesday,P5,12:30,13:15,Maths,Aruna.P,UKG-B,yes,SCERT
+U.K.G,B,Wednesday,P6,13:15,14:00,EVS,Shalini.K,UKG-B,,SCERT
+U.K.G,B,Thursday,P1,08:30,09:15,Maths,Aruna.P,UKG-B,yes,SCERT
+U.K.G,B,Thursday,P2,09:15,10:00,English,Nirmala.D,UKG-B,,SCERT
+U.K.G,B,Thursday,Break,10:00,10:15,Break,,,,SCERT
+U.K.G,B,Thursday,P3,10:15,11:00,Telugu,Triveni.B,UKG-B,,SCERT
+U.K.G,B,Thursday,P4,11:00,11:45,EVS,Shalini.K,UKG-B,,SCERT
+U.K.G,B,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+U.K.G,B,Thursday,P5,12:30,13:15,Maths,Aruna.P,UKG-B,yes,SCERT
+U.K.G,B,Thursday,P6,13:15,14:00,English,Nirmala.D,UKG-B,,SCERT
+U.K.G,B,Friday,P1,08:30,09:15,Maths,Aruna.P,UKG-B,yes,SCERT
+U.K.G,B,Friday,P2,09:15,10:00,Telugu,Triveni.B,UKG-B,,SCERT
+U.K.G,B,Friday,Break,10:00,10:15,Break,,,,SCERT
+U.K.G,B,Friday,P3,10:15,11:00,EVS,Shalini.K,UKG-B,,SCERT
+U.K.G,B,Friday,P4,11:00,11:45,English,Nirmala.D,UKG-B,,SCERT
+U.K.G,B,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+U.K.G,B,Friday,P5,12:30,13:15,Maths,Aruna.P,UKG-B,yes,SCERT
+U.K.G,B,Friday,P6,13:15,14:00,Telugu,Triveni.B,UKG-B,,SCERT
+U.K.G,B,Saturday,P1,08:30,09:15,Maths,Aruna.P,UKG-B,yes,SCERT
+U.K.G,B,Saturday,P2,09:15,10:00,EVS,Shalini.K,UKG-B,,SCERT
+U.K.G,B,Saturday,Break,10:00,10:15,Break,,,,SCERT
+U.K.G,B,Saturday,P3,10:15,11:00,English,Nirmala.D,UKG-B,,SCERT
+U.K.G,B,Saturday,P4,11:00,11:45,Telugu,Triveni.B,UKG-B,,SCERT
+U.K.G,B,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+U.K.G,B,Saturday,P5,12:30,13:15,Maths,Aruna.P,UKG-B,yes,SCERT
+U.K.G,B,Saturday,P6,13:15,14:00,EVS,Shalini.K,UKG-B,,SCERT
+1,A,Monday,P1,08:30,09:15,Maths,Arunamma,1-A,yes,SCERT
+1,A,Monday,P2,09:15,10:00,English,Padmavathi.Y,1-A,,SCERT
+1,A,Monday,Break,10:00,10:15,Break,,,,SCERT
+1,A,Monday,P3,10:15,11:00,Telugu,Uma Bhai.S,1-A,,SCERT
+1,A,Monday,P4,11:00,11:45,EVS,Shanthi Kumar.M,1-A,,SCERT
+1,A,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+1,A,Monday,P5,12:30,13:15,Maths,Arunamma,1-A,yes,SCERT
+1,A,Monday,P6,13:15,14:00,English,Padmavathi.Y,1-A,,SCERT
+1,A,Tuesday,P1,08:30,09:15,Maths,Arunamma,1-A,yes,SCERT
+1,A,Tuesday,P2,09:15,10:00,Telugu,Uma Bhai.S,1-A,,SCERT
+1,A,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+1,A,Tuesday,P3,10:15,11:00,EVS,Shanthi Kumar.M,1-A,,SCERT
+1,A,Tuesday,P4,11:00,11:45,English,Padmavathi.Y,1-A,,SCERT
+1,A,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+1,A,Tuesday,P5,12:30,13:15,Maths,Arunamma,1-A,yes,SCERT
+1,A,Tuesday,P6,13:15,14:00,Telugu,Uma Bhai.S,1-A,,SCERT
+1,A,Wednesday,P1,08:30,09:15,Maths,Arunamma,1-A,yes,SCERT
+1,A,Wednesday,P2,09:15,10:00,EVS,Shanthi Kumar.M,1-A,,SCERT
+1,A,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+1,A,Wednesday,P3,10:15,11:00,English,Padmavathi.Y,1-A,,SCERT
+1,A,Wednesday,P4,11:00,11:45,Telugu,Uma Bhai.S,1-A,,SCERT
+1,A,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+1,A,Wednesday,P5,12:30,13:15,Maths,Arunamma,1-A,yes,SCERT
+1,A,Wednesday,P6,13:15,14:00,EVS,Shanthi Kumar.M,1-A,,SCERT
+1,A,Thursday,P1,08:30,09:15,Maths,Arunamma,1-A,yes,SCERT
+1,A,Thursday,P2,09:15,10:00,English,Padmavathi.Y,1-A,,SCERT
+1,A,Thursday,Break,10:00,10:15,Break,,,,SCERT
+1,A,Thursday,P3,10:15,11:00,Telugu,Uma Bhai.S,1-A,,SCERT
+1,A,Thursday,P4,11:00,11:45,EVS,Shanthi Kumar.M,1-A,,SCERT
+1,A,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+1,A,Thursday,P5,12:30,13:15,Maths,Arunamma,1-A,yes,SCERT
+1,A,Thursday,P6,13:15,14:00,English,Padmavathi.Y,1-A,,SCERT
+1,A,Friday,P1,08:30,09:15,Maths,Arunamma,1-A,yes,SCERT
+1,A,Friday,P2,09:15,10:00,Telugu,Uma Bhai.S,1-A,,SCERT
+1,A,Friday,Break,10:00,10:15,Break,,,,SCERT
+1,A,Friday,P3,10:15,11:00,EVS,Shanthi Kumar.M,1-A,,SCERT
+1,A,Friday,P4,11:00,11:45,English,Padmavathi.Y,1-A,,SCERT
+1,A,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+1,A,Friday,P5,12:30,13:15,Maths,Arunamma,1-A,yes,SCERT
+1,A,Friday,P6,13:15,14:00,Telugu,Uma Bhai.S,1-A,,SCERT
+1,A,Saturday,P1,08:30,09:15,Maths,Arunamma,1-A,yes,SCERT
+1,A,Saturday,P2,09:15,10:00,EVS,Shanthi Kumar.M,1-A,,SCERT
+1,A,Saturday,Break,10:00,10:15,Break,,,,SCERT
+1,A,Saturday,P3,10:15,11:00,English,Padmavathi.Y,1-A,,SCERT
+1,A,Saturday,P4,11:00,11:45,Telugu,Uma Bhai.S,1-A,,SCERT
+1,A,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+1,A,Saturday,P5,12:30,13:15,Maths,Arunamma,1-A,yes,SCERT
+1,A,Saturday,P6,13:15,14:00,EVS,Shanthi Kumar.M,1-A,,SCERT
+1,B,Monday,P1,08:30,09:15,Maths,Bayanna.B,1-B,yes,SCERT
+1,B,Monday,P2,09:15,10:00,English,Pavan Kumar.S,1-B,,SCERT
+1,B,Monday,Break,10:00,10:15,Break,,,,SCERT
+1,B,Monday,P3,10:15,11:00,Telugu,Vani.E,1-B,,SCERT
+1,B,Monday,P4,11:00,11:45,EVS,Shilpa Devi.D,1-B,,SCERT
+1,B,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+1,B,Monday,P5,12:30,13:15,Maths,Bayanna.B,1-B,yes,SCERT
+1,B,Monday,P6,13:15,14:00,English,Pavan Kumar.S,1-B,,SCERT
+1,B,Tuesday,P1,08:30,09:15,Maths,Bayanna.B,1-B,yes,SCERT
+1,B,Tuesday,P2,09:15,10:00,Telugu,Vani.E,1-B,,SCERT
+1,B,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+1,B,Tuesday,P3,10:15,11:00,EVS,Shilpa Devi.D,1-B,,SCERT
+1,B,Tuesday,P4,11:00,11:45,English,Pavan Kumar.S,1-B,,SCERT
+1,B,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+1,B,Tuesday,P5,12:30,13:15,Maths,Bayanna.B,1-B,yes,SCERT
+1,B,Tuesday,P6,13:15,14:00,Telugu,Vani.E,1-B,,SCERT
+1,B,Wednesday,P1,08:30,09:15,Maths,Bayanna.B,1-B,yes,SCERT
+1,B,Wednesday,P2,09:15,10:00,EVS,Shilpa Devi.D,1-B,,SCERT
+1,B,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+1,B,Wednesday,P3,10:15,11:00,English,Pavan Kumar.S,1-B,,SCERT
+1,B,Wednesday,P4,11:00,11:45,Telugu,Vani.E,1-B,,SCERT
+1,B,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+1,B,Wednesday,P5,12:30,13:15,Maths,Bayanna.B,1-B,yes,SCERT
+1,B,Wednesday,P6,13:15,14:00,EVS,Shilpa Devi.D,1-B,,SCERT
+1,B,Thursday,P1,08:30,09:15,Maths,Bayanna.B,1-B,yes,SCERT
+1,B,Thursday,P2,09:15,10:00,English,Pavan Kumar.S,1-B,,SCERT
+1,B,Thursday,Break,10:00,10:15,Break,,,,SCERT
+1,B,Thursday,P3,10:15,11:00,Telugu,Vani.E,1-B,,SCERT
+1,B,Thursday,P4,11:00,11:45,EVS,Shilpa Devi.D,1-B,,SCERT
+1,B,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+1,B,Thursday,P5,12:30,13:15,Maths,Bayanna.B,1-B,yes,SCERT
+1,B,Thursday,P6,13:15,14:00,English,Pavan Kumar.S,1-B,,SCERT
+1,B,Friday,P1,08:30,09:15,Maths,Bayanna.B,1-B,yes,SCERT
+1,B,Friday,P2,09:15,10:00,Telugu,Vani.E,1-B,,SCERT
+1,B,Friday,Break,10:00,10:15,Break,,,,SCERT
+1,B,Friday,P3,10:15,11:00,EVS,Shilpa Devi.D,1-B,,SCERT
+1,B,Friday,P4,11:00,11:45,English,Pavan Kumar.S,1-B,,SCERT
+1,B,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+1,B,Friday,P5,12:30,13:15,Maths,Bayanna.B,1-B,yes,SCERT
+1,B,Friday,P6,13:15,14:00,Telugu,Vani.E,1-B,,SCERT
+1,B,Saturday,P1,08:30,09:15,Maths,Bayanna.B,1-B,yes,SCERT
+1,B,Saturday,P2,09:15,10:00,EVS,Shilpa Devi.D,1-B,,SCERT
+1,B,Saturday,Break,10:00,10:15,Break,,,,SCERT
+1,B,Saturday,P3,10:15,11:00,English,Pavan Kumar.S,1-B,,SCERT
+1,B,Saturday,P4,11:00,11:45,Telugu,Vani.E,1-B,,SCERT
+1,B,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+1,B,Saturday,P5,12:30,13:15,Maths,Bayanna.B,1-B,yes,SCERT
+1,B,Saturday,P6,13:15,14:00,EVS,Shilpa Devi.D,1-B,,SCERT
+1,C,Monday,P1,08:30,09:15,Maths,Bhavani.S,1-C,yes,SCERT
+1,C,Monday,P2,09:15,10:00,English,Pavani.M,1-C,,SCERT
+1,C,Monday,Break,10:00,10:15,Break,,,,SCERT
+1,C,Monday,P3,10:15,11:00,Telugu,Varalakshmi.B.G,1-C,,SCERT
+1,C,Monday,P4,11:00,11:45,EVS,Somesh.M,1-C,,SCERT
+1,C,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+1,C,Monday,P5,12:30,13:15,Maths,Bhavani.S,1-C,yes,SCERT
+1,C,Monday,P6,13:15,14:00,English,Pavani.M,1-C,,SCERT
+1,C,Tuesday,P1,08:30,09:15,Maths,Bhavani.S,1-C,yes,SCERT
+1,C,Tuesday,P2,09:15,10:00,Telugu,Varalakshmi.B.G,1-C,,SCERT
+1,C,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+1,C,Tuesday,P3,10:15,11:00,EVS,Somesh.M,1-C,,SCERT
+1,C,Tuesday,P4,11:00,11:45,English,Pavani.M,1-C,,SCERT
+1,C,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+1,C,Tuesday,P5,12:30,13:15,Maths,Bhavani.S,1-C,yes,SCERT
+1,C,Tuesday,P6,13:15,14:00,Telugu,Varalakshmi.B.G,1-C,,SCERT
+1,C,Wednesday,P1,08:30,09:15,Maths,Bhavani.S,1-C,yes,SCERT
+1,C,Wednesday,P2,09:15,10:00,EVS,Somesh.M,1-C,,SCERT
+1,C,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+1,C,Wednesday,P3,10:15,11:00,English,Pavani.M,1-C,,SCERT
+1,C,Wednesday,P4,11:00,11:45,Telugu,Varalakshmi.B.G,1-C,,SCERT
+1,C,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+1,C,Wednesday,P5,12:30,13:15,Maths,Bhavani.S,1-C,yes,SCERT
+1,C,Wednesday,P6,13:15,14:00,EVS,Somesh.M,1-C,,SCERT
+1,C,Thursday,P1,08:30,09:15,Maths,Bhavani.S,1-C,yes,SCERT
+1,C,Thursday,P2,09:15,10:00,English,Pavani.M,1-C,,SCERT
+1,C,Thursday,Break,10:00,10:15,Break,,,,SCERT
+1,C,Thursday,P3,10:15,11:00,Telugu,Varalakshmi.B.G,1-C,,SCERT
+1,C,Thursday,P4,11:00,11:45,EVS,Somesh.M,1-C,,SCERT
+1,C,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+1,C,Thursday,P5,12:30,13:15,Maths,Bhavani.S,1-C,yes,SCERT
+1,C,Thursday,P6,13:15,14:00,English,Pavani.M,1-C,,SCERT
+1,C,Friday,P1,08:30,09:15,Maths,Bhavani.S,1-C,yes,SCERT
+1,C,Friday,P2,09:15,10:00,Telugu,Varalakshmi.B.G,1-C,,SCERT
+1,C,Friday,Break,10:00,10:15,Break,,,,SCERT
+1,C,Friday,P3,10:15,11:00,EVS,Somesh.M,1-C,,SCERT
+1,C,Friday,P4,11:00,11:45,English,Pavani.M,1-C,,SCERT
+1,C,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+1,C,Friday,P5,12:30,13:15,Maths,Bhavani.S,1-C,yes,SCERT
+1,C,Friday,P6,13:15,14:00,Telugu,Varalakshmi.B.G,1-C,,SCERT
+1,C,Saturday,P1,08:30,09:15,Maths,Bhavani.S,1-C,yes,SCERT
+1,C,Saturday,P2,09:15,10:00,EVS,Somesh.M,1-C,,SCERT
+1,C,Saturday,Break,10:00,10:15,Break,,,,SCERT
+1,C,Saturday,P3,10:15,11:00,English,Pavani.M,1-C,,SCERT
+1,C,Saturday,P4,11:00,11:45,Telugu,Varalakshmi.B.G,1-C,,SCERT
+1,C,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+1,C,Saturday,P5,12:30,13:15,Maths,Bhavani.S,1-C,yes,SCERT
+1,C,Saturday,P6,13:15,14:00,EVS,Somesh.M,1-C,,SCERT
+2,A,Monday,P1,08:30,09:15,Maths,Chamundeshwari.M,2-A,yes,SCERT
+2,A,Monday,P2,09:15,10:00,English,Prameela.R,2-A,,SCERT
+2,A,Monday,Break,10:00,10:15,Break,,,,SCERT
+2,A,Monday,P3,10:15,11:00,Telugu,Varalamma,2-A,,SCERT
+2,A,Monday,P4,11:00,11:45,EVS,Sreedevi.M,2-A,,SCERT
+2,A,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+2,A,Monday,P5,12:30,13:15,Maths,Chamundeshwari.M,2-A,yes,SCERT
+2,A,Monday,P6,13:15,14:00,English,Prameela.R,2-A,,SCERT
+2,A,Tuesday,P1,08:30,09:15,Maths,Chamundeshwari.M,2-A,yes,SCERT
+2,A,Tuesday,P2,09:15,10:00,Telugu,Varalamma,2-A,,SCERT
+2,A,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+2,A,Tuesday,P3,10:15,11:00,EVS,Sreedevi.M,2-A,,SCERT
+2,A,Tuesday,P4,11:00,11:45,English,Prameela.R,2-A,,SCERT
+2,A,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+2,A,Tuesday,P5,12:30,13:15,Maths,Chamundeshwari.M,2-A,yes,SCERT
+2,A,Tuesday,P6,13:15,14:00,Telugu,Varalamma,2-A,,SCERT
+2,A,Wednesday,P1,08:30,09:15,Maths,Chamundeshwari.M,2-A,yes,SCERT
+2,A,Wednesday,P2,09:15,10:00,EVS,Sreedevi.M,2-A,,SCERT
+2,A,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+2,A,Wednesday,P3,10:15,11:00,English,Prameela.R,2-A,,SCERT
+2,A,Wednesday,P4,11:00,11:45,Telugu,Varalamma,2-A,,SCERT
+2,A,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+2,A,Wednesday,P5,12:30,13:15,Maths,Chamundeshwari.M,2-A,yes,SCERT
+2,A,Wednesday,P6,13:15,14:00,EVS,Sreedevi.M,2-A,,SCERT
+2,A,Thursday,P1,08:30,09:15,Maths,Chamundeshwari.M,2-A,yes,SCERT
+2,A,Thursday,P2,09:15,10:00,English,Prameela.R,2-A,,SCERT
+2,A,Thursday,Break,10:00,10:15,Break,,,,SCERT
+2,A,Thursday,P3,10:15,11:00,Telugu,Varalamma,2-A,,SCERT
+2,A,Thursday,P4,11:00,11:45,EVS,Sreedevi.M,2-A,,SCERT
+2,A,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+2,A,Thursday,P5,12:30,13:15,Maths,Chamundeshwari.M,2-A,yes,SCERT
+2,A,Thursday,P6,13:15,14:00,English,Prameela.R,2-A,,SCERT
+2,A,Friday,P1,08:30,09:15,Maths,Chamundeshwari.M,2-A,yes,SCERT
+2,A,Friday,P2,09:15,10:00,Telugu,Varalamma,2-A,,SCERT
+2,A,Friday,Break,10:00,10:15,Break,,,,SCERT
+2,A,Friday,P3,10:15,11:00,EVS,Sreedevi.M,2-A,,SCERT
+2,A,Friday,P4,11:00,11:45,English,Prameela.R,2-A,,SCERT
+2,A,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+2,A,Friday,P5,12:30,13:15,Maths,Chamundeshwari.M,2-A,yes,SCERT
+2,A,Friday,P6,13:15,14:00,Telugu,Varalamma,2-A,,SCERT
+2,A,Saturday,P1,08:30,09:15,Maths,Chamundeshwari.M,2-A,yes,SCERT
+2,A,Saturday,P2,09:15,10:00,EVS,Sreedevi.M,2-A,,SCERT
+2,A,Saturday,Break,10:00,10:15,Break,,,,SCERT
+2,A,Saturday,P3,10:15,11:00,English,Prameela.R,2-A,,SCERT
+2,A,Saturday,P4,11:00,11:45,Telugu,Varalamma,2-A,,SCERT
+2,A,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+2,A,Saturday,P5,12:30,13:15,Maths,Chamundeshwari.M,2-A,yes,SCERT
+2,A,Saturday,P6,13:15,14:00,EVS,Sreedevi.M,2-A,,SCERT
+2,B,Monday,P1,08:30,09:15,Maths,Chandra Kala.K,2-B,yes,SCERT
+2,B,Monday,P2,09:15,10:00,English,Praveen.E,2-B,,SCERT
+2,B,Monday,Break,10:00,10:15,Break,,,,SCERT
+2,B,Monday,P3,10:15,11:00,Telugu,Veena.K,2-B,,SCERT
+2,B,Monday,P4,11:00,11:45,EVS,Sridevi.G,2-B,,SCERT
+2,B,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+2,B,Monday,P5,12:30,13:15,Maths,Chandra Kala.K,2-B,yes,SCERT
+2,B,Monday,P6,13:15,14:00,English,Praveen.E,2-B,,SCERT
+2,B,Tuesday,P1,08:30,09:15,Maths,Chandra Kala.K,2-B,yes,SCERT
+2,B,Tuesday,P2,09:15,10:00,Telugu,Veena.K,2-B,,SCERT
+2,B,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+2,B,Tuesday,P3,10:15,11:00,EVS,Sridevi.G,2-B,,SCERT
+2,B,Tuesday,P4,11:00,11:45,English,Praveen.E,2-B,,SCERT
+2,B,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+2,B,Tuesday,P5,12:30,13:15,Maths,Chandra Kala.K,2-B,yes,SCERT
+2,B,Tuesday,P6,13:15,14:00,Telugu,Veena.K,2-B,,SCERT
+2,B,Wednesday,P1,08:30,09:15,Maths,Chandra Kala.K,2-B,yes,SCERT
+2,B,Wednesday,P2,09:15,10:00,EVS,Sridevi.G,2-B,,SCERT
+2,B,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+2,B,Wednesday,P3,10:15,11:00,English,Praveen.E,2-B,,SCERT
+2,B,Wednesday,P4,11:00,11:45,Telugu,Veena.K,2-B,,SCERT
+2,B,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+2,B,Wednesday,P5,12:30,13:15,Maths,Chandra Kala.K,2-B,yes,SCERT
+2,B,Wednesday,P6,13:15,14:00,EVS,Sridevi.G,2-B,,SCERT
+2,B,Thursday,P1,08:30,09:15,Maths,Chandra Kala.K,2-B,yes,SCERT
+2,B,Thursday,P2,09:15,10:00,English,Praveen.E,2-B,,SCERT
+2,B,Thursday,Break,10:00,10:15,Break,,,,SCERT
+2,B,Thursday,P3,10:15,11:00,Telugu,Veena.K,2-B,,SCERT
+2,B,Thursday,P4,11:00,11:45,EVS,Sridevi.G,2-B,,SCERT
+2,B,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+2,B,Thursday,P5,12:30,13:15,Maths,Chandra Kala.K,2-B,yes,SCERT
+2,B,Thursday,P6,13:15,14:00,English,Praveen.E,2-B,,SCERT
+2,B,Friday,P1,08:30,09:15,Maths,Chandra Kala.K,2-B,yes,SCERT
+2,B,Friday,P2,09:15,10:00,Telugu,Veena.K,2-B,,SCERT
+2,B,Friday,Break,10:00,10:15,Break,,,,SCERT
+2,B,Friday,P3,10:15,11:00,EVS,Sridevi.G,2-B,,SCERT
+2,B,Friday,P4,11:00,11:45,English,Praveen.E,2-B,,SCERT
+2,B,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+2,B,Friday,P5,12:30,13:15,Maths,Chandra Kala.K,2-B,yes,SCERT
+2,B,Friday,P6,13:15,14:00,Telugu,Veena.K,2-B,,SCERT
+2,B,Saturday,P1,08:30,09:15,Maths,Chandra Kala.K,2-B,yes,SCERT
+2,B,Saturday,P2,09:15,10:00,EVS,Sridevi.G,2-B,,SCERT
+2,B,Saturday,Break,10:00,10:15,Break,,,,SCERT
+2,B,Saturday,P3,10:15,11:00,English,Praveen.E,2-B,,SCERT
+2,B,Saturday,P4,11:00,11:45,Telugu,Veena.K,2-B,,SCERT
+2,B,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+2,B,Saturday,P5,12:30,13:15,Maths,Chandra Kala.K,2-B,yes,SCERT
+2,B,Saturday,P6,13:15,14:00,EVS,Sridevi.G,2-B,,SCERT
+2,C,Monday,P1,08:30,09:15,Maths,Devi.K,2-C,yes,SCERT
+2,C,Monday,P2,09:15,10:00,English,Praveena.M,2-C,,SCERT
+2,C,Monday,Break,10:00,10:15,Break,,,,SCERT
+2,C,Monday,P3,10:15,11:00,Telugu,Veeranjineyulu.P,2-C,,SCERT
+2,C,Monday,P4,11:00,11:45,EVS,Sudha Rani,2-C,,SCERT
+2,C,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+2,C,Monday,P5,12:30,13:15,Maths,Devi.K,2-C,yes,SCERT
+2,C,Monday,P6,13:15,14:00,English,Praveena.M,2-C,,SCERT
+2,C,Tuesday,P1,08:30,09:15,Maths,Devi.K,2-C,yes,SCERT
+2,C,Tuesday,P2,09:15,10:00,Telugu,Veeranjineyulu.P,2-C,,SCERT
+2,C,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+2,C,Tuesday,P3,10:15,11:00,EVS,Sudha Rani,2-C,,SCERT
+2,C,Tuesday,P4,11:00,11:45,English,Praveena.M,2-C,,SCERT
+2,C,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+2,C,Tuesday,P5,12:30,13:15,Maths,Devi.K,2-C,yes,SCERT
+2,C,Tuesday,P6,13:15,14:00,Telugu,Veeranjineyulu.P,2-C,,SCERT
+2,C,Wednesday,P1,08:30,09:15,Maths,Devi.K,2-C,yes,SCERT
+2,C,Wednesday,P2,09:15,10:00,EVS,Sudha Rani,2-C,,SCERT
+2,C,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+2,C,Wednesday,P3,10:15,11:00,English,Praveena.M,2-C,,SCERT
+2,C,Wednesday,P4,11:00,11:45,Telugu,Veeranjineyulu.P,2-C,,SCERT
+2,C,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+2,C,Wednesday,P5,12:30,13:15,Maths,Devi.K,2-C,yes,SCERT
+2,C,Wednesday,P6,13:15,14:00,EVS,Sudha Rani,2-C,,SCERT
+2,C,Thursday,P1,08:30,09:15,Maths,Devi.K,2-C,yes,SCERT
+2,C,Thursday,P2,09:15,10:00,English,Praveena.M,2-C,,SCERT
+2,C,Thursday,Break,10:00,10:15,Break,,,,SCERT
+2,C,Thursday,P3,10:15,11:00,Telugu,Veeranjineyulu.P,2-C,,SCERT
+2,C,Thursday,P4,11:00,11:45,EVS,Sudha Rani,2-C,,SCERT
+2,C,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+2,C,Thursday,P5,12:30,13:15,Maths,Devi.K,2-C,yes,SCERT
+2,C,Thursday,P6,13:15,14:00,English,Praveena.M,2-C,,SCERT
+2,C,Friday,P1,08:30,09:15,Maths,Devi.K,2-C,yes,SCERT
+2,C,Friday,P2,09:15,10:00,Telugu,Veeranjineyulu.P,2-C,,SCERT
+2,C,Friday,Break,10:00,10:15,Break,,,,SCERT
+2,C,Friday,P3,10:15,11:00,EVS,Sudha Rani,2-C,,SCERT
+2,C,Friday,P4,11:00,11:45,English,Praveena.M,2-C,,SCERT
+2,C,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+2,C,Friday,P5,12:30,13:15,Maths,Devi.K,2-C,yes,SCERT
+2,C,Friday,P6,13:15,14:00,Telugu,Veeranjineyulu.P,2-C,,SCERT
+2,C,Saturday,P1,08:30,09:15,Maths,Devi.K,2-C,yes,SCERT
+2,C,Saturday,P2,09:15,10:00,EVS,Sudha Rani,2-C,,SCERT
+2,C,Saturday,Break,10:00,10:15,Break,,,,SCERT
+2,C,Saturday,P3,10:15,11:00,English,Praveena.M,2-C,,SCERT
+2,C,Saturday,P4,11:00,11:45,Telugu,Veeranjineyulu.P,2-C,,SCERT
+2,C,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+2,C,Saturday,P5,12:30,13:15,Maths,Devi.K,2-C,yes,SCERT
+2,C,Saturday,P6,13:15,14:00,EVS,Sudha Rani,2-C,,SCERT
+3,A,Monday,P1,08:30,09:15,Maths,Fathima Merry.L,3-A,yes,SCERT
+3,A,Monday,P2,09:15,10:00,English,Purushotham.R,3-A,,SCERT
+3,A,Monday,Break,10:00,10:15,Break,,,,SCERT
+3,A,Monday,P3,10:15,11:00,Hindi,Nagendra.T,3-A,,SCERT
+3,A,Monday,P4,11:00,11:45,Science,Sunitha.A,3-A,,SCERT
+3,A,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+3,A,Monday,P5,12:30,13:15,Maths,Fathima Merry.L,3-A,yes,SCERT
+3,A,Monday,P6,13:15,14:00,Social,Radheya Krishna.Y,3-A,,SCERT
+3,A,Tuesday,P1,08:30,09:15,Maths,Fathima Merry.L,3-A,yes,SCERT
+3,A,Tuesday,P2,09:15,10:00,Hindi,Nagendra.T,3-A,,SCERT
+3,A,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+3,A,Tuesday,P3,10:15,11:00,Science,Sunitha.A,3-A,,SCERT
+3,A,Tuesday,P4,11:00,11:45,Social,Radheya Krishna.Y,3-A,,SCERT
+3,A,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+3,A,Tuesday,P5,12:30,13:15,Maths,Fathima Merry.L,3-A,yes,SCERT
+3,A,Tuesday,P6,13:15,14:00,Telugu,Purushotham.R,3-A,,SCERT
+3,A,Wednesday,P1,08:30,09:15,Maths,Fathima Merry.L,3-A,yes,SCERT
+3,A,Wednesday,P2,09:15,10:00,Science,Sunitha.A,3-A,,SCERT
+3,A,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+3,A,Wednesday,P3,10:15,11:00,Social,Radheya Krishna.Y,3-A,,SCERT
+3,A,Wednesday,P4,11:00,11:45,Telugu,Purushotham.R,3-A,,SCERT
+3,A,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+3,A,Wednesday,P5,12:30,13:15,Maths,Fathima Merry.L,3-A,yes,SCERT
+3,A,Wednesday,P6,13:15,14:00,English,Purushotham.R,3-A,,SCERT
+3,A,Thursday,P1,08:30,09:15,Maths,Fathima Merry.L,3-A,yes,SCERT
+3,A,Thursday,P2,09:15,10:00,Social,Radheya Krishna.Y,3-A,,SCERT
+3,A,Thursday,Break,10:00,10:15,Break,,,,SCERT
+3,A,Thursday,P3,10:15,11:00,Telugu,Purushotham.R,3-A,,SCERT
+3,A,Thursday,P4,11:00,11:45,English,Purushotham.R,3-A,,SCERT
+3,A,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+3,A,Thursday,P5,12:30,13:15,Maths,Fathima Merry.L,3-A,yes,SCERT
+3,A,Thursday,P6,13:15,14:00,Hindi,Purushotham.R,3-A,,SCERT
+3,A,Friday,P1,08:30,09:15,Maths,Fathima Merry.L,3-A,yes,SCERT
+3,A,Friday,P2,09:15,10:00,Telugu,Purushotham.R,3-A,,SCERT
+3,A,Friday,Break,10:00,10:15,Break,,,,SCERT
+3,A,Friday,P3,10:15,11:00,English,Purushotham.R,3-A,,SCERT
+3,A,Friday,P4,11:00,11:45,Hindi,Varalamma,3-A,,SCERT
+3,A,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+3,A,Friday,P5,12:30,13:15,Maths,Fathima Merry.L,3-A,yes,SCERT
+3,A,Friday,P6,13:15,14:00,Science,Nandini Reddy.T,3-A,,SCERT
+3,A,Saturday,P1,08:30,09:15,Maths,Fathima Merry.L,3-A,yes,SCERT
+3,A,Saturday,P2,09:15,10:00,English,Purushotham.R,3-A,,SCERT
+3,A,Saturday,Break,10:00,10:15,Break,,,,SCERT
+3,A,Saturday,P3,10:15,11:00,Hindi,Varalamma,3-A,,SCERT
+3,A,Saturday,P4,11:00,11:45,Science,Pavani.M,3-A,,SCERT
+3,A,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+3,A,Saturday,P5,12:30,13:15,Maths,Fathima Merry.L,3-A,yes,SCERT
+3,A,Saturday,P6,13:15,14:00,Social,Radheya Krishna.Y,3-A,,SCERT
+3,B,Monday,P1,08:30,09:15,Maths,Gayathri.P,3-B,yes,SCERT
+3,B,Monday,P2,09:15,10:00,English,Radheya Krishna.Y,3-B,,SCERT
+3,B,Monday,Break,10:00,10:15,Break,,,,SCERT
+3,B,Monday,P3,10:15,11:00,Hindi,Nageswari.S,3-B,,SCERT
+3,B,Monday,P4,11:00,11:45,Science,Sunitha.C,3-B,,SCERT
+3,B,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+3,B,Monday,P5,12:30,13:15,Maths,Gayathri.P,3-B,yes,SCERT
+3,B,Monday,P6,13:15,14:00,Social,Rajakullayappa.G,3-B,,SCERT
+3,B,Tuesday,P1,08:30,09:15,Maths,Gayathri.P,3-B,yes,SCERT
+3,B,Tuesday,P2,09:15,10:00,Hindi,Nageswari.S,3-B,,SCERT
+3,B,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+3,B,Tuesday,P3,10:15,11:00,Science,Sunitha.C,3-B,,SCERT
+3,B,Tuesday,P4,11:00,11:45,Social,Rajakullayappa.G,3-B,,SCERT
+3,B,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+3,B,Tuesday,P5,12:30,13:15,Maths,Gayathri.P,3-B,yes,SCERT
+3,B,Tuesday,P6,13:15,14:00,Telugu,Radheya Krishna.Y,3-B,,SCERT
+3,B,Wednesday,P1,08:30,09:15,Maths,Gayathri.P,3-B,yes,SCERT
+3,B,Wednesday,P2,09:15,10:00,Science,Sunitha.C,3-B,,SCERT
+3,B,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+3,B,Wednesday,P3,10:15,11:00,Social,Rajakullayappa.G,3-B,,SCERT
+3,B,Wednesday,P4,11:00,11:45,Telugu,Radheya Krishna.Y,3-B,,SCERT
+3,B,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+3,B,Wednesday,P5,12:30,13:15,Maths,Gayathri.P,3-B,yes,SCERT
+3,B,Wednesday,P6,13:15,14:00,English,Radheya Krishna.Y,3-B,,SCERT
+3,B,Thursday,P1,08:30,09:15,Maths,Gayathri.P,3-B,yes,SCERT
+3,B,Thursday,P2,09:15,10:00,Social,Rajakullayappa.G,3-B,,SCERT
+3,B,Thursday,Break,10:00,10:15,Break,,,,SCERT
+3,B,Thursday,P3,10:15,11:00,Telugu,Radheya Krishna.Y,3-B,,SCERT
+3,B,Thursday,P4,11:00,11:45,English,Radheya Krishna.Y,3-B,,SCERT
+3,B,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+3,B,Thursday,P5,12:30,13:15,Maths,Gayathri.P,3-B,yes,SCERT
+3,B,Thursday,P6,13:15,14:00,Hindi,Radheya Krishna.Y,3-B,,SCERT
+3,B,Friday,P1,08:30,09:15,Maths,Gayathri.P,3-B,yes,SCERT
+3,B,Friday,P2,09:15,10:00,Telugu,Radheya Krishna.Y,3-B,,SCERT
+3,B,Friday,Break,10:00,10:15,Break,,,,SCERT
+3,B,Friday,P3,10:15,11:00,English,Radheya Krishna.Y,3-B,,SCERT
+3,B,Friday,P4,11:00,11:45,Hindi,Veena.K,3-B,,SCERT
+3,B,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+3,B,Friday,P5,12:30,13:15,Maths,Gayathri.P,3-B,yes,SCERT
+3,B,Friday,P6,13:15,14:00,Science,Nirmala.D,3-B,,SCERT
+3,B,Saturday,P1,08:30,09:15,Maths,Gayathri.P,3-B,yes,SCERT
+3,B,Saturday,P2,09:15,10:00,English,Radheya Krishna.Y,3-B,,SCERT
+3,B,Saturday,Break,10:00,10:15,Break,,,,SCERT
+3,B,Saturday,P3,10:15,11:00,Hindi,Veena.K,3-B,,SCERT
+3,B,Saturday,P4,11:00,11:45,Science,Prameela.R,3-B,,SCERT
+3,B,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+3,B,Saturday,P5,12:30,13:15,Maths,Gayathri.P,3-B,yes,SCERT
+3,B,Saturday,P6,13:15,14:00,Social,Rajakullayappa.G,3-B,,SCERT
+3,C,Monday,P1,08:30,09:15,Maths,Gopal.B,3-C,yes,SCERT
+3,C,Monday,P2,09:15,10:00,English,Rajakullayappa.G,3-C,,SCERT
+3,C,Monday,Break,10:00,10:15,Break,,,,SCERT
+3,C,Monday,P3,10:15,11:00,Hindi,Nandini Reddy.T,3-C,,SCERT
+3,C,Monday,P4,11:00,11:45,Science,Sunithamma.P,3-C,,SCERT
+3,C,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+3,C,Monday,P5,12:30,13:15,Maths,Gopal.B,3-C,yes,SCERT
+3,C,Monday,P6,13:15,14:00,Social,Rajeswari.K,3-C,,SCERT
+3,C,Tuesday,P1,08:30,09:15,Maths,Gopal.B,3-C,yes,SCERT
+3,C,Tuesday,P2,09:15,10:00,Hindi,Nandini Reddy.T,3-C,,SCERT
+3,C,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+3,C,Tuesday,P3,10:15,11:00,Science,Sunithamma.P,3-C,,SCERT
+3,C,Tuesday,P4,11:00,11:45,Social,Rajeswari.K,3-C,,SCERT
+3,C,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+3,C,Tuesday,P5,12:30,13:15,Maths,Gopal.B,3-C,yes,SCERT
+3,C,Tuesday,P6,13:15,14:00,Telugu,Rajakullayappa.G,3-C,,SCERT
+3,C,Wednesday,P1,08:30,09:15,Maths,Gopal.B,3-C,yes,SCERT
+3,C,Wednesday,P2,09:15,10:00,Science,Sunithamma.P,3-C,,SCERT
+3,C,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+3,C,Wednesday,P3,10:15,11:00,Social,Rajeswari.K,3-C,,SCERT
+3,C,Wednesday,P4,11:00,11:45,Telugu,Rajakullayappa.G,3-C,,SCERT
+3,C,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+3,C,Wednesday,P5,12:30,13:15,Maths,Gopal.B,3-C,yes,SCERT
+3,C,Wednesday,P6,13:15,14:00,English,Rajakullayappa.G,3-C,,SCERT
+3,C,Thursday,P1,08:30,09:15,Maths,Gopal.B,3-C,yes,SCERT
+3,C,Thursday,P2,09:15,10:00,Social,Rajeswari.K,3-C,,SCERT
+3,C,Thursday,Break,10:00,10:15,Break,,,,SCERT
+3,C,Thursday,P3,10:15,11:00,Telugu,Rajakullayappa.G,3-C,,SCERT
+3,C,Thursday,P4,11:00,11:45,English,Rajakullayappa.G,3-C,,SCERT
+3,C,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+3,C,Thursday,P5,12:30,13:15,Maths,Gopal.B,3-C,yes,SCERT
+3,C,Thursday,P6,13:15,14:00,Hindi,Rajakullayappa.G,3-C,,SCERT
+3,C,Friday,P1,08:30,09:15,Maths,Gopal.B,3-C,yes,SCERT
+3,C,Friday,P2,09:15,10:00,Telugu,Rajakullayappa.G,3-C,,SCERT
+3,C,Friday,Break,10:00,10:15,Break,,,,SCERT
+3,C,Friday,P3,10:15,11:00,English,Rajakullayappa.G,3-C,,SCERT
+3,C,Friday,P4,11:00,11:45,Hindi,Veeranjineyulu.P,3-C,,SCERT
+3,C,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+3,C,Friday,P5,12:30,13:15,Maths,Gopal.B,3-C,yes,SCERT
+3,C,Friday,P6,13:15,14:00,Science,Padmavathi.Y,3-C,,SCERT
+3,C,Saturday,P1,08:30,09:15,Maths,Gopal.B,3-C,yes,SCERT
+3,C,Saturday,P2,09:15,10:00,English,Rajakullayappa.G,3-C,,SCERT
+3,C,Saturday,Break,10:00,10:15,Break,,,,SCERT
+3,C,Saturday,P3,10:15,11:00,Hindi,Veeranjineyulu.P,3-C,,SCERT
+3,C,Saturday,P4,11:00,11:45,Science,Praveen.E,3-C,,SCERT
+3,C,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+3,C,Saturday,P5,12:30,13:15,Maths,Gopal.B,3-C,yes,SCERT
+3,C,Saturday,P6,13:15,14:00,Social,Rajeswari.K,3-C,,SCERT
+4,A,Monday,P1,08:30,09:15,Maths,Harathi.K,4-A,yes,SCERT
+4,A,Monday,P2,09:15,10:00,English,Rajeswari.K,4-A,,SCERT
+4,A,Monday,Break,10:00,10:15,Break,,,,SCERT
+4,A,Monday,P3,10:15,11:00,Hindi,Nirmala.D,4-A,,SCERT
+4,A,Monday,P4,11:00,11:45,Science,Triveni.B,4-A,,SCERT
+4,A,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+4,A,Monday,P5,12:30,13:15,Maths,Harathi.K,4-A,yes,SCERT
+4,A,Monday,P6,13:15,14:00,Social,Rajini.K,4-A,,SCERT
+4,A,Tuesday,P1,08:30,09:15,Maths,Harathi.K,4-A,yes,SCERT
+4,A,Tuesday,P2,09:15,10:00,Hindi,Nirmala.D,4-A,,SCERT
+4,A,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+4,A,Tuesday,P3,10:15,11:00,Science,Triveni.B,4-A,,SCERT
+4,A,Tuesday,P4,11:00,11:45,Social,Rajini.K,4-A,,SCERT
+4,A,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+4,A,Tuesday,P5,12:30,13:15,Maths,Harathi.K,4-A,yes,SCERT
+4,A,Tuesday,P6,13:15,14:00,Telugu,Rajeswari.K,4-A,,SCERT
+4,A,Wednesday,P1,08:30,09:15,Maths,Harathi.K,4-A,yes,SCERT
+4,A,Wednesday,P2,09:15,10:00,Science,Triveni.B,4-A,,SCERT
+4,A,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+4,A,Wednesday,P3,10:15,11:00,Social,Rajini.K,4-A,,SCERT
+4,A,Wednesday,P4,11:00,11:45,Telugu,Rajeswari.K,4-A,,SCERT
+4,A,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+4,A,Wednesday,P5,12:30,13:15,Maths,Harathi.K,4-A,yes,SCERT
+4,A,Wednesday,P6,13:15,14:00,English,Rajeswari.K,4-A,,SCERT
+4,A,Thursday,P1,08:30,09:15,Maths,Harathi.K,4-A,yes,SCERT
+4,A,Thursday,P2,09:15,10:00,Social,Rajini.K,4-A,,SCERT
+4,A,Thursday,Break,10:00,10:15,Break,,,,SCERT
+4,A,Thursday,P3,10:15,11:00,Telugu,Rajeswari.K,4-A,,SCERT
+4,A,Thursday,P4,11:00,11:45,English,Rajeswari.K,4-A,,SCERT
+4,A,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+4,A,Thursday,P5,12:30,13:15,Maths,Harathi.K,4-A,yes,SCERT
+4,A,Thursday,P6,13:15,14:00,Hindi,Rajeswari.K,4-A,,SCERT
+4,A,Friday,P1,08:30,09:15,Maths,Harathi.K,4-A,yes,SCERT
+4,A,Friday,P2,09:15,10:00,Telugu,Rajeswari.K,4-A,,SCERT
+4,A,Friday,Break,10:00,10:15,Break,,,,SCERT
+4,A,Friday,P3,10:15,11:00,English,Rajeswari.K,4-A,,SCERT
+4,A,Friday,P4,11:00,11:45,Hindi,Sunitha.C,4-A,,SCERT
+4,A,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+4,A,Friday,P5,12:30,13:15,Maths,Harathi.K,4-A,yes,SCERT
+4,A,Friday,P6,13:15,14:00,Science,Nagendra.T,4-A,,SCERT
+4,A,Saturday,P1,08:30,09:15,Maths,Harathi.K,4-A,yes,SCERT
+4,A,Saturday,P2,09:15,10:00,English,Rajeswari.K,4-A,,SCERT
+4,A,Saturday,Break,10:00,10:15,Break,,,,SCERT
+4,A,Saturday,P3,10:15,11:00,Hindi,Sunitha.C,4-A,,SCERT
+4,A,Saturday,P4,11:00,11:45,Science,Praveena.M,4-A,,SCERT
+4,A,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+4,A,Saturday,P5,12:30,13:15,Maths,Harathi.K,4-A,yes,SCERT
+4,A,Saturday,P6,13:15,14:00,Social,Rajini.K,4-A,,SCERT
+4,B,Monday,P1,08:30,09:15,Maths,Jagadeswara Rao.H,4-B,yes,SCERT
+4,B,Monday,P2,09:15,10:00,English,Rajini.K,4-B,,SCERT
+4,B,Monday,Break,10:00,10:15,Break,,,,SCERT
+4,B,Monday,P3,10:15,11:00,Hindi,Padmavathi.Y,4-B,,SCERT
+4,B,Monday,P4,11:00,11:45,Science,Uma Bhai.S,4-B,,SCERT
+4,B,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+4,B,Monday,P5,12:30,13:15,Maths,Jagadeswara Rao.H,4-B,yes,SCERT
+4,B,Monday,P6,13:15,14:00,Social,Ramanamma.R,4-B,,SCERT
+4,B,Tuesday,P1,08:30,09:15,Maths,Jagadeswara Rao.H,4-B,yes,SCERT
+4,B,Tuesday,P2,09:15,10:00,Hindi,Padmavathi.Y,4-B,,SCERT
+4,B,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+4,B,Tuesday,P3,10:15,11:00,Science,Uma Bhai.S,4-B,,SCERT
+4,B,Tuesday,P4,11:00,11:45,Social,Ramanamma.R,4-B,,SCERT
+4,B,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+4,B,Tuesday,P5,12:30,13:15,Maths,Jagadeswara Rao.H,4-B,yes,SCERT
+4,B,Tuesday,P6,13:15,14:00,Telugu,Rajini.K,4-B,,SCERT
+4,B,Wednesday,P1,08:30,09:15,Maths,Jagadeswara Rao.H,4-B,yes,SCERT
+4,B,Wednesday,P2,09:15,10:00,Science,Uma Bhai.S,4-B,,SCERT
+4,B,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+4,B,Wednesday,P3,10:15,11:00,Social,Ramanamma.R,4-B,,SCERT
+4,B,Wednesday,P4,11:00,11:45,Telugu,Rajini.K,4-B,,SCERT
+4,B,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+4,B,Wednesday,P5,12:30,13:15,Maths,Jagadeswara Rao.H,4-B,yes,SCERT
+4,B,Wednesday,P6,13:15,14:00,English,Rajini.K,4-B,,SCERT
+4,B,Thursday,P1,08:30,09:15,Maths,Jagadeswara Rao.H,4-B,yes,SCERT
+4,B,Thursday,P2,09:15,10:00,Social,Ramanamma.R,4-B,,SCERT
+4,B,Thursday,Break,10:00,10:15,Break,,,,SCERT
+4,B,Thursday,P3,10:15,11:00,Telugu,Rajini.K,4-B,,SCERT
+4,B,Thursday,P4,11:00,11:45,English,Rajini.K,4-B,,SCERT
+4,B,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+4,B,Thursday,P5,12:30,13:15,Maths,Jagadeswara Rao.H,4-B,yes,SCERT
+4,B,Thursday,P6,13:15,14:00,Hindi,Rajini.K,4-B,,SCERT
+4,B,Friday,P1,08:30,09:15,Maths,Jagadeswara Rao.H,4-B,yes,SCERT
+4,B,Friday,P2,09:15,10:00,Telugu,Rajini.K,4-B,,SCERT
+4,B,Friday,Break,10:00,10:15,Break,,,,SCERT
+4,B,Friday,P3,10:15,11:00,English,Rajini.K,4-B,,SCERT
+4,B,Friday,P4,11:00,11:45,Hindi,Purushotham.R,4-B,,SCERT
+4,B,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+4,B,Friday,P5,12:30,13:15,Maths,Jagadeswara Rao.H,4-B,yes,SCERT
+4,B,Friday,P6,13:15,14:00,Science,Nageswari.S,4-B,,SCERT
+4,B,Saturday,P1,08:30,09:15,Maths,Jagadeswara Rao.H,4-B,yes,SCERT
+4,B,Saturday,P2,09:15,10:00,English,Rajini.K,4-B,,SCERT
+4,B,Saturday,Break,10:00,10:15,Break,,,,SCERT
+4,B,Saturday,P3,10:15,11:00,Hindi,Purushotham.R,4-B,,SCERT
+4,B,Saturday,P4,11:00,11:45,Science,Nagendra.T,4-B,,SCERT
+4,B,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+4,B,Saturday,P5,12:30,13:15,Maths,Jagadeswara Rao.H,4-B,yes,SCERT
+4,B,Saturday,P6,13:15,14:00,Social,Ramanamma.R,4-B,,SCERT
+4,C,Monday,P1,08:30,09:15,Maths,Jaya Lakshmi.A,4-C,yes,SCERT
+4,C,Monday,P2,09:15,10:00,English,Ramanamma.R,4-C,,SCERT
+4,C,Monday,Break,10:00,10:15,Break,,,,SCERT
+4,C,Monday,P3,10:15,11:00,Hindi,Pavan Kumar.S,4-C,,SCERT
+4,C,Monday,P4,11:00,11:45,Science,Vani.E,4-C,,SCERT
+4,C,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+4,C,Monday,P5,12:30,13:15,Maths,Jaya Lakshmi.A,4-C,yes,SCERT
+4,C,Monday,P6,13:15,14:00,Social,Ravi Prakash.M.C,4-C,,SCERT
+4,C,Tuesday,P1,08:30,09:15,Maths,Jaya Lakshmi.A,4-C,yes,SCERT
+4,C,Tuesday,P2,09:15,10:00,Hindi,Pavan Kumar.S,4-C,,SCERT
+4,C,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+4,C,Tuesday,P3,10:15,11:00,Science,Vani.E,4-C,,SCERT
+4,C,Tuesday,P4,11:00,11:45,Social,Ravi Prakash.M.C,4-C,,SCERT
+4,C,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+4,C,Tuesday,P5,12:30,13:15,Maths,Jaya Lakshmi.A,4-C,yes,SCERT
+4,C,Tuesday,P6,13:15,14:00,Telugu,Ramanamma.R,4-C,,SCERT
+4,C,Wednesday,P1,08:30,09:15,Maths,Jaya Lakshmi.A,4-C,yes,SCERT
+4,C,Wednesday,P2,09:15,10:00,Science,Vani.E,4-C,,SCERT
+4,C,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+4,C,Wednesday,P3,10:15,11:00,Social,Ravi Prakash.M.C,4-C,,SCERT
+4,C,Wednesday,P4,11:00,11:45,Telugu,Ramanamma.R,4-C,,SCERT
+4,C,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+4,C,Wednesday,P5,12:30,13:15,Maths,Jaya Lakshmi.A,4-C,yes,SCERT
+4,C,Wednesday,P6,13:15,14:00,English,Ramanamma.R,4-C,,SCERT
+4,C,Thursday,P1,08:30,09:15,Maths,Jaya Lakshmi.A,4-C,yes,SCERT
+4,C,Thursday,P2,09:15,10:00,Social,Ravi Prakash.M.C,4-C,,SCERT
+4,C,Thursday,Break,10:00,10:15,Break,,,,SCERT
+4,C,Thursday,P3,10:15,11:00,Telugu,Ramanamma.R,4-C,,SCERT
+4,C,Thursday,P4,11:00,11:45,English,Ramanamma.R,4-C,,SCERT
+4,C,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+4,C,Thursday,P5,12:30,13:15,Maths,Jaya Lakshmi.A,4-C,yes,SCERT
+4,C,Thursday,P6,13:15,14:00,Hindi,Ramanamma.R,4-C,,SCERT
+4,C,Friday,P1,08:30,09:15,Maths,Jaya Lakshmi.A,4-C,yes,SCERT
+4,C,Friday,P2,09:15,10:00,Telugu,Ramanamma.R,4-C,,SCERT
+4,C,Friday,Break,10:00,10:15,Break,,,,SCERT
+4,C,Friday,P3,10:15,11:00,English,Ramanamma.R,4-C,,SCERT
+4,C,Friday,P4,11:00,11:45,Hindi,Radheya Krishna.Y,4-C,,SCERT
+4,C,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+4,C,Friday,P5,12:30,13:15,Maths,Jaya Lakshmi.A,4-C,yes,SCERT
+4,C,Friday,P6,13:15,14:00,Science,Pavan Kumar.S,4-C,,SCERT
+4,C,Saturday,P1,08:30,09:15,Maths,Jaya Lakshmi.A,4-C,yes,SCERT
+4,C,Saturday,P2,09:15,10:00,English,Ramanamma.R,4-C,,SCERT
+4,C,Saturday,Break,10:00,10:15,Break,,,,SCERT
+4,C,Saturday,P3,10:15,11:00,Hindi,Radheya Krishna.Y,4-C,,SCERT
+4,C,Saturday,P4,11:00,11:45,Science,Nageswari.S,4-C,,SCERT
+4,C,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+4,C,Saturday,P5,12:30,13:15,Maths,Jaya Lakshmi.A,4-C,yes,SCERT
+4,C,Saturday,P6,13:15,14:00,Social,Ravi Prakash.M.C,4-C,,SCERT
+5,A,Monday,P1,08:30,09:15,Maths,Jayacjandra.V,5-A,yes,SCERT
+5,A,Monday,P2,09:15,10:00,English,Ravi Prakash.M.C,5-A,,SCERT
+5,A,Monday,Break,10:00,10:15,Break,,,,SCERT
+5,A,Monday,P3,10:15,11:00,Hindi,Pavani.M,5-A,,SCERT
+5,A,Monday,P4,11:00,11:45,Science,Varalakshmi.B.G,5-A,,SCERT
+5,A,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+5,A,Monday,P5,12:30,13:15,Maths,Jayacjandra.V,5-A,yes,SCERT
+5,A,Monday,P6,13:15,14:00,Social,Renuka Bai.S,5-A,,SCERT
+5,A,Tuesday,P1,08:30,09:15,Maths,Jayacjandra.V,5-A,yes,SCERT
+5,A,Tuesday,P2,09:15,10:00,Hindi,Pavani.M,5-A,,SCERT
+5,A,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+5,A,Tuesday,P3,10:15,11:00,Science,Varalakshmi.B.G,5-A,,SCERT
+5,A,Tuesday,P4,11:00,11:45,Social,Renuka Bai.S,5-A,,SCERT
+5,A,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+5,A,Tuesday,P5,12:30,13:15,Maths,Jayacjandra.V,5-A,yes,SCERT
+5,A,Tuesday,P6,13:15,14:00,Telugu,Ravi Prakash.M.C,5-A,,SCERT
+5,A,Wednesday,P1,08:30,09:15,Maths,Jayacjandra.V,5-A,yes,SCERT
+5,A,Wednesday,P2,09:15,10:00,Science,Varalakshmi.B.G,5-A,,SCERT
+5,A,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+5,A,Wednesday,P3,10:15,11:00,Social,Renuka Bai.S,5-A,,SCERT
+5,A,Wednesday,P4,11:00,11:45,Telugu,Ravi Prakash.M.C,5-A,,SCERT
+5,A,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+5,A,Wednesday,P5,12:30,13:15,Maths,Jayacjandra.V,5-A,yes,SCERT
+5,A,Wednesday,P6,13:15,14:00,English,Ravi Prakash.M.C,5-A,,SCERT
+5,A,Thursday,P1,08:30,09:15,Maths,Jayacjandra.V,5-A,yes,SCERT
+5,A,Thursday,P2,09:15,10:00,Social,Renuka Bai.S,5-A,,SCERT
+5,A,Thursday,Break,10:00,10:15,Break,,,,SCERT
+5,A,Thursday,P3,10:15,11:00,Telugu,Ravi Prakash.M.C,5-A,,SCERT
+5,A,Thursday,P4,11:00,11:45,English,Ravi Prakash.M.C,5-A,,SCERT
+5,A,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+5,A,Thursday,P5,12:30,13:15,Maths,Jayacjandra.V,5-A,yes,SCERT
+5,A,Thursday,P6,13:15,14:00,Hindi,Ravi Prakash.M.C,5-A,,SCERT
+5,A,Friday,P1,08:30,09:15,Maths,Jayacjandra.V,5-A,yes,SCERT
+5,A,Friday,P2,09:15,10:00,Telugu,Ravi Prakash.M.C,5-A,,SCERT
+5,A,Friday,Break,10:00,10:15,Break,,,,SCERT
+5,A,Friday,P3,10:15,11:00,English,Ravi Prakash.M.C,5-A,,SCERT
+5,A,Friday,P4,11:00,11:45,Hindi,Rajakullayappa.G,5-A,,SCERT
+5,A,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+5,A,Friday,P5,12:30,13:15,Maths,Jayacjandra.V,5-A,yes,SCERT
+5,A,Friday,P6,13:15,14:00,Science,Pavani.M,5-A,,SCERT
+5,A,Saturday,P1,08:30,09:15,Maths,Jayacjandra.V,5-A,yes,SCERT
+5,A,Saturday,P2,09:15,10:00,English,Ravi Prakash.M.C,5-A,,SCERT
+5,A,Saturday,Break,10:00,10:15,Break,,,,SCERT
+5,A,Saturday,P3,10:15,11:00,Hindi,Rajakullayappa.G,5-A,,SCERT
+5,A,Saturday,P4,11:00,11:45,Science,Nandini Reddy.T,5-A,,SCERT
+5,A,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+5,A,Saturday,P5,12:30,13:15,Maths,Jayacjandra.V,5-A,yes,SCERT
+5,A,Saturday,P6,13:15,14:00,Social,Renuka Bai.S,5-A,,SCERT
+5,B,Monday,P1,08:30,09:15,Maths,Kalpana.C,5-B,yes,SCERT
+5,B,Monday,P2,09:15,10:00,English,Renuka Bai.S,5-B,,SCERT
+5,B,Monday,Break,10:00,10:15,Break,,,,SCERT
+5,B,Monday,P3,10:15,11:00,Hindi,Prameela.R,5-B,,SCERT
+5,B,Monday,P4,11:00,11:45,Science,Varalamma,5-B,,SCERT
+5,B,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+5,B,Monday,P5,12:30,13:15,Maths,Kalpana.C,5-B,yes,SCERT
+5,B,Monday,P6,13:15,14:00,Social,Saniya.D,5-B,,SCERT
+5,B,Tuesday,P1,08:30,09:15,Maths,Kalpana.C,5-B,yes,SCERT
+5,B,Tuesday,P2,09:15,10:00,Hindi,Prameela.R,5-B,,SCERT
+5,B,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+5,B,Tuesday,P3,10:15,11:00,Science,Varalamma,5-B,,SCERT
+5,B,Tuesday,P4,11:00,11:45,Social,Saniya.D,5-B,,SCERT
+5,B,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+5,B,Tuesday,P5,12:30,13:15,Maths,Kalpana.C,5-B,yes,SCERT
+5,B,Tuesday,P6,13:15,14:00,Telugu,Renuka Bai.S,5-B,,SCERT
+5,B,Wednesday,P1,08:30,09:15,Maths,Kalpana.C,5-B,yes,SCERT
+5,B,Wednesday,P2,09:15,10:00,Science,Varalamma,5-B,,SCERT
+5,B,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+5,B,Wednesday,P3,10:15,11:00,Social,Saniya.D,5-B,,SCERT
+5,B,Wednesday,P4,11:00,11:45,Telugu,Renuka Bai.S,5-B,,SCERT
+5,B,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+5,B,Wednesday,P5,12:30,13:15,Maths,Kalpana.C,5-B,yes,SCERT
+5,B,Wednesday,P6,13:15,14:00,English,Renuka Bai.S,5-B,,SCERT
+5,B,Thursday,P1,08:30,09:15,Maths,Kalpana.C,5-B,yes,SCERT
+5,B,Thursday,P2,09:15,10:00,Social,Saniya.D,5-B,,SCERT
+5,B,Thursday,Break,10:00,10:15,Break,,,,SCERT
+5,B,Thursday,P3,10:15,11:00,Telugu,Renuka Bai.S,5-B,,SCERT
+5,B,Thursday,P4,11:00,11:45,English,Renuka Bai.S,5-B,,SCERT
+5,B,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+5,B,Thursday,P5,12:30,13:15,Maths,Kalpana.C,5-B,yes,SCERT
+5,B,Thursday,P6,13:15,14:00,Hindi,Renuka Bai.S,5-B,,SCERT
+5,B,Friday,P1,08:30,09:15,Maths,Kalpana.C,5-B,yes,SCERT
+5,B,Friday,P2,09:15,10:00,Telugu,Renuka Bai.S,5-B,,SCERT
+5,B,Friday,Break,10:00,10:15,Break,,,,SCERT
+5,B,Friday,P3,10:15,11:00,English,Renuka Bai.S,5-B,,SCERT
+5,B,Friday,P4,11:00,11:45,Hindi,Rajeswari.K,5-B,,SCERT
+5,B,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+5,B,Friday,P5,12:30,13:15,Maths,Kalpana.C,5-B,yes,SCERT
+5,B,Friday,P6,13:15,14:00,Science,Prameela.R,5-B,,SCERT
+5,B,Saturday,P1,08:30,09:15,Maths,Kalpana.C,5-B,yes,SCERT
+5,B,Saturday,P2,09:15,10:00,English,Renuka Bai.S,5-B,,SCERT
+5,B,Saturday,Break,10:00,10:15,Break,,,,SCERT
+5,B,Saturday,P3,10:15,11:00,Hindi,Rajeswari.K,5-B,,SCERT
+5,B,Saturday,P4,11:00,11:45,Science,Nirmala.D,5-B,,SCERT
+5,B,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+5,B,Saturday,P5,12:30,13:15,Maths,Kalpana.C,5-B,yes,SCERT
+5,B,Saturday,P6,13:15,14:00,Social,Saniya.D,5-B,,SCERT
+5,C,Monday,P1,08:30,09:15,Maths,Kishore Babu.A,5-C,yes,SCERT
+5,C,Monday,P2,09:15,10:00,English,Saniya.D,5-C,,SCERT
+5,C,Monday,Break,10:00,10:15,Break,,,,SCERT
+5,C,Monday,P3,10:15,11:00,Hindi,Praveen.E,5-C,,SCERT
+5,C,Monday,P4,11:00,11:45,Science,Veena.K,5-C,,SCERT
+5,C,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+5,C,Monday,P5,12:30,13:15,Maths,Kishore Babu.A,5-C,yes,SCERT
+5,C,Monday,P6,13:15,14:00,Social,Sarala.C,5-C,,SCERT
+5,C,Tuesday,P1,08:30,09:15,Maths,Kishore Babu.A,5-C,yes,SCERT
+5,C,Tuesday,P2,09:15,10:00,Hindi,Praveen.E,5-C,,SCERT
+5,C,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+5,C,Tuesday,P3,10:15,11:00,Science,Veena.K,5-C,,SCERT
+5,C,Tuesday,P4,11:00,11:45,Social,Sarala.C,5-C,,SCERT
+5,C,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+5,C,Tuesday,P5,12:30,13:15,Maths,Kishore Babu.A,5-C,yes,SCERT
+5,C,Tuesday,P6,13:15,14:00,Telugu,Saniya.D,5-C,,SCERT
+5,C,Wednesday,P1,08:30,09:15,Maths,Kishore Babu.A,5-C,yes,SCERT
+5,C,Wednesday,P2,09:15,10:00,Science,Veena.K,5-C,,SCERT
+5,C,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+5,C,Wednesday,P3,10:15,11:00,Social,Sarala.C,5-C,,SCERT
+5,C,Wednesday,P4,11:00,11:45,Telugu,Saniya.D,5-C,,SCERT
+5,C,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+5,C,Wednesday,P5,12:30,13:15,Maths,Kishore Babu.A,5-C,yes,SCERT
+5,C,Wednesday,P6,13:15,14:00,English,Saniya.D,5-C,,SCERT
+5,C,Thursday,P1,08:30,09:15,Maths,Kishore Babu.A,5-C,yes,SCERT
+5,C,Thursday,P2,09:15,10:00,Social,Sarala.C,5-C,,SCERT
+5,C,Thursday,Break,10:00,10:15,Break,,,,SCERT
+5,C,Thursday,P3,10:15,11:00,Telugu,Saniya.D,5-C,,SCERT
+5,C,Thursday,P4,11:00,11:45,English,Saniya.D,5-C,,SCERT
+5,C,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+5,C,Thursday,P5,12:30,13:15,Maths,Kishore Babu.A,5-C,yes,SCERT
+5,C,Thursday,P6,13:15,14:00,Hindi,Saniya.D,5-C,,SCERT
+5,C,Friday,P1,08:30,09:15,Maths,Kishore Babu.A,5-C,yes,SCERT
+5,C,Friday,P2,09:15,10:00,Telugu,Saniya.D,5-C,,SCERT
+5,C,Friday,Break,10:00,10:15,Break,,,,SCERT
+5,C,Friday,P3,10:15,11:00,English,Saniya.D,5-C,,SCERT
+5,C,Friday,P4,11:00,11:45,Hindi,Rajini.K,5-C,,SCERT
+5,C,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+5,C,Friday,P5,12:30,13:15,Maths,Kishore Babu.A,5-C,yes,SCERT
+5,C,Friday,P6,13:15,14:00,Science,Praveen.E,5-C,,SCERT
+5,C,Saturday,P1,08:30,09:15,Maths,Kishore Babu.A,5-C,yes,SCERT
+5,C,Saturday,P2,09:15,10:00,English,Saniya.D,5-C,,SCERT
+5,C,Saturday,Break,10:00,10:15,Break,,,,SCERT
+5,C,Saturday,P3,10:15,11:00,Hindi,Rajini.K,5-C,,SCERT
+5,C,Saturday,P4,11:00,11:45,Science,Padmavathi.Y,5-C,,SCERT
+5,C,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+5,C,Saturday,P5,12:30,13:15,Maths,Kishore Babu.A,5-C,yes,SCERT
+5,C,Saturday,P6,13:15,14:00,Social,Sarala.C,5-C,,SCERT
+6,A,Monday,P1,08:30,09:15,Maths,Kumari.D,6-A,yes,SCERT
+6,A,Monday,P2,09:15,10:00,English,Sarala.C,6-A,,SCERT
+6,A,Monday,Break,10:00,10:15,Break,,,,SCERT
+6,A,Monday,P3,10:15,11:00,Hindi,Praveena.M,6-A,,SCERT
+6,A,Monday,P4,11:00,11:45,Science,Veeranjineyulu.P,6-A,,SCERT
+6,A,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+6,A,Monday,P5,12:30,13:15,Maths,Kumari.D,6-A,yes,SCERT
+6,A,Monday,P6,13:15,14:00,Social,Saritha.B,6-A,,SCERT
+6,A,Tuesday,P1,08:30,09:15,Maths,Kumari.D,6-A,yes,SCERT
+6,A,Tuesday,P2,09:15,10:00,Hindi,Praveena.M,6-A,,SCERT
+6,A,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+6,A,Tuesday,P3,10:15,11:00,Science,Veeranjineyulu.P,6-A,,SCERT
+6,A,Tuesday,P4,11:00,11:45,Social,Saritha.B,6-A,,SCERT
+6,A,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+6,A,Tuesday,P5,12:30,13:15,Maths,Kumari.D,6-A,yes,SCERT
+6,A,Tuesday,P6,13:15,14:00,Telugu,Sarala.C,6-A,,SCERT
+6,A,Wednesday,P1,08:30,09:15,Maths,Kumari.D,6-A,yes,SCERT
+6,A,Wednesday,P2,09:15,10:00,Science,Veeranjineyulu.P,6-A,,SCERT
+6,A,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+6,A,Wednesday,P3,10:15,11:00,Social,Saritha.B,6-A,,SCERT
+6,A,Wednesday,P4,11:00,11:45,Telugu,Sarala.C,6-A,,SCERT
+6,A,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+6,A,Wednesday,P5,12:30,13:15,Maths,Kumari.D,6-A,yes,SCERT
+6,A,Wednesday,P6,13:15,14:00,English,Sarala.C,6-A,,SCERT
+6,A,Thursday,P1,08:30,09:15,Maths,Kumari.D,6-A,yes,SCERT
+6,A,Thursday,P2,09:15,10:00,Social,Saritha.B,6-A,,SCERT
+6,A,Thursday,Break,10:00,10:15,Break,,,,SCERT
+6,A,Thursday,P3,10:15,11:00,Telugu,Sarala.C,6-A,,SCERT
+6,A,Thursday,P4,11:00,11:45,English,Sarala.C,6-A,,SCERT
+6,A,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+6,A,Thursday,P5,12:30,13:15,Maths,Kumari.D,6-A,yes,SCERT
+6,A,Thursday,P6,13:15,14:00,Hindi,Sarala.C,6-A,,SCERT
+6,A,Friday,P1,08:30,09:15,Maths,Kumari.D,6-A,yes,SCERT
+6,A,Friday,P2,09:15,10:00,Telugu,Sarala.C,6-A,,SCERT
+6,A,Friday,Break,10:00,10:15,Break,,,,SCERT
+6,A,Friday,P3,10:15,11:00,English,Sarala.C,6-A,,SCERT
+6,A,Friday,P4,11:00,11:45,Hindi,Ramanamma.R,6-A,,SCERT
+6,A,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+6,A,Friday,P5,12:30,13:15,Maths,Kumari.D,6-A,yes,SCERT
+6,A,Friday,P6,13:15,14:00,Science,Praveena.M,6-A,,SCERT
+6,A,Saturday,P1,08:30,09:15,Maths,Kumari.D,6-A,yes,SCERT
+6,A,Saturday,P2,09:15,10:00,English,Sarala.C,6-A,,SCERT
+6,A,Saturday,Break,10:00,10:15,Break,,,,SCERT
+6,A,Saturday,P3,10:15,11:00,Hindi,Ramanamma.R,6-A,,SCERT
+6,A,Saturday,P4,11:00,11:45,Science,Pavan Kumar.S,6-A,,SCERT
+6,A,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+6,A,Saturday,P5,12:30,13:15,Maths,Kumari.D,6-A,yes,SCERT
+6,A,Saturday,P6,13:15,14:00,Social,Saritha.B,6-A,,SCERT
+6,B,Monday,P1,08:30,09:15,Maths,Latha.B,6-B,yes,SCERT
+6,B,Monday,P2,09:15,10:00,English,Saritha.B,6-B,,SCERT
+6,B,Monday,Break,10:00,10:15,Break,,,,SCERT
+6,B,Monday,P3,10:15,11:00,Hindi,Purushotham.R,6-B,,SCERT
+6,B,Monday,P4,11:00,11:45,Science,Nagendra.T,6-B,,SCERT
+6,B,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+6,B,Monday,P5,12:30,13:15,Maths,Latha.B,6-B,yes,SCERT
+6,B,Monday,P6,13:15,14:00,Social,Sarveshwara.B,6-B,,SCERT
+6,B,Tuesday,P1,08:30,09:15,Maths,Latha.B,6-B,yes,SCERT
+6,B,Tuesday,P2,09:15,10:00,Hindi,Purushotham.R,6-B,,SCERT
+6,B,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+6,B,Tuesday,P3,10:15,11:00,Science,Nagendra.T,6-B,,SCERT
+6,B,Tuesday,P4,11:00,11:45,Social,Sarveshwara.B,6-B,,SCERT
+6,B,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+6,B,Tuesday,P5,12:30,13:15,Maths,Latha.B,6-B,yes,SCERT
+6,B,Tuesday,P6,13:15,14:00,Telugu,Saritha.B,6-B,,SCERT
+6,B,Wednesday,P1,08:30,09:15,Maths,Latha.B,6-B,yes,SCERT
+6,B,Wednesday,P2,09:15,10:00,Science,Nagendra.T,6-B,,SCERT
+6,B,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+6,B,Wednesday,P3,10:15,11:00,Social,Sarveshwara.B,6-B,,SCERT
+6,B,Wednesday,P4,11:00,11:45,Telugu,Saritha.B,6-B,,SCERT
+6,B,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+6,B,Wednesday,P5,12:30,13:15,Maths,Latha.B,6-B,yes,SCERT
+6,B,Wednesday,P6,13:15,14:00,English,Saritha.B,6-B,,SCERT
+6,B,Thursday,P1,08:30,09:15,Maths,Latha.B,6-B,yes,SCERT
+6,B,Thursday,P2,09:15,10:00,Social,Sarveshwara.B,6-B,,SCERT
+6,B,Thursday,Break,10:00,10:15,Break,,,,SCERT
+6,B,Thursday,P3,10:15,11:00,Telugu,Saritha.B,6-B,,SCERT
+6,B,Thursday,P4,11:00,11:45,English,Saritha.B,6-B,,SCERT
+6,B,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+6,B,Thursday,P5,12:30,13:15,Maths,Latha.B,6-B,yes,SCERT
+6,B,Thursday,P6,13:15,14:00,Hindi,Saritha.B,6-B,,SCERT
+6,B,Friday,P1,08:30,09:15,Maths,Latha.B,6-B,yes,SCERT
+6,B,Friday,P2,09:15,10:00,Telugu,Saritha.B,6-B,,SCERT
+6,B,Friday,Break,10:00,10:15,Break,,,,SCERT
+6,B,Friday,P3,10:15,11:00,English,Saritha.B,6-B,,SCERT
+6,B,Friday,P4,11:00,11:45,Hindi,Ravi Prakash.M.C,6-B,,SCERT
+6,B,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+6,B,Friday,P5,12:30,13:15,Maths,Latha.B,6-B,yes,SCERT
+6,B,Friday,P6,13:15,14:00,Science,Purushotham.R,6-B,,SCERT
+6,B,Saturday,P1,08:30,09:15,Maths,Latha.B,6-B,yes,SCERT
+6,B,Saturday,P2,09:15,10:00,English,Saritha.B,6-B,,SCERT
+6,B,Saturday,Break,10:00,10:15,Break,,,,SCERT
+6,B,Saturday,P3,10:15,11:00,Hindi,Ravi Prakash.M.C,6-B,,SCERT
+6,B,Saturday,P4,11:00,11:45,Science,Sarveshwara.B,6-B,,SCERT
+6,B,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+6,B,Saturday,P5,12:30,13:15,Maths,Latha.B,6-B,yes,SCERT
+6,B,Saturday,P6,13:15,14:00,Social,Varalamma,6-B,,SCERT
+6,C,Monday,P1,08:30,09:15,Maths,Lavanya.M,6-C,yes,SCERT
+6,C,Monday,P2,09:15,10:00,English,Sarveshwara.B,6-C,,SCERT
+6,C,Monday,Break,10:00,10:15,Break,,,,SCERT
+6,C,Monday,P3,10:15,11:00,Hindi,Radheya Krishna.Y,6-C,,SCERT
+6,C,Monday,P4,11:00,11:45,Science,Nageswari.S,6-C,,SCERT
+6,C,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+6,C,Monday,P5,12:30,13:15,Maths,Lavanya.M,6-C,yes,SCERT
+6,C,Monday,P6,13:15,14:00,Social,Satyakalavathi.C.N,6-C,,SCERT
+6,C,Tuesday,P1,08:30,09:15,Maths,Lavanya.M,6-C,yes,SCERT
+6,C,Tuesday,P2,09:15,10:00,Hindi,Radheya Krishna.Y,6-C,,SCERT
+6,C,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+6,C,Tuesday,P3,10:15,11:00,Science,Nageswari.S,6-C,,SCERT
+6,C,Tuesday,P4,11:00,11:45,Social,Satyakalavathi.C.N,6-C,,SCERT
+6,C,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+6,C,Tuesday,P5,12:30,13:15,Maths,Lavanya.M,6-C,yes,SCERT
+6,C,Tuesday,P6,13:15,14:00,Telugu,Sarveshwara.B,6-C,,SCERT
+6,C,Wednesday,P1,08:30,09:15,Maths,Lavanya.M,6-C,yes,SCERT
+6,C,Wednesday,P2,09:15,10:00,Science,Nageswari.S,6-C,,SCERT
+6,C,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+6,C,Wednesday,P3,10:15,11:00,Social,Satyakalavathi.C.N,6-C,,SCERT
+6,C,Wednesday,P4,11:00,11:45,Telugu,Sarveshwara.B,6-C,,SCERT
+6,C,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+6,C,Wednesday,P5,12:30,13:15,Maths,Lavanya.M,6-C,yes,SCERT
+6,C,Wednesday,P6,13:15,14:00,English,Nagendra.T,6-C,,SCERT
+6,C,Thursday,P1,08:30,09:15,Maths,Lavanya.M,6-C,yes,SCERT
+6,C,Thursday,P2,09:15,10:00,Social,Satyakalavathi.C.N,6-C,,SCERT
+6,C,Thursday,Break,10:00,10:15,Break,,,,SCERT
+6,C,Thursday,P3,10:15,11:00,Telugu,Sarveshwara.B,6-C,,SCERT
+6,C,Thursday,P4,11:00,11:45,English,Padmavathi.Y,6-C,,SCERT
+6,C,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+6,C,Thursday,P5,12:30,13:15,Maths,Lavanya.M,6-C,yes,SCERT
+6,C,Thursday,P6,13:15,14:00,Hindi,Varalamma,6-C,,SCERT
+6,C,Friday,P1,08:30,09:15,Maths,Lavanya.M,6-C,yes,SCERT
+6,C,Friday,P2,09:15,10:00,Telugu,Sarveshwara.B,6-C,,SCERT
+6,C,Friday,Break,10:00,10:15,Break,,,,SCERT
+6,C,Friday,P3,10:15,11:00,English,Praveen.E,6-C,,SCERT
+6,C,Friday,P4,11:00,11:45,Hindi,Renuka Bai.S,6-C,,SCERT
+6,C,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+6,C,Friday,P5,12:30,13:15,Maths,Lavanya.M,6-C,yes,SCERT
+6,C,Friday,P6,13:15,14:00,Science,Sarveshwara.B,6-C,,SCERT
+6,C,Saturday,P1,08:30,09:15,Maths,Lavanya.M,6-C,yes,SCERT
+6,C,Saturday,P2,09:15,10:00,English,Nandini Reddy.T,6-C,,SCERT
+6,C,Saturday,Break,10:00,10:15,Break,,,,SCERT
+6,C,Saturday,P3,10:15,11:00,Hindi,Renuka Bai.S,6-C,,SCERT
+6,C,Saturday,P4,11:00,11:45,Science,Satyakalavathi.C.N,6-C,,SCERT
+6,C,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+6,C,Saturday,P5,12:30,13:15,Maths,Lavanya.M,6-C,yes,SCERT
+6,C,Saturday,P6,13:15,14:00,Social,Veena.K,6-C,,SCERT
+7,A,Monday,P1,08:30,09:15,Maths,Lavanya.P,7-A,yes,SCERT
+7,A,Monday,P2,09:15,10:00,English,Satyakalavathi.C.N,7-A,,SCERT
+7,A,Monday,Break,10:00,10:15,Break,,,,SCERT
+7,A,Monday,P3,10:15,11:00,Hindi,Rajakullayappa.G,7-A,,SCERT
+7,A,Monday,P4,11:00,11:45,Science,Nandini Reddy.T,7-A,,SCERT
+7,A,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+7,A,Monday,P5,12:30,13:15,Maths,Lavanya.P,7-A,yes,SCERT
+7,A,Monday,P6,13:15,14:00,Social,Shaheena.D,7-A,,SCERT
+7,A,Tuesday,P1,08:30,09:15,Maths,Lavanya.P,7-A,yes,SCERT
+7,A,Tuesday,P2,09:15,10:00,Hindi,Rajakullayappa.G,7-A,,SCERT
+7,A,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+7,A,Tuesday,P3,10:15,11:00,Science,Nandini Reddy.T,7-A,,SCERT
+7,A,Tuesday,P4,11:00,11:45,Social,Shaheena.D,7-A,,SCERT
+7,A,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+7,A,Tuesday,P5,12:30,13:15,Maths,Lavanya.P,7-A,yes,SCERT
+7,A,Tuesday,P6,13:15,14:00,Telugu,Satyakalavathi.C.N,7-A,,SCERT
+7,A,Wednesday,P1,08:30,09:15,Maths,Lavanya.P,7-A,yes,SCERT
+7,A,Wednesday,P2,09:15,10:00,Science,Nandini Reddy.T,7-A,,SCERT
+7,A,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+7,A,Wednesday,P3,10:15,11:00,Social,Shaheena.D,7-A,,SCERT
+7,A,Wednesday,P4,11:00,11:45,Telugu,Satyakalavathi.C.N,7-A,,SCERT
+7,A,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+7,A,Wednesday,P5,12:30,13:15,Maths,Lavanya.P,7-A,yes,SCERT
+7,A,Wednesday,P6,13:15,14:00,English,Nageswari.S,7-A,,SCERT
+7,A,Thursday,P1,08:30,09:15,Maths,Lavanya.P,7-A,yes,SCERT
+7,A,Thursday,P2,09:15,10:00,Social,Shaheena.D,7-A,,SCERT
+7,A,Thursday,Break,10:00,10:15,Break,,,,SCERT
+7,A,Thursday,P3,10:15,11:00,Telugu,Satyakalavathi.C.N,7-A,,SCERT
+7,A,Thursday,P4,11:00,11:45,English,Pavan Kumar.S,7-A,,SCERT
+7,A,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+7,A,Thursday,P5,12:30,13:15,Maths,Lavanya.P,7-A,yes,SCERT
+7,A,Thursday,P6,13:15,14:00,Hindi,Veena.K,7-A,,SCERT
+7,A,Friday,P1,08:30,09:15,Maths,Lavanya.P,7-A,yes,SCERT
+7,A,Friday,P2,09:15,10:00,Telugu,Satyakalavathi.C.N,7-A,,SCERT
+7,A,Friday,Break,10:00,10:15,Break,,,,SCERT
+7,A,Friday,P3,10:15,11:00,English,Praveena.M,7-A,,SCERT
+7,A,Friday,P4,11:00,11:45,Hindi,Saniya.D,7-A,,SCERT
+7,A,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+7,A,Friday,P5,12:30,13:15,Maths,Lavanya.P,7-A,yes,SCERT
+7,A,Friday,P6,13:15,14:00,Science,Satyakalavathi.C.N,7-A,,SCERT
+7,A,Saturday,P1,08:30,09:15,Maths,Lavanya.P,7-A,yes,SCERT
+7,A,Saturday,P2,09:15,10:00,English,Nirmala.D,7-A,,SCERT
+7,A,Saturday,Break,10:00,10:15,Break,,,,SCERT
+7,A,Saturday,P3,10:15,11:00,Hindi,Saniya.D,7-A,,SCERT
+7,A,Saturday,P4,11:00,11:45,Science,Shaheena.D,7-A,,SCERT
+7,A,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+7,A,Saturday,P5,12:30,13:15,Maths,Lavanya.P,7-A,yes,SCERT
+7,A,Saturday,P6,13:15,14:00,Social,Veeranjineyulu.P,7-A,,SCERT
+7,B,Monday,P1,08:30,09:15,Maths,Madhusudan,7-B,yes,SCERT
+7,B,Monday,P2,09:15,10:00,English,Shaheena.D,7-B,,SCERT
+7,B,Monday,Break,10:00,10:15,Break,,,,SCERT
+7,B,Monday,P3,10:15,11:00,Hindi,Rajeswari.K,7-B,,SCERT
+7,B,Monday,P4,11:00,11:45,Science,Nirmala.D,7-B,,SCERT
+7,B,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+7,B,Monday,P5,12:30,13:15,Maths,Madhusudan,7-B,yes,SCERT
+7,B,Monday,P6,13:15,14:00,Social,Shalini.K,7-B,,SCERT
+7,B,Tuesday,P1,08:30,09:15,Maths,Madhusudan,7-B,yes,SCERT
+7,B,Tuesday,P2,09:15,10:00,Hindi,Rajeswari.K,7-B,,SCERT
+7,B,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+7,B,Tuesday,P3,10:15,11:00,Science,Nirmala.D,7-B,,SCERT
+7,B,Tuesday,P4,11:00,11:45,Social,Shalini.K,7-B,,SCERT
+7,B,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+7,B,Tuesday,P5,12:30,13:15,Maths,Madhusudan,7-B,yes,SCERT
+7,B,Tuesday,P6,13:15,14:00,Telugu,Shaheena.D,7-B,,SCERT
+7,B,Wednesday,P1,08:30,09:15,Maths,Madhusudan,7-B,yes,SCERT
+7,B,Wednesday,P2,09:15,10:00,Science,Nirmala.D,7-B,,SCERT
+7,B,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+7,B,Wednesday,P3,10:15,11:00,Social,Shalini.K,7-B,,SCERT
+7,B,Wednesday,P4,11:00,11:45,Telugu,Shaheena.D,7-B,,SCERT
+7,B,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+7,B,Wednesday,P5,12:30,13:15,Maths,Madhusudan,7-B,yes,SCERT
+7,B,Wednesday,P6,13:15,14:00,English,Nandini Reddy.T,7-B,,SCERT
+7,B,Thursday,P1,08:30,09:15,Maths,Madhusudan,7-B,yes,SCERT
+7,B,Thursday,P2,09:15,10:00,Social,Shalini.K,7-B,,SCERT
+7,B,Thursday,Break,10:00,10:15,Break,,,,SCERT
+7,B,Thursday,P3,10:15,11:00,Telugu,Shaheena.D,7-B,,SCERT
+7,B,Thursday,P4,11:00,11:45,English,Pavani.M,7-B,,SCERT
+7,B,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+7,B,Thursday,P5,12:30,13:15,Maths,Madhusudan,7-B,yes,SCERT
+7,B,Thursday,P6,13:15,14:00,Hindi,Veeranjineyulu.P,7-B,,SCERT
+7,B,Friday,P1,08:30,09:15,Maths,Madhusudan,7-B,yes,SCERT
+7,B,Friday,P2,09:15,10:00,Telugu,Shaheena.D,7-B,,SCERT
+7,B,Friday,Break,10:00,10:15,Break,,,,SCERT
+7,B,Friday,P3,10:15,11:00,English,Nagendra.T,7-B,,SCERT
+7,B,Friday,P4,11:00,11:45,Hindi,Sarala.C,7-B,,SCERT
+7,B,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+7,B,Friday,P5,12:30,13:15,Maths,Madhusudan,7-B,yes,SCERT
+7,B,Friday,P6,13:15,14:00,Science,Shaheena.D,7-B,,SCERT
+7,B,Saturday,P1,08:30,09:15,Maths,Madhusudan,7-B,yes,SCERT
+7,B,Saturday,P2,09:15,10:00,English,Padmavathi.Y,7-B,,SCERT
+7,B,Saturday,Break,10:00,10:15,Break,,,,SCERT
+7,B,Saturday,P3,10:15,11:00,Hindi,Sarala.C,7-B,,SCERT
+7,B,Saturday,P4,11:00,11:45,Science,Shalini.K,7-B,,SCERT
+7,B,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+7,B,Saturday,P5,12:30,13:15,Maths,Madhusudan,7-B,yes,SCERT
+7,B,Saturday,P6,13:15,14:00,Social,Sunitha.A,7-B,,SCERT
+7,C,Monday,P1,08:30,09:15,Maths,Maheshwari.T,7-C,yes,SCERT
+7,C,Monday,P2,09:15,10:00,English,Shalini.K,7-C,,SCERT
+7,C,Monday,Break,10:00,10:15,Break,,,,SCERT
+7,C,Monday,P3,10:15,11:00,Hindi,Rajini.K,7-C,,SCERT
+7,C,Monday,P4,11:00,11:45,Science,Padmavathi.Y,7-C,,SCERT
+7,C,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+7,C,Monday,P5,12:30,13:15,Maths,Maheshwari.T,7-C,yes,SCERT
+7,C,Monday,P6,13:15,14:00,Social,Shanthi Kumar.M,7-C,,SCERT
+7,C,Tuesday,P1,08:30,09:15,Maths,Maheshwari.T,7-C,yes,SCERT
+7,C,Tuesday,P2,09:15,10:00,Hindi,Rajini.K,7-C,,SCERT
+7,C,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+7,C,Tuesday,P3,10:15,11:00,Science,Padmavathi.Y,7-C,,SCERT
+7,C,Tuesday,P4,11:00,11:45,Social,Shanthi Kumar.M,7-C,,SCERT
+7,C,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+7,C,Tuesday,P5,12:30,13:15,Maths,Maheshwari.T,7-C,yes,SCERT
+7,C,Tuesday,P6,13:15,14:00,Telugu,Shalini.K,7-C,,SCERT
+7,C,Wednesday,P1,08:30,09:15,Maths,Maheshwari.T,7-C,yes,SCERT
+7,C,Wednesday,P2,09:15,10:00,Science,Padmavathi.Y,7-C,,SCERT
+7,C,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+7,C,Wednesday,P3,10:15,11:00,Social,Shanthi Kumar.M,7-C,,SCERT
+7,C,Wednesday,P4,11:00,11:45,Telugu,Shalini.K,7-C,,SCERT
+7,C,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+7,C,Wednesday,P5,12:30,13:15,Maths,Maheshwari.T,7-C,yes,SCERT
+7,C,Wednesday,P6,13:15,14:00,English,Nirmala.D,7-C,,SCERT
+7,C,Thursday,P1,08:30,09:15,Maths,Maheshwari.T,7-C,yes,SCERT
+7,C,Thursday,P2,09:15,10:00,Social,Shanthi Kumar.M,7-C,,SCERT
+7,C,Thursday,Break,10:00,10:15,Break,,,,SCERT
+7,C,Thursday,P3,10:15,11:00,Telugu,Shalini.K,7-C,,SCERT
+7,C,Thursday,P4,11:00,11:45,English,Prameela.R,7-C,,SCERT
+7,C,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+7,C,Thursday,P5,12:30,13:15,Maths,Maheshwari.T,7-C,yes,SCERT
+7,C,Thursday,P6,13:15,14:00,Hindi,Sunitha.C,7-C,,SCERT
+7,C,Friday,P1,08:30,09:15,Maths,Maheshwari.T,7-C,yes,SCERT
+7,C,Friday,P2,09:15,10:00,Telugu,Shalini.K,7-C,,SCERT
+7,C,Friday,Break,10:00,10:15,Break,,,,SCERT
+7,C,Friday,P3,10:15,11:00,English,Nageswari.S,7-C,,SCERT
+7,C,Friday,P4,11:00,11:45,Hindi,Saritha.B,7-C,,SCERT
+7,C,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+7,C,Friday,P5,12:30,13:15,Maths,Maheshwari.T,7-C,yes,SCERT
+7,C,Friday,P6,13:15,14:00,Science,Shalini.K,7-C,,SCERT
+7,C,Saturday,P1,08:30,09:15,Maths,Maheshwari.T,7-C,yes,SCERT
+7,C,Saturday,P2,09:15,10:00,English,Pavan Kumar.S,7-C,,SCERT
+7,C,Saturday,Break,10:00,10:15,Break,,,,SCERT
+7,C,Saturday,P3,10:15,11:00,Hindi,Saritha.B,7-C,,SCERT
+7,C,Saturday,P4,11:00,11:45,Science,Purushotham.R,7-C,,SCERT
+7,C,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+7,C,Saturday,P5,12:30,13:15,Maths,Maheshwari.T,7-C,yes,SCERT
+7,C,Saturday,P6,13:15,14:00,Social,Sunithamma.P,7-C,,SCERT
+8,A,Monday,P1,08:30,09:15,Maths,Manasa.B,8-A,yes,SCERT
+8,A,Monday,P2,09:15,10:00,English,Shanthi Kumar.M,8-A,,SCERT
+8,A,Monday,Break,10:00,10:15,Break,,,,SCERT
+8,A,Monday,P3,10:15,11:00,Hindi,Ramanamma.R,8-A,,SCERT
+8,A,Monday,P4,11:00,11:45,Physics,Pavan Kumar.S,8-A,,SCERT
+8,A,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+8,A,Monday,P5,12:30,13:15,Maths,Manasa.B,8-A,yes,SCERT
+8,A,Monday,P6,13:15,14:00,Biology,Shilpa Devi.D,8-A,,SCERT
+8,A,Tuesday,P1,08:30,09:15,Maths,Manasa.B,8-A,yes,SCERT
+8,A,Tuesday,P2,09:15,10:00,Hindi,Ramanamma.R,8-A,,SCERT
+8,A,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+8,A,Tuesday,P3,10:15,11:00,Physics,Pavan Kumar.S,8-A,,SCERT
+8,A,Tuesday,P4,11:00,11:45,Biology,Shilpa Devi.D,8-A,,SCERT
+8,A,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+8,A,Tuesday,P5,12:30,13:15,Maths,Manasa.B,8-A,yes,SCERT
+8,A,Tuesday,P6,13:15,14:00,Social,Shanthi Kumar.M,8-A,,SCERT
+8,A,Wednesday,P1,08:30,09:15,Maths,Manasa.B,8-A,yes,SCERT
+8,A,Wednesday,P2,09:15,10:00,Physics,Pavan Kumar.S,8-A,,SCERT
+8,A,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+8,A,Wednesday,P3,10:15,11:00,Biology,Shilpa Devi.D,8-A,,SCERT
+8,A,Wednesday,P4,11:00,11:45,Social,Shanthi Kumar.M,8-A,,SCERT
+8,A,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+8,A,Wednesday,P5,12:30,13:15,Maths,Manasa.B,8-A,yes,SCERT
+8,A,Wednesday,P6,13:15,14:00,Telugu,Sunitha.C,8-A,,SCERT
+8,A,Thursday,P1,08:30,09:15,Maths,Manasa.B,8-A,yes,SCERT
+8,A,Thursday,P2,09:15,10:00,Biology,Shilpa Devi.D,8-A,,SCERT
+8,A,Thursday,Break,10:00,10:15,Break,,,,SCERT
+8,A,Thursday,P3,10:15,11:00,Social,Shanthi Kumar.M,8-A,,SCERT
+8,A,Thursday,P4,11:00,11:45,Telugu,Sunitha.C,8-A,,SCERT
+8,A,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+8,A,Thursday,P5,12:30,13:15,Maths,Manasa.B,8-A,yes,SCERT
+8,A,Thursday,P6,13:15,14:00,English,Shanthi Kumar.M,8-A,,SCERT
+8,A,Friday,P1,08:30,09:15,Maths,Manasa.B,8-A,yes,SCERT
+8,A,Friday,P2,09:15,10:00,Social,Shanthi Kumar.M,8-A,,SCERT
+8,A,Friday,Break,10:00,10:15,Break,,,,SCERT
+8,A,Friday,P3,10:15,11:00,Telugu,Sunitha.C,8-A,,SCERT
+8,A,Friday,P4,11:00,11:45,English,Shanthi Kumar.M,8-A,,SCERT
+8,A,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+8,A,Friday,P5,12:30,13:15,Maths,Manasa.B,8-A,yes,SCERT
+8,A,Friday,P6,13:15,14:00,Hindi,Ramanamma.R,8-A,,SCERT
+8,A,Saturday,P1,08:30,09:15,Maths,Manasa.B,8-A,yes,SCERT
+8,A,Saturday,P2,09:15,10:00,Telugu,Sunitha.C,8-A,,SCERT
+8,A,Saturday,Break,10:00,10:15,Break,,,,SCERT
+8,A,Saturday,P3,10:15,11:00,English,Shanthi Kumar.M,8-A,,SCERT
+8,A,Saturday,P4,11:00,11:45,Hindi,Ramanamma.R,8-A,,SCERT
+8,A,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+8,A,Saturday,P5,12:30,13:15,Maths,Manasa.B,8-A,yes,SCERT
+8,A,Saturday,P6,13:15,14:00,Physics,Pavan Kumar.S,8-A,,SCERT
+8,B,Monday,P1,08:30,09:15,Maths,Marrapa.H,8-B,yes,SCERT
+8,B,Monday,P2,09:15,10:00,English,Shilpa Devi.D,8-B,,SCERT
+8,B,Monday,Break,10:00,10:15,Break,,,,SCERT
+8,B,Monday,P3,10:15,11:00,Hindi,Ravi Prakash.M.C,8-B,,SCERT
+8,B,Monday,P4,11:00,11:45,Physics,Pavani.M,8-B,,SCERT
+8,B,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+8,B,Monday,P5,12:30,13:15,Maths,Marrapa.H,8-B,yes,SCERT
+8,B,Monday,P6,13:15,14:00,Biology,Somesh.M,8-B,,SCERT
+8,B,Tuesday,P1,08:30,09:15,Maths,Marrapa.H,8-B,yes,SCERT
+8,B,Tuesday,P2,09:15,10:00,Hindi,Ravi Prakash.M.C,8-B,,SCERT
+8,B,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+8,B,Tuesday,P3,10:15,11:00,Physics,Pavani.M,8-B,,SCERT
+8,B,Tuesday,P4,11:00,11:45,Biology,Somesh.M,8-B,,SCERT
+8,B,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+8,B,Tuesday,P5,12:30,13:15,Maths,Marrapa.H,8-B,yes,SCERT
+8,B,Tuesday,P6,13:15,14:00,Social,Shilpa Devi.D,8-B,,SCERT
+8,B,Wednesday,P1,08:30,09:15,Maths,Marrapa.H,8-B,yes,SCERT
+8,B,Wednesday,P2,09:15,10:00,Physics,Pavani.M,8-B,,SCERT
+8,B,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+8,B,Wednesday,P3,10:15,11:00,Biology,Somesh.M,8-B,,SCERT
+8,B,Wednesday,P4,11:00,11:45,Social,Shilpa Devi.D,8-B,,SCERT
+8,B,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+8,B,Wednesday,P5,12:30,13:15,Maths,Marrapa.H,8-B,yes,SCERT
+8,B,Wednesday,P6,13:15,14:00,Telugu,Sunithamma.P,8-B,,SCERT
+8,B,Thursday,P1,08:30,09:15,Maths,Marrapa.H,8-B,yes,SCERT
+8,B,Thursday,P2,09:15,10:00,Biology,Somesh.M,8-B,,SCERT
+8,B,Thursday,Break,10:00,10:15,Break,,,,SCERT
+8,B,Thursday,P3,10:15,11:00,Social,Shilpa Devi.D,8-B,,SCERT
+8,B,Thursday,P4,11:00,11:45,Telugu,Sunithamma.P,8-B,,SCERT
+8,B,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+8,B,Thursday,P5,12:30,13:15,Maths,Marrapa.H,8-B,yes,SCERT
+8,B,Thursday,P6,13:15,14:00,English,Shilpa Devi.D,8-B,,SCERT
+8,B,Friday,P1,08:30,09:15,Maths,Marrapa.H,8-B,yes,SCERT
+8,B,Friday,P2,09:15,10:00,Social,Shilpa Devi.D,8-B,,SCERT
+8,B,Friday,Break,10:00,10:15,Break,,,,SCERT
+8,B,Friday,P3,10:15,11:00,Telugu,Sunithamma.P,8-B,,SCERT
+8,B,Friday,P4,11:00,11:45,English,Shilpa Devi.D,8-B,,SCERT
+8,B,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+8,B,Friday,P5,12:30,13:15,Maths,Marrapa.H,8-B,yes,SCERT
+8,B,Friday,P6,13:15,14:00,Hindi,Ravi Prakash.M.C,8-B,,SCERT
+8,B,Saturday,P1,08:30,09:15,Maths,Marrapa.H,8-B,yes,SCERT
+8,B,Saturday,P2,09:15,10:00,Telugu,Sunithamma.P,8-B,,SCERT
+8,B,Saturday,Break,10:00,10:15,Break,,,,SCERT
+8,B,Saturday,P3,10:15,11:00,English,Shilpa Devi.D,8-B,,SCERT
+8,B,Saturday,P4,11:00,11:45,Hindi,Ravi Prakash.M.C,8-B,,SCERT
+8,B,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+8,B,Saturday,P5,12:30,13:15,Maths,Marrapa.H,8-B,yes,SCERT
+8,B,Saturday,P6,13:15,14:00,Physics,Pavani.M,8-B,,SCERT
+9,A,Monday,P1,08:30,09:15,Maths,Marthamma.S,9-A,yes,SCERT
+9,A,Monday,P2,09:15,10:00,English,Somesh.M,9-A,,SCERT
+9,A,Monday,Break,10:00,10:15,Break,,,,SCERT
+9,A,Monday,P3,10:15,11:00,Hindi,Renuka Bai.S,9-A,,SCERT
+9,A,Monday,P4,11:00,11:45,Physics,Prameela.R,9-A,,SCERT
+9,A,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+9,A,Monday,P5,12:30,13:15,Maths,Marthamma.S,9-A,yes,SCERT
+9,A,Monday,P6,13:15,14:00,Biology,Sreedevi.M,9-A,,SCERT
+9,A,Tuesday,P1,08:30,09:15,Maths,Marthamma.S,9-A,yes,SCERT
+9,A,Tuesday,P2,09:15,10:00,Hindi,Renuka Bai.S,9-A,,SCERT
+9,A,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+9,A,Tuesday,P3,10:15,11:00,Physics,Prameela.R,9-A,,SCERT
+9,A,Tuesday,P4,11:00,11:45,Biology,Sreedevi.M,9-A,,SCERT
+9,A,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+9,A,Tuesday,P5,12:30,13:15,Maths,Marthamma.S,9-A,yes,SCERT
+9,A,Tuesday,P6,13:15,14:00,Social,Somesh.M,9-A,,SCERT
+9,A,Wednesday,P1,08:30,09:15,Maths,Marthamma.S,9-A,yes,SCERT
+9,A,Wednesday,P2,09:15,10:00,Physics,Prameela.R,9-A,,SCERT
+9,A,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+9,A,Wednesday,P3,10:15,11:00,Biology,Sreedevi.M,9-A,,SCERT
+9,A,Wednesday,P4,11:00,11:45,Social,Somesh.M,9-A,,SCERT
+9,A,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+9,A,Wednesday,P5,12:30,13:15,Maths,Marthamma.S,9-A,yes,SCERT
+9,A,Wednesday,P6,13:15,14:00,Telugu,Triveni.B,9-A,,SCERT
+9,A,Thursday,P1,08:30,09:15,Maths,Marthamma.S,9-A,yes,SCERT
+9,A,Thursday,P2,09:15,10:00,Biology,Sreedevi.M,9-A,,SCERT
+9,A,Thursday,Break,10:00,10:15,Break,,,,SCERT
+9,A,Thursday,P3,10:15,11:00,Social,Somesh.M,9-A,,SCERT
+9,A,Thursday,P4,11:00,11:45,Telugu,Triveni.B,9-A,,SCERT
+9,A,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+9,A,Thursday,P5,12:30,13:15,Maths,Marthamma.S,9-A,yes,SCERT
+9,A,Thursday,P6,13:15,14:00,English,Somesh.M,9-A,,SCERT
+9,A,Friday,P1,08:30,09:15,Maths,Marthamma.S,9-A,yes,SCERT
+9,A,Friday,P2,09:15,10:00,Social,Somesh.M,9-A,,SCERT
+9,A,Friday,Break,10:00,10:15,Break,,,,SCERT
+9,A,Friday,P3,10:15,11:00,Telugu,Triveni.B,9-A,,SCERT
+9,A,Friday,P4,11:00,11:45,English,Somesh.M,9-A,,SCERT
+9,A,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+9,A,Friday,P5,12:30,13:15,Maths,Marthamma.S,9-A,yes,SCERT
+9,A,Friday,P6,13:15,14:00,Hindi,Renuka Bai.S,9-A,,SCERT
+9,A,Saturday,P1,08:30,09:15,Maths,Marthamma.S,9-A,yes,SCERT
+9,A,Saturday,P2,09:15,10:00,Telugu,Triveni.B,9-A,,SCERT
+9,A,Saturday,Break,10:00,10:15,Break,,,,SCERT
+9,A,Saturday,P3,10:15,11:00,English,Somesh.M,9-A,,SCERT
+9,A,Saturday,P4,11:00,11:45,Hindi,Renuka Bai.S,9-A,,SCERT
+9,A,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+9,A,Saturday,P5,12:30,13:15,Maths,Marthamma.S,9-A,yes,SCERT
+9,A,Saturday,P6,13:15,14:00,Physics,Prameela.R,9-A,,SCERT
+9,B,Monday,P1,08:30,09:15,Maths,Meena.B,9-B,yes,SCERT
+9,B,Monday,P2,09:15,10:00,English,Sreedevi.M,9-B,,SCERT
+9,B,Monday,Break,10:00,10:15,Break,,,,SCERT
+9,B,Monday,P3,10:15,11:00,Hindi,Saniya.D,9-B,,SCERT
+9,B,Monday,P4,11:00,11:45,Physics,Praveen.E,9-B,,SCERT
+9,B,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+9,B,Monday,P5,12:30,13:15,Maths,Meena.B,9-B,yes,SCERT
+9,B,Monday,P6,13:15,14:00,Biology,Sridevi.G,9-B,,SCERT
+9,B,Tuesday,P1,08:30,09:15,Maths,Meena.B,9-B,yes,SCERT
+9,B,Tuesday,P2,09:15,10:00,Hindi,Saniya.D,9-B,,SCERT
+9,B,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+9,B,Tuesday,P3,10:15,11:00,Physics,Praveen.E,9-B,,SCERT
+9,B,Tuesday,P4,11:00,11:45,Biology,Sridevi.G,9-B,,SCERT
+9,B,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+9,B,Tuesday,P5,12:30,13:15,Maths,Meena.B,9-B,yes,SCERT
+9,B,Tuesday,P6,13:15,14:00,Social,Sreedevi.M,9-B,,SCERT
+9,B,Wednesday,P1,08:30,09:15,Maths,Meena.B,9-B,yes,SCERT
+9,B,Wednesday,P2,09:15,10:00,Physics,Praveen.E,9-B,,SCERT
+9,B,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+9,B,Wednesday,P3,10:15,11:00,Biology,Sridevi.G,9-B,,SCERT
+9,B,Wednesday,P4,11:00,11:45,Social,Sreedevi.M,9-B,,SCERT
+9,B,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+9,B,Wednesday,P5,12:30,13:15,Maths,Meena.B,9-B,yes,SCERT
+9,B,Wednesday,P6,13:15,14:00,Telugu,Uma Bhai.S,9-B,,SCERT
+9,B,Thursday,P1,08:30,09:15,Maths,Meena.B,9-B,yes,SCERT
+9,B,Thursday,P2,09:15,10:00,Biology,Sridevi.G,9-B,,SCERT
+9,B,Thursday,Break,10:00,10:15,Break,,,,SCERT
+9,B,Thursday,P3,10:15,11:00,Social,Sreedevi.M,9-B,,SCERT
+9,B,Thursday,P4,11:00,11:45,Telugu,Uma Bhai.S,9-B,,SCERT
+9,B,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+9,B,Thursday,P5,12:30,13:15,Maths,Meena.B,9-B,yes,SCERT
+9,B,Thursday,P6,13:15,14:00,English,Sreedevi.M,9-B,,SCERT
+9,B,Friday,P1,08:30,09:15,Maths,Meena.B,9-B,yes,SCERT
+9,B,Friday,P2,09:15,10:00,Social,Sreedevi.M,9-B,,SCERT
+9,B,Friday,Break,10:00,10:15,Break,,,,SCERT
+9,B,Friday,P3,10:15,11:00,Telugu,Uma Bhai.S,9-B,,SCERT
+9,B,Friday,P4,11:00,11:45,English,Sreedevi.M,9-B,,SCERT
+9,B,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+9,B,Friday,P5,12:30,13:15,Maths,Meena.B,9-B,yes,SCERT
+9,B,Friday,P6,13:15,14:00,Hindi,Saniya.D,9-B,,SCERT
+9,B,Saturday,P1,08:30,09:15,Maths,Meena.B,9-B,yes,SCERT
+9,B,Saturday,P2,09:15,10:00,Telugu,Uma Bhai.S,9-B,,SCERT
+9,B,Saturday,Break,10:00,10:15,Break,,,,SCERT
+9,B,Saturday,P3,10:15,11:00,English,Sreedevi.M,9-B,,SCERT
+9,B,Saturday,P4,11:00,11:45,Hindi,Saniya.D,9-B,,SCERT
+9,B,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+9,B,Saturday,P5,12:30,13:15,Maths,Meena.B,9-B,yes,SCERT
+9,B,Saturday,P6,13:15,14:00,Physics,Praveen.E,9-B,,SCERT
+10,A,Monday,P1,08:30,09:15,Maths,Moulika Latha.K,10-A,yes,SCERT
+10,A,Monday,P2,09:15,10:00,English,Sridevi.G,10-A,,SCERT
+10,A,Monday,Break,10:00,10:15,Break,,,,SCERT
+10,A,Monday,P3,10:15,11:00,Hindi,Sarala.C,10-A,,SCERT
+10,A,Monday,P4,11:00,11:45,Physics,Praveena.M,10-A,,SCERT
+10,A,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+10,A,Monday,P5,12:30,13:15,Maths,Moulika Latha.K,10-A,yes,SCERT
+10,A,Monday,P6,13:15,14:00,Biology,Sudha Rani,10-A,,SCERT
+10,A,Tuesday,P1,08:30,09:15,Maths,Moulika Latha.K,10-A,yes,SCERT
+10,A,Tuesday,P2,09:15,10:00,Hindi,Sarala.C,10-A,,SCERT
+10,A,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+10,A,Tuesday,P3,10:15,11:00,Physics,Praveena.M,10-A,,SCERT
+10,A,Tuesday,P4,11:00,11:45,Biology,Sudha Rani,10-A,,SCERT
+10,A,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+10,A,Tuesday,P5,12:30,13:15,Maths,Moulika Latha.K,10-A,yes,SCERT
+10,A,Tuesday,P6,13:15,14:00,Social,Sridevi.G,10-A,,SCERT
+10,A,Wednesday,P1,08:30,09:15,Maths,Moulika Latha.K,10-A,yes,SCERT
+10,A,Wednesday,P2,09:15,10:00,Physics,Praveena.M,10-A,,SCERT
+10,A,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+10,A,Wednesday,P3,10:15,11:00,Biology,Sudha Rani,10-A,,SCERT
+10,A,Wednesday,P4,11:00,11:45,Social,Sridevi.G,10-A,,SCERT
+10,A,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+10,A,Wednesday,P5,12:30,13:15,Maths,Moulika Latha.K,10-A,yes,SCERT
+10,A,Wednesday,P6,13:15,14:00,Telugu,Vani.E,10-A,,SCERT
+10,A,Thursday,P1,08:30,09:15,Maths,Moulika Latha.K,10-A,yes,SCERT
+10,A,Thursday,P2,09:15,10:00,Biology,Sudha Rani,10-A,,SCERT
+10,A,Thursday,Break,10:00,10:15,Break,,,,SCERT
+10,A,Thursday,P3,10:15,11:00,Social,Sridevi.G,10-A,,SCERT
+10,A,Thursday,P4,11:00,11:45,Telugu,Vani.E,10-A,,SCERT
+10,A,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+10,A,Thursday,P5,12:30,13:15,Maths,Moulika Latha.K,10-A,yes,SCERT
+10,A,Thursday,P6,13:15,14:00,English,Sridevi.G,10-A,,SCERT
+10,A,Friday,P1,08:30,09:15,Maths,Moulika Latha.K,10-A,yes,SCERT
+10,A,Friday,P2,09:15,10:00,Social,Sridevi.G,10-A,,SCERT
+10,A,Friday,Break,10:00,10:15,Break,,,,SCERT
+10,A,Friday,P3,10:15,11:00,Telugu,Vani.E,10-A,,SCERT
+10,A,Friday,P4,11:00,11:45,English,Sridevi.G,10-A,,SCERT
+10,A,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+10,A,Friday,P5,12:30,13:15,Maths,Moulika Latha.K,10-A,yes,SCERT
+10,A,Friday,P6,13:15,14:00,Hindi,Sarala.C,10-A,,SCERT
+10,A,Saturday,P1,08:30,09:15,Maths,Moulika Latha.K,10-A,yes,SCERT
+10,A,Saturday,P2,09:15,10:00,Telugu,Vani.E,10-A,,SCERT
+10,A,Saturday,Break,10:00,10:15,Break,,,,SCERT
+10,A,Saturday,P3,10:15,11:00,English,Sridevi.G,10-A,,SCERT
+10,A,Saturday,P4,11:00,11:45,Hindi,Sarala.C,10-A,,SCERT
+10,A,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+10,A,Saturday,P5,12:30,13:15,Maths,Moulika Latha.K,10-A,yes,SCERT
+10,A,Saturday,P6,13:15,14:00,Physics,Praveena.M,10-A,,SCERT
+10,B,Monday,P1,08:30,09:15,Maths,Nagaveni.V,10-B,yes,SCERT
+10,B,Monday,P2,09:15,10:00,English,Sudha Rani,10-B,,SCERT
+10,B,Monday,Break,10:00,10:15,Break,,,,SCERT
+10,B,Monday,P3,10:15,11:00,Hindi,Saritha.B,10-B,,SCERT
+10,B,Monday,P4,11:00,11:45,Physics,Purushotham.R,10-B,,SCERT
+10,B,Monday,Lunch,11:45,12:30,Lunch,,,,SCERT
+10,B,Monday,P5,12:30,13:15,Maths,Nagaveni.V,10-B,yes,SCERT
+10,B,Monday,P6,13:15,14:00,Biology,Sunitha.A,10-B,,SCERT
+10,B,Tuesday,P1,08:30,09:15,Maths,Nagaveni.V,10-B,yes,SCERT
+10,B,Tuesday,P2,09:15,10:00,Hindi,Saritha.B,10-B,,SCERT
+10,B,Tuesday,Break,10:00,10:15,Break,,,,SCERT
+10,B,Tuesday,P3,10:15,11:00,Physics,Purushotham.R,10-B,,SCERT
+10,B,Tuesday,P4,11:00,11:45,Biology,Sunitha.A,10-B,,SCERT
+10,B,Tuesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+10,B,Tuesday,P5,12:30,13:15,Maths,Nagaveni.V,10-B,yes,SCERT
+10,B,Tuesday,P6,13:15,14:00,Social,Sudha Rani,10-B,,SCERT
+10,B,Wednesday,P1,08:30,09:15,Maths,Nagaveni.V,10-B,yes,SCERT
+10,B,Wednesday,P2,09:15,10:00,Physics,Purushotham.R,10-B,,SCERT
+10,B,Wednesday,Break,10:00,10:15,Break,,,,SCERT
+10,B,Wednesday,P3,10:15,11:00,Biology,Sunitha.A,10-B,,SCERT
+10,B,Wednesday,P4,11:00,11:45,Social,Sudha Rani,10-B,,SCERT
+10,B,Wednesday,Lunch,11:45,12:30,Lunch,,,,SCERT
+10,B,Wednesday,P5,12:30,13:15,Maths,Nagaveni.V,10-B,yes,SCERT
+10,B,Wednesday,P6,13:15,14:00,Telugu,Varalakshmi.B.G,10-B,,SCERT
+10,B,Thursday,P1,08:30,09:15,Maths,Nagaveni.V,10-B,yes,SCERT
+10,B,Thursday,P2,09:15,10:00,Biology,Sunitha.A,10-B,,SCERT
+10,B,Thursday,Break,10:00,10:15,Break,,,,SCERT
+10,B,Thursday,P3,10:15,11:00,Social,Sudha Rani,10-B,,SCERT
+10,B,Thursday,P4,11:00,11:45,Telugu,Varalakshmi.B.G,10-B,,SCERT
+10,B,Thursday,Lunch,11:45,12:30,Lunch,,,,SCERT
+10,B,Thursday,P5,12:30,13:15,Maths,Nagaveni.V,10-B,yes,SCERT
+10,B,Thursday,P6,13:15,14:00,English,Sudha Rani,10-B,,SCERT
+10,B,Friday,P1,08:30,09:15,Maths,Nagaveni.V,10-B,yes,SCERT
+10,B,Friday,P2,09:15,10:00,Social,Sudha Rani,10-B,,SCERT
+10,B,Friday,Break,10:00,10:15,Break,,,,SCERT
+10,B,Friday,P3,10:15,11:00,Telugu,Varalakshmi.B.G,10-B,,SCERT
+10,B,Friday,P4,11:00,11:45,English,Sudha Rani,10-B,,SCERT
+10,B,Friday,Lunch,11:45,12:30,Lunch,,,,SCERT
+10,B,Friday,P5,12:30,13:15,Maths,Nagaveni.V,10-B,yes,SCERT
+10,B,Friday,P6,13:15,14:00,Hindi,Saritha.B,10-B,,SCERT
+10,B,Saturday,P1,08:30,09:15,Maths,Nagaveni.V,10-B,yes,SCERT
+10,B,Saturday,P2,09:15,10:00,Telugu,Varalakshmi.B.G,10-B,,SCERT
+10,B,Saturday,Break,10:00,10:15,Break,,,,SCERT
+10,B,Saturday,P3,10:15,11:00,English,Sudha Rani,10-B,,SCERT
+10,B,Saturday,P4,11:00,11:45,Hindi,Saritha.B,10-B,,SCERT
+10,B,Saturday,Lunch,11:45,12:30,Lunch,,,,SCERT
+10,B,Saturday,P5,12:30,13:15,Maths,Nagaveni.V,10-B,yes,SCERT
+10,B,Saturday,P6,13:15,14:00,Physics,Purushotham.R,10-B,,SCERT

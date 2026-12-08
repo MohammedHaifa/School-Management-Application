@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Assignment auto-recalculate</title>
+  <link rel="stylesheet" href="_shell.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand"><img src="../../../public/edux-logo.png" alt="EduX" /></div>
+      <div class="nav-label">Transportation</div>
+      <nav class="nav">
+        <a href="#"><span class="dot">R</span> My roster</a>
+        <a href="#"><span class="dot">C</span> Vehicle categories</a>
+        <a href="#"><span class="dot">V</span> Vehicles</a>
+        <a href="#"><span class="dot">P</span> Pickup points</a>
+        <a href="#"><span class="dot">A</span> Areas</a>
+        <a href="#"><span class="dot">₹</span> Transport fees</a>
+        <a class="active" href="#"><span class="dot">S</span> Assignments</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <div class="top">
+        <div class="crumbs">Transportation / Assignments / <b>Edit</b></div>
+        <div class="school">Sri Lakshmi High School · 2026–27</div>
+      </div>
+      <h1>Edit assignment</h1>
+      <p class="lede">Priya Sharma · Grade 7 A · opted into school transport</p>
+      <div class="grid-2">
+        <div class="card" style="padding:18px">
+          <label>Pickup point</label>
+          <div class="select">Far villages gate · Far villages (15–30 km)</div>
+          <div style="height:14px"></div>
+          <label>Vehicle</label>
+          <div class="select">Bus 04 · AC Bus</div>
+          <div style="height:14px"></div>
+          <label>Category used for pricing</label>
+          <div class="select">AC Bus</div>
+          <p class="note">Category comes from the vehicle. Chart lookup is Far villages × AC Bus.</p>
+        </div>
+        <div class="card" style="padding:18px">
+          <div class="badge">Transportation fee</div>
+          <div style="height:12px"></div>
+          <div class="sub">Current annual amount</div>
+          <div style="font-size:28px;font-weight:700;letter-spacing:-0.03em;margin:4px 0 10px">₹ 18,000</div>
+          <div class="sub">From Kondapur × AC Bus when this assignment was last saved.</div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <div class="modal-back">
+    <div class="modal">
+      <h2>Update transportation fee?</h2>
+      <p class="lede" style="margin-bottom:0">Pickup area changed from Kondapur to Far villages. The chart amount for Far villages × AC Bus will be copied onto this student’s Transportation head.</p>
+      <div class="delta">
+        <span class="old">₹ 18,000</span>
+        <span>→</span>
+        <span class="new">₹ 24,000</span>
+      </div>
+      <p class="note" style="margin:0">Already paid ₹ 8,000. New balance would be ₹ 16,000. You can still override the amount on the student fee after this.</p>
+      <div class="actions">
+        <button class="btn btn-ghost">Keep ₹ 18,000</button>
+        <button class="btn btn-primary">Apply ₹ 24,000</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

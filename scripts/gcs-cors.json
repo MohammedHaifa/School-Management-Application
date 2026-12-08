@@ -1,0 +1,31 @@
+[
+  {
+    "origin": [
+      "https://*.edzul.com",
+      "https://edzul.com",
+      "https://www.edzul.com",
+      "https://company.edzul.com",
+      "https://demo.edzul.com",
+      "https://app.edzul.com",
+      "http://localhost:3000",
+      "http://localhost:3001",
+      "http://127.0.0.1:3000",
+      "http://company.eduxsol.com",
+      "https://company.eduxsol.com",
+      "http://demo.eduxsol.com",
+      "https://demo.eduxsol.com",
+      "http://app.eduxsol.com",
+      "https://app.eduxsol.com"
+    ],
+    "method": ["GET", "HEAD", "PUT", "POST", "DELETE", "OPTIONS"],
+    "responseHeader": [
+      "Content-Type",
+      "Content-Length",
+      "Content-Range",
+      "x-goog-resumable",
+      "x-goog-content-length-range",
+      "Access-Control-Allow-Origin"
+    ],
+    "maxAgeSeconds": 3600
+  }
+]

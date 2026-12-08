@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Payroll insights — mock</title>
+  <style>
+    :root {
+      --bg: #0b1220;
+      --panel: #121a2b;
+      --panel-2: #182235;
+      --line: rgba(255,255,255,.08);
+      --text: #e8eefc;
+      --muted: #93a0b8;
+      --emerald: #34d399;
+      --amber: #fbbf24;
+      --rose: #fb7185;
+      --sky: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+      background:
+        radial-gradient(1200px 500px at 8% -10%, rgba(167,139,250,.16), transparent 50%),
+        radial-gradient(900px 400px at 92% 0%, rgba(16,185,129,.12), transparent 45%),
+        var(--bg);
+      color: var(--text);
+      padding: 28px 24px 64px;
+    }
+    .wrap { max-width: 1180px; margin: 0 auto; }
+    .eyebrow { color: var(--muted); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+    h1 { font-size: 28px; margin: 6px 0 8px; letter-spacing: -.03em; }
+    .sub { color: var(--muted); max-width: 740px; line-height: 1.5; margin-bottom: 22px; }
+    .plan {
+      background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-bottom: 22px;
+    }
+    .plan h2 { font-size: 14px; margin: 0 0 10px; }
+    .plan ol { margin: 0; padding-left: 18px; color: var(--muted); font-size: 13px; line-height: 1.65; }
+    .plan strong { color: var(--text); }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0; }
+    .chip, .select {
+      border: 1px solid var(--line);
+      background: var(--panel);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 7px 12px;
+      font-size: 13px;
+    }
+    .chip.active { background: #3b0764; border-color: #6b21a8; }
+    .kpis, .work, .split, .lists { display: grid; gap: 12px; }
+    .kpis { grid-template-columns: repeat(3, 1fr); }
+    .work { grid-template-columns: repeat(4, 1fr); margin-top: 12px; }
+    .split { grid-template-columns: 1.6fr .9fr; margin-top: 14px; }
+    .lists { grid-template-columns: 1fr 1fr; margin-top: 14px; }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 16px;
+    }
+    .label { color: var(--muted); font-size: 12px; }
+    .value { font-size: 26px; font-weight: 650; letter-spacing: -.03em; margin: 6px 0 4px; }
+    .work .value { font-size: 16px; }
+    .muted { color: var(--muted); font-size: 12px; }
+    .tone-rose { color: var(--rose); }
+    .tone-emerald { color: var(--emerald); }
+    .tone-amber { color: var(--amber); }
+    .tone-sky { color: var(--sky); }
+    h3 { margin: 0 0 12px; font-size: 15px; }
+    .bars { display: grid; gap: 8px; }
+    .bar-row { display: grid; grid-template-columns: 110px 1fr 80px; gap: 8px; align-items: center; font-size: 13px; color: var(--muted); }
+    .track { height: 8px; background: var(--panel-2); border-radius: 99px; overflow: hidden; }
+    .fill { height: 100%; border-radius: 99px; }
+    .row {
+      display: flex; justify-content: space-between; gap: 12px;
+      padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 13px;
+    }
+    .row:last-child { border-bottom: 0; }
+    .name { font-weight: 600; }
+    .amt { font-weight: 650; }
+    .badge {
+      font-size: 11px; border-radius: 999px; padding: 2px 8px;
+      border: 1px solid var(--line); color: var(--muted);
+    }
+    .badge.pending { color: #fde68a; border-color: rgba(251,191,36,.3); background: rgba(251,191,36,.1); }
+    .badge.paid { color: #a7f3d0; border-color: rgba(16,185,129,.3); background: rgba(16,185,129,.1); }
+    .badge.cut { color: #fecaca; border-color: rgba(251,113,133,.35); background: rgba(251,113,133,.12); }
+    .badge.bonus { color: #a7f3d0; border-color: rgba(16,185,129,.3); background: rgba(16,185,129,.1); }
+    .chart { height: 220px; display: flex; align-items: end; gap: 10px; padding-top: 12px; }
+    .col { flex: 1; display: grid; align-items: end; gap: 3px; }
+    .col b, .col i { display: block; border-radius: 6px 6px 2px 2px; }
+    .col b { background: #a78bfa88; }
+    .col i { background: #10b981aa; }
+    .legend { display: flex; gap: 14px; color: var(--muted); font-size: 12px; margin-bottom: 6px; }
+    .dot { width: 8px; height: 8px; border-radius: 99px; display: inline-block; margin-right: 5px; }
+    @media (max-width: 900px) {
+      .kpis, .work, .split, .lists { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="eyebrow">Payroll · mock v1</div>
+    <h1>Payroll insights</h1>
+    <p class="sub">
+      Month desk for the accountant: what the packages say, what was cut or added,
+      what is payable, and what already hit the Salary ledger. Fees and store stay out.
+    </p>
+
+    <section class="plan">
+      <h2>Recommended v1 (existing payroll tables only)</h2>
+      <ol>
+        <li><strong>Filters:</strong> This month, last month, this year, or pick month/year. Optional staff search later.</li>
+        <li><strong>KPI strip:</strong> Package actual, cuts, bonuses, payable, posted to ledger, still pending.</li>
+        <li><strong>Open work:</strong> Pending rows, ₹0 package (no Staff Salary), draft vs completed batch, staff with no package.</li>
+        <li><strong>Trend:</strong> Last 6 months package vs payable (or posted).</li>
+        <li><strong>Mix:</strong> Cuts vs bonuses by category (LOP, penalty, festival, incentive).</li>
+        <li><strong>Lists:</strong> Top cuts and bonuses with reason, unpaid staff, cost by salary head, recent Salary ledger posts.</li>
+        <li><strong>Out of v1:</strong> Auto LOP, tax, forecasts, bank files, mixing with fee or store money, new tables.</li>
+      </ol>
+    </section>
+
+    <div class="filters">
+      <button class="chip">Last month</button>
+      <button class="chip active">This month</button>
+      <button class="chip">This year</button>
+      <span class="select">August 2026</span>
+      <span class="select">All staff</span>
+    </div>
+
+    <section class="kpis">
+      <article class="card">
+        <div class="label">Package actual</div>
+        <div class="value">₹8,40,000</div>
+        <div class="muted">12 active teachers · current packages</div>
+      </article>
+      <article class="card">
+        <div class="label">Cuts this month</div>
+        <div class="value tone-rose">₹18,000</div>
+        <div class="muted">3 lines · LOP and penalty</div>
+      </article>
+      <article class="card">
+        <div class="label">Bonuses this month</div>
+        <div class="value tone-emerald">₹35,000</div>
+        <div class="muted">2 lines · festival + incentive</div>
+      </article>
+      <article class="card">
+        <div class="label">Payable</div>
+        <div class="value">₹8,57,000</div>
+        <div class="muted">Actual − cuts + bonuses</div>
+      </article>
+      <article class="card">
+        <div class="label">Posted to ledger</div>
+        <div class="value tone-sky">₹0</div>
+        <div class="muted">Batch still draft · submit when ready</div>
+      </article>
+      <article class="card">
+        <div class="label">Still pending</div>
+        <div class="value tone-amber">₹8,57,000</div>
+        <div class="muted">12 rows not marked completed</div>
+      </article>
+    </section>
+
+    <section class="work">
+      <article class="card">
+        <div class="label tone-amber">Pending rows</div>
+        <div class="value">12 of 12</div>
+      </article>
+      <article class="card">
+        <div class="label tone-rose">No package (₹0)</div>
+        <div class="value">1 staff</div>
+      </article>
+      <article class="card">
+        <div class="label tone-sky">Batch status</div>
+        <div class="value">Draft</div>
+      </article>
+      <article class="card">
+        <div class="label tone-emerald">Completed last month</div>
+        <div class="value">₹8,12,000 posted</div>
+      </article>
+    </section>
+
+    <section class="split">
+      <article class="card">
+        <h3>Package vs payable (6 months)</h3>
+        <div class="legend">
+          <span><span class="dot" style="background:#a78bfa"></span>Package</span>
+          <span><span class="dot" style="background:#10b981"></span>Payable / posted</span>
+        </div>
+        <div class="chart">
+          <div class="col"><b style="height:72%"></b><i style="height:70%"></i></div>
+          <div class="col"><b style="height:74%"></b><i style="height:76%"></i></div>
+          <div class="col"><b style="height:78%"></b><i style="height:74%"></i></div>
+          <div class="col"><b style="height:80%"></b><i style="height:82%"></i></div>
+          <div class="col"><b style="height:84%"></b><i style="height:80%"></i></div>
+          <div class="col"><b style="height:86%"></b><i style="height:88%"></i></div>
+        </div>
+      </article>
+      <article class="card">
+        <h3>Adjustments this month</h3>
+        <div class="bars">
+          <div class="bar-row"><span>Cuts · LOP</span><div class="track"><div class="fill" style="width:55%;background:#fb7185"></div></div><span>₹10,000</span></div>
+          <div class="bar-row"><span>Cuts · other</span><div class="track"><div class="fill" style="width:22%;background:#f43f5e"></div></div><span>₹8,000</span></div>
+          <div class="bar-row"><span>Bonus · festival</span><div class="track"><div class="fill" style="width:70%;background:#10b981"></div></div><span>₹25,000</span></div>
+          <div class="bar-row"><span>Bonus · incentive</span><div class="track"><div class="fill" style="width:28%;background:#34d399"></div></div><span>₹10,000</span></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="lists">
+      <article class="card">
+        <h3>Cuts &amp; bonuses</h3>
+        <div class="row">
+          <div><div class="name">Priya Menon</div><div class="muted">Late joining · 4 days</div></div>
+          <div><span class="badge cut">Cut</span> <span class="amt tone-rose">−₹8,000</span></div>
+        </div>
+        <div class="row">
+          <div><div class="name">Rahul Iyer</div><div class="muted">LOP · 2 days</div></div>
+          <div><span class="badge cut">Cut</span> <span class="amt tone-rose">−₹5,000</span></div>
+        </div>
+        <div class="row">
+          <div><div class="name">Anita Joseph</div><div class="muted">Independence Day bonus</div></div>
+          <div><span class="badge bonus">Bonus</span> <span class="amt tone-emerald">+₹25,000</span></div>
+        </div>
+        <div class="row">
+          <div><div class="name">Vikram Shah</div><div class="muted">Exam duty incentive</div></div>
+          <div><span class="badge bonus">Bonus</span> <span class="amt tone-emerald">+₹10,000</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <h3>Unpaid / needs package</h3>
+        <div class="row">
+          <div><div class="name">All 12 in August draft</div><div class="muted">Not marked completed</div></div>
+          <div><span class="badge pending">Pending</span></div>
+        </div>
+        <div class="row">
+          <div><div class="name">New joiner · no Staff Salary</div><div class="muted">Actual ₹0 until package is set</div></div>
+          <div><span class="badge pending">₹0</span></div>
+        </div>
+        <h3 style="margin-top:16px">Cost by salary head</h3>
+        <div class="row"><div class="name">Basic</div><div class="amt">₹4,80,000</div></div>
+        <div class="row"><div class="name">HRA</div><div class="amt">₹2,40,000</div></div>
+        <div class="row"><div class="name">PF (deduction)</div><div class="amt">₹1,20,000</div></div>
+        <h3 style="margin-top:16px">Ledger</h3>
+        <div class="muted">No Salary posts this month yet. July posted ₹8,12,000.</div>
+      </article>
+    </section>
+  </div>
+</body>
+</html>

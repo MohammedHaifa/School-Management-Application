@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Students — hero search mock</title>
+  <style>
+    :root {
+      --bg: #f4f6fa;
+      --fg: #1a1f2e;
+      --muted: #667085;
+      --line: #e6e9f0;
+      --card: #ffffff;
+      --primary: #4f46e5;
+      --primary-soft: #eef2ff;
+      --sky: #e0f2fe;
+      --violet: #ede9fe;
+      --ok: #059669;
+      --ok-bg: #d1fae5;
+      --warn: #d97706;
+      --warn-bg: #fef3c7;
+      --bad: #dc2626;
+      --bad-bg: #fee2e2;
+      --shadow: 0 1px 2px rgba(16, 24, 40, .06), 0 8px 24px rgba(16, 24, 40, .04);
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+    }
+    .app {
+      display: grid;
+      grid-template-columns: 232px 1fr;
+      min-height: 100vh;
+    }
+    .sidebar {
+      background: #fff;
+      border-right: 1px solid var(--line);
+      padding: 20px 14px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      padding: 4px 10px 22px;
+    }
+    .brand i {
+      width: 28px; height: 28px; border-radius: 8px;
+      background: linear-gradient(135deg, #6366f1, #2563eb);
+    }
+    .nav-label {
+      font-size: 11px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      padding: 0 10px 6px;
+    }
+    .nav a {
+      display: block;
+      padding: 8px 10px;
+      border-radius: 10px;
+      color: #344054;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .nav a.active { background: var(--primary-soft); color: var(--primary); font-weight: 600; }
+    .main { padding: 28px 32px 64px; max-width: 1180px; }
+    .page-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+    h1 { margin: 0 0 4px; font-size: 26px; letter-spacing: -.03em; }
+    .sub { margin: 0; color: var(--muted); font-size: 14px; }
+    .btn {
+      border: 0;
+      border-radius: 10px;
+      padding: 9px 14px;
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-ghost {
+      background: #fff;
+      border: 1px solid var(--line);
+      color: var(--fg);
+    }
+
+    /* Hero search */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid #c7d2fe;
+      border-radius: 22px;
+      padding: 22px 22px 20px;
+      background:
+        radial-gradient(420px 180px at 92% -10%, rgba(99,102,241,.18), transparent 55%),
+        radial-gradient(360px 160px at 8% 120%, rgba(14,165,233,.14), transparent 50%),
+        linear-gradient(135deg, #eef2ff 0%, #f0f9ff 55%, #f5f3ff 100%);
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+    }
+    .hero-kicker {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--primary);
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .hero h2 { margin: 0 0 4px; font-size: 20px; letter-spacing: -.02em; }
+    .hero p { margin: 0 0 14px; color: var(--muted); font-size: 13px; }
+    .search-wrap { position: relative; }
+    .search-box {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: #fff;
+      border: 1px solid #c7d2fe;
+      border-radius: 14px;
+      padding: 12px 14px;
+      box-shadow: 0 1px 2px rgba(79,70,229,.08);
+    }
+    .search-box:focus-within { border-color: var(--primary); box-shadow: 0 0 0 4px rgba(79,70,229,.12); }
+    .search-box input {
+      border: 0;
+      outline: 0;
+      flex: 1;
+      font-size: 16px;
+      background: transparent;
+    }
+    .search-icon { color: var(--primary); width: 20px; height: 20px; flex-shrink: 0; }
+    .kbd {
+      font-size: 11px;
+      color: var(--muted);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 2px 6px;
+      background: #f8fafc;
+    }
+    .dropdown {
+      display: none;
+      position: absolute;
+      left: 0; right: 0; top: calc(100% + 8px);
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      box-shadow: 0 16px 40px rgba(16,24,40,.12);
+      overflow: hidden;
+      z-index: 20;
+    }
+    .dropdown.open { display: block; }
+    .dd-head {
+      display: flex;
+      justify-content: space-between;
+      padding: 8px 12px;
+      font-size: 11px;
+      color: var(--muted);
+      background: #f8fafc;
+      border-bottom: 1px solid var(--line);
+    }
+    .row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: 100%;
+      padding: 10px 12px;
+      border: 0;
+      background: transparent;
+      cursor: pointer;
+      text-align: left;
+    }
+    .row:hover, .row.active { background: #f1f5ff; }
+    .avatar {
+      width: 36px; height: 36px; border-radius: 999px;
+      display: grid; place-items: center;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 12px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .name { font-size: 14px; font-weight: 600; }
+    .meta { font-size: 12px; color: var(--muted); }
+    .pill {
+      margin-left: auto;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--primary-soft);
+      border-radius: 999px;
+      padding: 3px 8px;
+    }
+    mark { background: #fde68a; border-radius: 3px; padding: 0 1px; }
+
+    .filters, .table {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .filters { padding: 14px; display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; }
+    .select {
+      border: 1px solid var(--line);
+      background: #fff;
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 13px;
+      color: var(--fg);
+      min-width: 160px;
+    }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { text-align: left; padding: 12px 14px; font-size: 13px; border-top: 1px solid var(--line); }
+    th { color: var(--muted); font-weight: 600; background: #fafbff; border-top: 0; }
+    .name-cell { display: flex; align-items: center; gap: 10px; font-weight: 600; }
+    .name-cell button {
+      border: 0; background: none; padding: 0; font: inherit; font-weight: 600; cursor: pointer; color: inherit;
+    }
+    .name-cell button:hover { color: var(--primary); text-decoration: underline; }
+    .empty {
+      text-align: center;
+      padding: 48px 16px;
+      color: var(--muted);
+    }
+
+    /* Dashboard */
+    .dash { display: none; }
+    .dash.show { display: block; }
+    .list.show { display: block; }
+    .list { display: block; }
+    .dash-hero {
+      border-radius: 22px;
+      border: 1px solid #c7d2fe;
+      padding: 22px;
+      margin-bottom: 16px;
+      background: linear-gradient(135deg, #eef2ff, #f0f9ff 60%, #f5f3ff);
+    }
+    .dash-top { display: flex; justify-content: space-between; margin-bottom: 16px; }
+    .student-line { display: flex; gap: 14px; align-items: center; }
+    .big-av {
+      width: 72px; height: 72px; border-radius: 18px;
+      display: grid; place-items: center;
+      background: linear-gradient(180deg, #e0e7ff, #dbeafe);
+      color: #3730a3;
+      font-size: 22px;
+      font-weight: 800;
+      border: 1px solid #c7d2fe;
+    }
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border-radius: 999px;
+      padding: 5px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      margin-top: 8px;
+    }
+    .grid { display: grid; gap: 14px; }
+    .g2 { grid-template-columns: 1fr 1fr; }
+    .g3 { grid-template-columns: 1.2fr 1fr 1fr; }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 16px; }
+    .card h3 { margin: 0 0 12px; font-size: 14px; }
+    .kpi { font-size: 28px; font-weight: 750; letter-spacing: -.03em; }
+    .kpi small { display: block; font-size: 12px; color: var(--muted); font-weight: 500; margin-top: 2px; }
+    .heat { display: grid; grid-template-columns: repeat(14, 1fr); gap: 4px; }
+    .dot { height: 14px; border-radius: 3px; background: #e5e7eb; }
+    .dot.p { background: #34d399; }
+    .dot.a { background: #f87171; }
+    .dot.l { background: #fbbf24; }
+    .bar { height: 8px; background: #eef2ff; border-radius: 99px; overflow: hidden; }
+    .bar > i { display: block; height: 100%; background: var(--primary); width: 82%; }
+    .exam { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+    .exam button {
+      border: 1px solid var(--line);
+      background: #fff;
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .exam button.on { background: var(--primary-soft); border-color: #c7d2fe; color: var(--primary); font-weight: 600; }
+    .note { font-size: 12px; color: var(--muted); padding: 10px 12px; background: #f8fafc; border-radius: 10px; margin-top: 8px; }
+    .banner {
+      font-size: 12px;
+      color: #4338ca;
+      background: #eef2ff;
+      border: 1px dashed #c7d2fe;
+      border-radius: 10px;
+      padding: 8px 12px;
+      margin-bottom: 16px;
+    }
+    @media (max-width: 900px) {
+      .app { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+      .g2, .g3 { grid-template-columns: 1fr; }
+      .main { padding: 18px 16px 48px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand"><i></i> EduX</div>
+      <div class="nav-label">School</div>
+      <nav class="nav">
+        <a>Dashboard</a>
+        <a class="active">Students</a>
+        <a>Staff</a>
+        <a>Attendance</a>
+        <a>Exams</a>
+        <a>Fees</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <div class="banner">Mock only — type <b>pri</b>, <b>rah</b>, or an admission no. like <b>EDZ</b>, then click a student.</div>
+
+      <section id="listView" class="list">
+        <div class="page-head">
+          <div>
+            <h1>Students</h1>
+            <p class="sub">Manage student records and information</p>
+          </div>
+          <button class="btn btn-primary">+ Add Student</button>
+        </div>
+
+        <div class="hero">
+          <div class="hero-kicker">Jump to insights</div>
+          <h2>Find a student</h2>
+          <p>Search by name or admission number. Opening a result shows exams, attendance, and marks.</p>
+          <div class="search-wrap">
+            <div class="search-box">
+              <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3-3"/></svg>
+              <input id="q" placeholder="Search name or admission number…" autocomplete="off" />
+              <span class="kbd">⌘K</span>
+            </div>
+            <div id="dd" class="dropdown"></div>
+          </div>
+        </div>
+
+        <div class="filters">
+          <select class="select"><option>Course · CBSE</option></select>
+          <select class="select"><option>Grade · Class 10</option></select>
+          <select class="select"><option>Section · A</option></select>
+        </div>
+
+        <div class="table">
+          <table>
+            <thead>
+              <tr><th>Student</th><th>Enrollment No.</th><th>Gender</th><th>Father</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="name-cell"><span class="avatar">PS</span><button type="button" data-id="1">Priya Sharma</button></td>
+                <td>EDZ1024</td><td>Female</td><td>Rajesh Sharma</td>
+              </tr>
+              <tr>
+                <td class="name-cell"><span class="avatar">RK</span><button type="button" data-id="2">Rahul Kumar</button></td>
+                <td>EDZ1025</td><td>Male</td><td>Suresh Kumar</td>
+              </tr>
+              <tr>
+                <td class="name-cell"><span class="avatar">AR</span><button type="button" data-id="3">Aisha Rahman</button></td>
+                <td>EDZ1031</td><td>Female</td><td>Imran Rahman</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="dashView" class="dash">
+        <div class="dash-hero">
+          <div class="dash-top">
+            <button class="btn btn-ghost" id="back">← Students</button>
+            <span class="chip" style="background:#eef2ff;color:#4338ca;margin:0">Staff view</span>
+          </div>
+          <div class="student-line">
+            <div class="big-av" id="dAv">PS</div>
+            <div>
+              <h1 id="dName" style="font-size:28px">Priya Sharma</h1>
+              <div class="meta" id="dMeta">Class 10 · Sec A · Roll 12</div>
+              <div class="meta" id="dAdm">2025–26 · #EDZ1024</div>
+              <span class="chip" style="background:var(--ok-bg);color:var(--ok)">Today: Present</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="exam">
+          <button class="on">Term 2 · Mar 2026</button>
+          <button>Term 1 · Sep 2025</button>
+          <button>Unit Test 3</button>
+        </div>
+
+        <div class="grid g3" style="margin-bottom:14px">
+          <div class="card">
+            <h3>Performance</h3>
+            <div class="kpi">82%<small>Class average 74% · +6 vs last exam</small></div>
+            <div class="bar" style="margin-top:12px"><i></i></div>
+          </div>
+          <div class="card">
+            <h3>This month</h3>
+            <div class="kpi">96%<small>Attendance · 2 late</small></div>
+          </div>
+          <div class="card">
+            <h3>Fees</h3>
+            <div class="kpi">₹0<small>No dues this term</small></div>
+          </div>
+        </div>
+
+        <div class="grid g2">
+          <div class="card">
+            <h3>Attendance</h3>
+            <div class="heat" id="heat"></div>
+            <div class="note">Green present · Amber late · Red absent</div>
+          </div>
+          <div class="card">
+            <h3>Teacher notes</h3>
+            <div class="note">“Strong in Maths. Needs more revision in Science diagrams.” — 12 Mar</div>
+            <div class="note">“Participated well in English recitation.” — 4 Mar</div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h3>Marks · Term 2</h3>
+          <table>
+            <thead><tr><th>Subject</th><th>Marks</th><th>Grade</th><th>Class avg</th></tr></thead>
+            <tbody>
+              <tr><td>Mathematics</td><td>91 / 100</td><td>A1</td><td>76</td></tr>
+              <tr><td>Science</td><td>78 / 100</td><td>B1</td><td>72</td></tr>
+              <tr><td>English</td><td>84 / 100</td><td>A2</td><td>79</td></tr>
+              <tr><td>Social Science</td><td>80 / 100</td><td>A2</td><td>71</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const students = [
+      { id: "1", first: "Priya", last: "Sharma", adm: "EDZ1024", grade: "Class 10", sec: "A", roll: "12", father: "Rajesh Sharma" },
+      { id: "2", first: "Rahul", last: "Kumar", adm: "EDZ1025", grade: "Class 10", sec: "A", roll: "18", father: "Suresh Kumar" },
+      { id: "3", first: "Aisha", last: "Rahman", adm: "EDZ1031", grade: "Class 9", sec: "B", roll: "07", father: "Imran Rahman" },
+      { id: "4", first: "Arjun", last: "Patel", adm: "EDZ1040", grade: "Class 8", sec: "C", roll: "21", father: "Nilesh Patel" },
+    ];
+
+    const q = document.getElementById("q");
+    const dd = document.getElementById("dd");
+    const listView = document.getElementById("listView");
+    const dashView = document.getElementById("dashView");
+
+    function initials(s) { return (s.first[0] + s.last[0]).toUpperCase(); }
+    function full(s) { return s.first + " " + s.last; }
+    function highlight(text, query) {
+      if (!query) return text;
+      const i = text.toLowerCase().indexOf(query.toLowerCase());
+      if (i < 0) return text;
+      return text.slice(0, i) + "<mark>" + text.slice(i, i + query.length) + "</mark>" + text.slice(i + query.length);
+    }
+
+    function renderDropdown(query) {
+      const matches = students.filter((s) => {
+        const blob = (full(s) + " " + s.adm).toLowerCase();
+        return blob.includes(query.toLowerCase());
+      });
+      if (query.length < 2) { dd.classList.remove("open"); return; }
+      dd.innerHTML =
+        '<div class="dd-head"><span>' + matches.length + ' match' + (matches.length === 1 ? "" : "es") + '</span><span>All students</span></div>' +
+        (matches.length
+          ? matches.map((s) => (
+              '<button class="row" data-id="' + s.id + '">' +
+                '<span class="avatar">' + initials(s) + '</span>' +
+                '<span><span class="name">' + highlight(full(s), query) + '</span>' +
+                '<span class="meta">' + s.grade + " · Sec " + s.sec + " · Roll " + s.roll + "</span></span>" +
+                '<span class="pill">' + highlight(s.adm, query) + "</span>" +
+              "</button>"
+            )).join("")
+          : '<p class="empty" style="padding:20px">No student matches “' + query + '”.</p>');
+      dd.classList.add("open");
+    }
+
+    function openDash(id) {
+      const s = students.find((x) => x.id === id);
+      if (!s) return;
+      document.getElementById("dAv").textContent = initials(s);
+      document.getElementById("dName").textContent = full(s);
+      document.getElementById("dMeta").textContent = s.grade + " · Sec " + s.sec + " · Roll " + s.roll;
+      document.getElementById("dAdm").textContent = "2025–26 · #" + s.adm;
+      listView.style.display = "none";
+      dashView.classList.add("show");
+      dd.classList.remove("open");
+      q.value = "";
+    }
+
+    q.addEventListener("input", () => renderDropdown(q.value.trim()));
+    q.addEventListener("focus", () => { if (q.value.trim().length >= 2) renderDropdown(q.value.trim()); });
+    dd.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-id]");
+      if (btn) openDash(btn.dataset.id);
+    });
+    document.querySelectorAll(".name-cell button").forEach((btn) => {
+      btn.addEventListener("click", () => openDash(btn.dataset.id));
+    });
+    document.getElementById("back").addEventListener("click", () => {
+      dashView.classList.remove("show");
+      listView.style.display = "block";
+    });
+    document.addEventListener("click", (e) => {
+      if (!e.target.closest(".search-wrap")) dd.classList.remove("open");
+    });
+
+    const heat = document.getElementById("heat");
+    const seq = "ppppplppappppppppplppppapppp".split("");
+    heat.innerHTML = seq.map((c) => '<span class="dot ' + c + '"></span>').join("");
+  </script>
+</body>
+</html>

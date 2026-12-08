@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Allow: /school-os
+Allow: /edzul.html
+Allow: /og-edzul.jpg
+Allow: /edzul-logo.png
+
+Sitemap: /sitemap.xml

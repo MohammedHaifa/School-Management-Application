@@ -1,0 +1,14 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="180" height="180" rx="36" fill="white"/>
+  <g transform="translate(28, 40)">
+    <path d="M4 12 C40 4 78 6 120 18 L108 38 C76 28 46 26 18 32 Z" fill="url(#ez)"/>
+    <path d="M8 48 C42 40 78 42 118 54 L106 74 C76 64 46 62 20 68 Z" fill="url(#ez)"/>
+    <path d="M12 86 C46 78 80 80 116 92 L104 112 C74 102 46 100 24 106 Z" fill="url(#ez)"/>
+  </g>
+  <defs>
+    <linearGradient id="ez" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+</svg>

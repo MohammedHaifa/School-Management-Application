@@ -1,0 +1,37 @@
+name: Promotion gate
+
+on:
+  pull_request:
+    branches: [staging, prod]
+
+permissions:
+  contents: read
+
+jobs:
+  check-source:
+    name: check-source
+    runs-on: ubuntu-latest
+    steps:
+      - name: Enforce promotion path
+        env:
+          BASE_REF: ${{ github.base_ref }}
+          HEAD_REF: ${{ github.head_ref }}
+        run: |
+          set -euo pipefail
+          echo "PR $HEAD_REF → $BASE_REF"
+
+          if [ "$BASE_REF" = "staging" ] && [ "$HEAD_REF" != "main" ]; then
+            echo "::error::PRs into staging must come from main (got '$HEAD_REF')."
+            echo "Land the feature on main first, then open a PR from main into staging."
+            echo "Use a regular merge commit — do not squash."
+            exit 1
+          fi
+
+          if [ "$BASE_REF" = "prod" ] && [ "$HEAD_REF" != "staging" ]; then
+            echo "::error::PRs into prod must come from staging (got '$HEAD_REF')."
+            echo "Promote main → staging first, then open a PR from staging into prod."
+            echo "Use a regular merge commit — do not squash."
+            exit 1
+          fi
+
+          echo "Promotion path is valid."

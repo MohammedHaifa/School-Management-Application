@@ -1,0 +1,367 @@
+{
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "ar": "العربية",
+    "switchTo": "Switch language"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search",
+    "close": "Close",
+    "back": "Back",
+    "loading": "Loading…",
+    "tryAgain": "Try Again",
+    "settings": "Settings",
+    "profile": "Profile",
+    "signOut": "Sign out",
+    "signIn": "Sign in"
+  },
+  "nav": {
+    "searchPlaceholder": "Search menu…",
+    "searchAria": "Search navigation",
+    "clearSearch": "Clear search",
+    "noMatches": "No matches for “{query}”",
+    "groups": {
+      "Overview": "Overview",
+      "Management": "Management",
+      "Academic Setup": "Academic Setup",
+      "Student Management": "Student Management",
+      "Faculty & Staff": "Faculty & Staff",
+      "Attendance": "Attendance",
+      "Timetable": "Timetable",
+      "Examinations": "Examinations",
+      "Finance": "Finance",
+      "Store": "Store",
+      "Transportation": "Transportation",
+      "Hostel Management": "Hostel Management",
+      "Library": "Library",
+      "Campus Operations": "Campus Operations",
+      "Communication": "Communication",
+      "Identity & Access": "Identity & Access",
+      "System": "System",
+      "My Children": "My Children",
+      "Leave": "Leave"
+    },
+    "items": {
+      "Dashboard": "Dashboard",
+      "Master Dashboard": "Master Dashboard",
+      "Tenants": "Tenants",
+      "Company Users": "Company Users",
+      "Curriculum": "Curriculum",
+      "Walkthroughs": "Walkthroughs",
+      "AI Assistant": "AI Assistant",
+      "Academic Years": "Academic Years",
+      "Promote students": "Promote students",
+      "Academic Structure": "Academic Structure",
+      "Subjects": "Subjects",
+      "Syllabus": "Syllabus",
+      "Student Diary": "Student Diary",
+      "Weekly milestones": "Weekly milestones",
+      "Staff Curriculum": "Staff Curriculum",
+      "Students": "Students",
+      "Parents": "Parents",
+      "Staff": "Staff",
+      "My Attendance": "My Attendance",
+      "Employee Attendance": "Employee Attendance",
+      "Leave Management": "Leave Management",
+      "Payroll Insights": "Payroll Insights",
+      "Salary Heads": "Salary Heads",
+      "Staff Salary": "Staff Salary",
+      "Payroll Run": "Payroll Run",
+      "Mark Attendance": "Mark Attendance",
+      "Timetable": "Timetable",
+      "Timetable Structures": "Timetable Structures",
+      "Exams": "Exams",
+      "Exam Schedule": "Exam Schedule",
+      "Marks Entry": "Marks Entry",
+      "Results": "Results",
+      "Finance": "Finance",
+      "Fee Insights": "Fee Insights",
+      "Fee Heads": "Fee Heads",
+      "Section Fees": "Section Fees",
+      "Student Fees": "Student Fees",
+      "Fee Dues": "Fee Dues",
+      "Collect Fees": "Collect Fees",
+      "Refunds": "Refunds",
+      "Ledger": "Ledger",
+      "Store": "Store",
+      "My roster": "My roster",
+      "Vehicle Categories": "Vehicle Categories",
+      "Vehicles": "Vehicles",
+      "Pickup Points": "Pickup Points",
+      "Routes": "Routes",
+      "Transport Assignments": "Transport Assignments",
+      "Hostel Blocks": "Hostel Blocks",
+      "Room Types": "Room Types",
+      "Rooms": "Rooms",
+      "Sections": "Sections",
+      "Staff Assignments": "Staff Assignments",
+      "Student Allocations": "Student Allocations",
+      "Desk": "Desk",
+      "Catalog": "Catalog",
+      "Issues": "Issues",
+      "Reports": "Reports",
+      "Infrastructure": "Infrastructure",
+      "Visitors": "Visitors",
+      "Holidays": "Holidays",
+      "Notifications": "Notifications",
+      "Publications": "Publications",
+      "Automation": "Automation",
+      "Templates": "Templates",
+      "Users": "Users",
+      "Roles": "Roles",
+      "System Grouping": "System Grouping",
+      "Import Data": "Import Data",
+      "Attendance": "Attendance",
+      "Transport": "Transport",
+      "Diary": "Diary",
+      "This week": "This week",
+      "Fees": "Fees",
+      "Leave": "Leave",
+      "Inbox": "Inbox"
+    }
+  },
+  "header": {
+    "staff": "Staff",
+    "parent": "Parent",
+    "openUserMenu": "Open user menu",
+    "switchSurface": "Switch between staff and parent view",
+    "viewingAs": "Viewing as {mode}",
+    "switchTo": "Switch to {mode} view",
+    "userFallback": "User",
+    "notifications": "Notifications",
+    "theme": "Theme",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "themeSystem": "System"
+  },
+  "auth": {
+    "emailOrPhone": "Email or phone",
+    "identifierPlaceholder": "you@example.com or 9876543210",
+    "password": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "forgotPassword": "Forgot password?",
+    "signIn": "Sign in",
+    "signingIn": "Signing in...",
+    "companyTitle": "Company Operations\nPortal",
+    "companyDescription": "Manage institutions, monitor subscriptions, and oversee platform operations from a single dashboard.",
+    "companyFooter": "Internal operations access only",
+    "companySignIn": "Company Sign In",
+    "companySubtitle": "Sign in with your email or phone number",
+    "needAccess": "Need access?",
+    "contactIt": "Contact IT Support",
+    "agreePrefix": "By signing in, you agree to our",
+    "terms": "Terms of Service",
+    "and": "and",
+    "privacy": "Privacy Policy",
+    "welcomeTitle": "Welcome to our\nLearning Portal",
+    "readyTitle": "Ready to get started?",
+    "readyDescription": "Sign in to access your personalized dashboard and resources.",
+    "signInToPortal": "Sign In to Portal",
+    "noAccount": "Don't have an account?",
+    "contactAdmin": "Contact school admin",
+    "signInToAccount": "Sign in to your account",
+    "enterCredentials": "Enter your credentials to access {school}",
+    "poweredBy": "Powered by",
+    "loadingInstitution": "Loading institution details...",
+    "institutionNotFound": "Institution Not Found",
+    "institutionNotFoundDescription": "We couldn't find an institution associated with this domain. Please check the URL or contact your administrator.",
+    "errors": {
+      "identifierRequired": "Enter your email or phone number",
+      "identifierInvalid": "Enter a valid email or phone number",
+      "passwordMin": "Password must be at least 6 characters"
+    }
+  },
+  "dashboard": {
+    "greeting": {
+      "morning": "Good morning",
+      "afternoon": "Good afternoon",
+      "evening": "Good evening"
+    },
+    "workspaceAt": "Your workspace at {school}. Open a module to get started.",
+    "workspace": "Your workspace. Open a module to get started.",
+    "homeSuffix": "{label} home",
+    "noRoles": "No roles assigned",
+    "noModulesTitle": "No modules available",
+    "noModulesDescription": "Your account has no module permissions yet. Ask a school admin to assign a role.",
+    "comingSoonPrincipal": "School head dashboard",
+    "comingSoonTeacher": "Teacher dashboard",
+    "comingSoonBody": "is coming next. For now you get the same module launcher as other staff — tailored to your permissions.",
+    "types": {
+      "principal": "School head",
+      "teacher": "Teacher",
+      "generic": "Staff"
+    },
+    "categories": {
+      "finance": "Finance",
+      "people": "People",
+      "academic": "Academic",
+      "operations": "Operations",
+      "communication": "Communication",
+      "system": "System"
+    },
+    "cards": {
+      "fee-insights": {
+        "title": "Fee insights",
+        "description": "Expected, collected, overdue, and follow-up for school fees"
+      },
+      "fee-payments": {
+        "title": "Collect fees",
+        "description": "Record a payment when a parent pays at the counter"
+      },
+      "student-fees": {
+        "title": "Student fees",
+        "description": "View fee dues and student fee accounts"
+      },
+      "fee-dues": {
+        "title": "Fee dues",
+        "description": "Find a student, collect payment at the counter, or notify the parent"
+      },
+      "fee-refunds": {
+        "title": "Refunds",
+        "description": "Process and track fee refunds"
+      },
+      "accounts": {
+        "title": "Accounts ledger",
+        "description": "School ledger and account transactions"
+      },
+      "fee-heads": {
+        "title": "Fee setup",
+        "description": "Fee heads, terms, and section fees"
+      },
+      "payroll-insights": {
+        "title": "Payroll insights",
+        "description": "Package, cuts, bonuses, payable, and Salary ledger"
+      },
+      "payroll": {
+        "title": "Payroll run",
+        "description": "Monthly salary run, cuts, bonuses, and ledger post"
+      },
+      "staff-salary": {
+        "title": "Staff salary",
+        "description": "Set each teacher's monthly package"
+      },
+      "students": {
+        "title": "Students",
+        "description": "Admissions, profiles, and enrollments"
+      },
+      "parents": {
+        "title": "Parents",
+        "description": "Parent records and links"
+      },
+      "staff": {
+        "title": "Staff",
+        "description": "Teachers and employee records"
+      },
+      "attendance": {
+        "title": "Student attendance",
+        "description": "Mark and review class attendance"
+      },
+      "my-attendance": {
+        "title": "My attendance",
+        "description": "Check in and out, and view your own history"
+      },
+      "staff-attendance": {
+        "title": "Employee attendance",
+        "description": "Check-in for every employee — teachers, office, and support staff"
+      },
+      "leave": {
+        "title": "Leave",
+        "description": "Leave requests and approvals"
+      },
+      "timetable": {
+        "title": "Timetable",
+        "description": "Class and staff timetable"
+      },
+      "exams": {
+        "title": "Exams",
+        "description": "Exam setup and schedules"
+      },
+      "marks": {
+        "title": "Marks entry",
+        "description": "Enter and manage exam marks"
+      },
+      "results": {
+        "title": "Results",
+        "description": "Publish and view results"
+      },
+      "syllabus": {
+        "title": "Syllabus",
+        "description": "Syllabus plans and progress"
+      },
+      "diary": {
+        "title": "Student diary",
+        "description": "Class diary entries"
+      },
+      "courses": {
+        "title": "Academic structure",
+        "description": "Courses, grades, and sections"
+      },
+      "academic-years": {
+        "title": "Academic years",
+        "description": "Manage academic year cycles"
+      },
+      "store": {
+        "title": "Store",
+        "description": "Products, kits, and store orders"
+      },
+      "hostel": {
+        "title": "Hostel",
+        "description": "Blocks, rooms, and allocations"
+      },
+      "library": {
+        "title": "Library",
+        "description": "Accession catalog, issue and return"
+      },
+      "transport": {
+        "title": "Transport",
+        "description": "Vehicles, routes, and assignments"
+      },
+      "visitors": {
+        "title": "Visitors",
+        "description": "Front-desk visitor management"
+      },
+      "infrastructure": {
+        "title": "Infrastructure",
+        "description": "Buildings and campus spaces"
+      },
+      "holidays": {
+        "title": "Holidays",
+        "description": "School holiday calendar"
+      },
+      "notifications": {
+        "title": "Notifications",
+        "description": "Send and track notifications"
+      },
+      "publications": {
+        "title": "Publications",
+        "description": "Circulars and publications"
+      },
+      "users": {
+        "title": "Users",
+        "description": "School user accounts"
+      },
+      "roles": {
+        "title": "Roles",
+        "description": "Roles and permissions"
+      },
+      "imports": {
+        "title": "Import data",
+        "description": "Bulk import students and staff"
+      },
+      "settings": {
+        "title": "Settings",
+        "description": "School system settings"
+      },
+      "zai": {
+        "title": "AI assistant",
+        "description": "Ask questions about school data"
+      }
+    }
+  }
+}

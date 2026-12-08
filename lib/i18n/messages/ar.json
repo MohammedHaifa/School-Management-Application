@@ -1,0 +1,367 @@
+{
+  "language": {
+    "label": "اللغة",
+    "en": "English",
+    "ar": "العربية",
+    "switchTo": "تغيير اللغة"
+  },
+  "common": {
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "create": "إنشاء",
+    "search": "بحث",
+    "close": "إغلاق",
+    "back": "رجوع",
+    "loading": "جاري التحميل…",
+    "tryAgain": "إعادة المحاولة",
+    "settings": "الإعدادات",
+    "profile": "الملف الشخصي",
+    "signOut": "تسجيل الخروج",
+    "signIn": "تسجيل الدخول"
+  },
+  "nav": {
+    "searchPlaceholder": "ابحث في القائمة…",
+    "searchAria": "البحث في التنقل",
+    "clearSearch": "مسح البحث",
+    "noMatches": "لا توجد نتائج لـ “{query}”",
+    "groups": {
+      "Overview": "نظرة عامة",
+      "Management": "الإدارة",
+      "Academic Setup": "الإعداد الأكاديمي",
+      "Student Management": "إدارة الطلاب",
+      "Faculty & Staff": "هيئة التدريس والموظفون",
+      "Attendance": "الحضور",
+      "Timetable": "الجدول الدراسي",
+      "Examinations": "الاختبارات",
+      "Finance": "المالية",
+      "Store": "المتجر",
+      "Transportation": "النقل",
+      "Hostel Management": "إدارة السكن",
+      "Library": "المكتبة",
+      "Campus Operations": "عمليات الحرم",
+      "Communication": "التواصل",
+      "Identity & Access": "الهوية والصلاحيات",
+      "System": "النظام",
+      "My Children": "أبنائي",
+      "Leave": "الإجازات"
+    },
+    "items": {
+      "Dashboard": "لوحة التحكم",
+      "Master Dashboard": "لوحة المجموعة",
+      "Tenants": "المؤسسات",
+      "Company Users": "مستخدمو الشركة",
+      "Curriculum": "المنهج",
+      "Walkthroughs": "الجولات التعريفية",
+      "AI Assistant": "المساعد الذكي",
+      "Academic Years": "السنوات الدراسية",
+      "Promote students": "ترقية الطلاب",
+      "Academic Structure": "الهيكل الأكاديمي",
+      "Subjects": "المواد",
+      "Syllabus": "المقرر",
+      "Student Diary": "دفتر الطالب",
+      "Weekly milestones": "الإنجازات الأسبوعية",
+      "Staff Curriculum": "منهج الموظفين",
+      "Students": "الطلاب",
+      "Parents": "أولياء الأمور",
+      "Staff": "الموظفون",
+      "My Attendance": "حضوري",
+      "Employee Attendance": "حضور الموظفين",
+      "Leave Management": "إدارة الإجازات",
+      "Payroll Insights": "تحليلات الرواتب",
+      "Salary Heads": "بنود الراتب",
+      "Staff Salary": "رواتب الموظفين",
+      "Payroll Run": "صرف الرواتب",
+      "Mark Attendance": "تسجيل الحضور",
+      "Timetable": "الجدول الدراسي",
+      "Timetable Structures": "هياكل الجدول",
+      "Exams": "الاختبارات",
+      "Exam Schedule": "جدول الاختبارات",
+      "Marks Entry": "إدخال الدرجات",
+      "Results": "النتائج",
+      "Finance": "المالية",
+      "Fee Insights": "تحليلات الرسوم",
+      "Fee Heads": "بنود الرسوم",
+      "Section Fees": "رسوم الشعب",
+      "Student Fees": "رسوم الطلاب",
+      "Fee Dues": "المستحقات",
+      "Collect Fees": "تحصيل الرسوم",
+      "Refunds": "الاستردادات",
+      "Ledger": "دفتر الحسابات",
+      "Store": "المتجر",
+      "My roster": "جدولي",
+      "Vehicle Categories": "فئات المركبات",
+      "Vehicles": "المركبات",
+      "Pickup Points": "نقاط التجمع",
+      "Routes": "المسارات",
+      "Transport Assignments": "تعيينات النقل",
+      "Hostel Blocks": "مباني السكن",
+      "Room Types": "أنواع الغرف",
+      "Rooms": "الغرف",
+      "Sections": "الشعب",
+      "Staff Assignments": "تعيينات الموظفين",
+      "Student Allocations": "تخصيص الطلاب",
+      "Desk": "المكتب",
+      "Catalog": "الفهرس",
+      "Issues": "الإعارات",
+      "Reports": "التقارير",
+      "Infrastructure": "البنية التحتية",
+      "Visitors": "الزوار",
+      "Holidays": "العطل",
+      "Notifications": "الإشعارات",
+      "Publications": "المنشورات",
+      "Automation": "الأتمتة",
+      "Templates": "القوالب",
+      "Users": "المستخدمون",
+      "Roles": "الأدوار",
+      "System Grouping": "إعدادات النظام",
+      "Import Data": "استيراد البيانات",
+      "Attendance": "الحضور",
+      "Transport": "النقل",
+      "Diary": "الدفتر",
+      "This week": "هذا الأسبوع",
+      "Fees": "الرسوم",
+      "Leave": "الإجازات",
+      "Inbox": "صندوق الوارد"
+    }
+  },
+  "header": {
+    "staff": "الموظفون",
+    "parent": "ولي الأمر",
+    "openUserMenu": "فتح قائمة المستخدم",
+    "switchSurface": "التبديل بين عرض الموظفين وأولياء الأمور",
+    "viewingAs": "العرض كـ {mode}",
+    "switchTo": "التبديل إلى عرض {mode}",
+    "userFallback": "مستخدم",
+    "notifications": "الإشعارات",
+    "theme": "المظهر",
+    "themeLight": "فاتح",
+    "themeDark": "داكن",
+    "themeSystem": "النظام"
+  },
+  "auth": {
+    "emailOrPhone": "البريد أو رقم الجوال",
+    "identifierPlaceholder": "you@example.com أو 9876543210",
+    "password": "كلمة المرور",
+    "passwordPlaceholder": "أدخل كلمة المرور",
+    "forgotPassword": "نسيت كلمة المرور؟",
+    "signIn": "تسجيل الدخول",
+    "signingIn": "جاري تسجيل الدخول...",
+    "companyTitle": "بوابة عمليات\nالشركة",
+    "companyDescription": "إدارة المؤسسات ومتابعة الاشتراكات والإشراف على عمليات المنصة من لوحة واحدة.",
+    "companyFooter": "وصول داخلي للعمليات فقط",
+    "companySignIn": "تسجيل دخول الشركة",
+    "companySubtitle": "سجّل الدخول بالبريد أو رقم الجوال",
+    "needAccess": "تحتاج إلى صلاحية؟",
+    "contactIt": "تواصل مع دعم تقنية المعلومات",
+    "agreePrefix": "بتسجيل الدخول، فإنك توافق على",
+    "terms": "شروط الخدمة",
+    "and": "و",
+    "privacy": "سياسة الخصوصية",
+    "welcomeTitle": "مرحباً بكم في\nبوابة التعلم",
+    "readyTitle": "هل أنت مستعد للبدء؟",
+    "readyDescription": "سجّل الدخول للوصول إلى لوحة التحكم والموارد الخاصة بك.",
+    "signInToPortal": "تسجيل الدخول إلى البوابة",
+    "noAccount": "ليس لديك حساب؟",
+    "contactAdmin": "تواصل مع إدارة المدرسة",
+    "signInToAccount": "تسجيل الدخول إلى حسابك",
+    "enterCredentials": "أدخل بياناتك للوصول إلى {school}",
+    "poweredBy": "مدعوم من",
+    "loadingInstitution": "جاري تحميل بيانات المؤسسة...",
+    "institutionNotFound": "المؤسسة غير موجودة",
+    "institutionNotFoundDescription": "تعذر العثور على مؤسسة مرتبطة بهذا النطاق. يرجى التحقق من الرابط أو التواصل مع المسؤول.",
+    "errors": {
+      "identifierRequired": "أدخل بريدك أو رقم جوالك",
+      "identifierInvalid": "أدخل بريداً أو رقم جوال صالحاً",
+      "passwordMin": "يجب أن تتكون كلمة المرور من 6 أحرف على الأقل"
+    }
+  },
+  "dashboard": {
+    "greeting": {
+      "morning": "صباح الخير",
+      "afternoon": "مساء الخير",
+      "evening": "مساء الخير"
+    },
+    "workspaceAt": "مساحة عملك في {school}. افتح أحد الوحدات للبدء.",
+    "workspace": "مساحة عملك. افتح أحد الوحدات للبدء.",
+    "homeSuffix": "رئيسية {label}",
+    "noRoles": "لا توجد أدوار معيّنة",
+    "noModulesTitle": "لا توجد وحدات متاحة",
+    "noModulesDescription": "حسابك لا يملك صلاحيات وحدات بعد. اطلب من مسؤول المدرسة تعيين دور.",
+    "comingSoonPrincipal": "لوحة مدير المدرسة",
+    "comingSoonTeacher": "لوحة المعلم",
+    "comingSoonBody": "قريباً. حالياً ستظهر لك نفس وحدات التشغيل المتاحة للموظفين حسب صلاحياتك.",
+    "types": {
+      "principal": "إدارة المدرسة",
+      "teacher": "معلم",
+      "generic": "موظف"
+    },
+    "categories": {
+      "finance": "المالية",
+      "people": "الأفراد",
+      "academic": "الأكاديمي",
+      "operations": "العمليات",
+      "communication": "التواصل",
+      "system": "النظام"
+    },
+    "cards": {
+      "fee-insights": {
+        "title": "تحليلات الرسوم",
+        "description": "المتوقع والمحصّل والمتأخر والمتابعة لرسوم المدرسة"
+      },
+      "fee-payments": {
+        "title": "تحصيل الرسوم",
+        "description": "تسجيل دفعة عندما يدفع ولي الأمر في الصندوق"
+      },
+      "student-fees": {
+        "title": "رسوم الطلاب",
+        "description": "عرض المستحقات وحسابات رسوم الطلاب"
+      },
+      "fee-dues": {
+        "title": "المستحقات",
+        "description": "ابحث عن طالب، حصّل الدفعة، أو أبلغ ولي الأمر"
+      },
+      "fee-refunds": {
+        "title": "الاستردادات",
+        "description": "معالجة وتتبع استرداد الرسوم"
+      },
+      "accounts": {
+        "title": "دفتر الحسابات",
+        "description": "دفتر المدرسة وحركات الحسابات"
+      },
+      "fee-heads": {
+        "title": "إعداد الرسوم",
+        "description": "بنود الرسوم والأقساط ورسوم الشعب"
+      },
+      "payroll-insights": {
+        "title": "تحليلات الرواتب",
+        "description": "الباقة والخصومات والمكافآت والمستحق ودفتر الرواتب"
+      },
+      "payroll": {
+        "title": "صرف الرواتب",
+        "description": "تشغيل الراتب الشهري والخصومات والمكافآت والترحيل"
+      },
+      "staff-salary": {
+        "title": "رواتب الموظفين",
+        "description": "تحديد الباقة الشهرية لكل معلم"
+      },
+      "students": {
+        "title": "الطلاب",
+        "description": "القبول والملفات والتسجيل"
+      },
+      "parents": {
+        "title": "أولياء الأمور",
+        "description": "سجلات أولياء الأمور والربط"
+      },
+      "staff": {
+        "title": "الموظفون",
+        "description": "سجلات المعلمين والموظفين"
+      },
+      "attendance": {
+        "title": "حضور الطلاب",
+        "description": "تسجيل ومراجعة حضور الصف"
+      },
+      "my-attendance": {
+        "title": "حضوري",
+        "description": "تسجيل الدخول والخروج وعرض سجلك"
+      },
+      "staff-attendance": {
+        "title": "حضور الموظفين",
+        "description": "تسجيل حضور كل موظف — معلمون وإداريون ودعم"
+      },
+      "leave": {
+        "title": "الإجازات",
+        "description": "طلبات الإجازة والموافقات"
+      },
+      "timetable": {
+        "title": "الجدول الدراسي",
+        "description": "جدول الصفوف والموظفين"
+      },
+      "exams": {
+        "title": "الاختبارات",
+        "description": "إعداد الاختبارات والجداول"
+      },
+      "marks": {
+        "title": "إدخال الدرجات",
+        "description": "إدخال درجات الاختبارات وإدارتها"
+      },
+      "results": {
+        "title": "النتائج",
+        "description": "نشر النتائج وعرضها"
+      },
+      "syllabus": {
+        "title": "المقرر",
+        "description": "خطط المقرر والتقدم"
+      },
+      "diary": {
+        "title": "دفتر الطالب",
+        "description": "قيود دفتر الصف"
+      },
+      "courses": {
+        "title": "الهيكل الأكاديمي",
+        "description": "البرامج والصفوف والشعب"
+      },
+      "academic-years": {
+        "title": "السنوات الدراسية",
+        "description": "إدارة الدورات الدراسية"
+      },
+      "store": {
+        "title": "المتجر",
+        "description": "المنتجات والحزم وطلبات المتجر"
+      },
+      "hostel": {
+        "title": "السكن",
+        "description": "المباني والغرف والتخصيص"
+      },
+      "library": {
+        "title": "المكتبة",
+        "description": "الفهرس والإعارة والإرجاع"
+      },
+      "transport": {
+        "title": "النقل",
+        "description": "المركبات والمسارات والتعيينات"
+      },
+      "visitors": {
+        "title": "الزوار",
+        "description": "إدارة زوار الاستقبال"
+      },
+      "infrastructure": {
+        "title": "البنية التحتية",
+        "description": "المباني ومرافق الحرم"
+      },
+      "holidays": {
+        "title": "العطل",
+        "description": "تقويم عطل المدرسة"
+      },
+      "notifications": {
+        "title": "الإشعارات",
+        "description": "إرسال الإشعارات وتتبعها"
+      },
+      "publications": {
+        "title": "المنشورات",
+        "description": "التعاميم والمنشورات"
+      },
+      "users": {
+        "title": "المستخدمون",
+        "description": "حسابات مستخدمي المدرسة"
+      },
+      "roles": {
+        "title": "الأدوار",
+        "description": "الأدوار والصلاحيات"
+      },
+      "imports": {
+        "title": "استيراد البيانات",
+        "description": "استيراد جماعي للطلاب والموظفين"
+      },
+      "settings": {
+        "title": "الإعدادات",
+        "description": "إعدادات نظام المدرسة"
+      },
+      "zai": {
+        "title": "المساعد الذكي",
+        "description": "اسأل عن بيانات المدرسة"
+      }
+    }
+  }
+}
